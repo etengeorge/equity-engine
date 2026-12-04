@@ -154,6 +154,11 @@
     "last_visit": "2026-09-17",
     "verdict": "no_model"
   },
+  "BEAM": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
+    "verdict": "no_model"
+  },
   "BELFA": {
     "conviction": "high",
     "last_visit": "2026-10-30",
@@ -177,6 +182,11 @@
   "BKU": {
     "conviction": "low",
     "last_visit": "2026-11-06",
+    "verdict": "no_edge"
+  },
+  "BLBD": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
     "verdict": "no_edge"
   },
   "BOX": {
@@ -257,6 +267,11 @@
   "CMC": {
     "conviction": "medium",
     "last_visit": "2026-09-01",
+    "verdict": "no_edge"
+  },
+  "CNR": {
+    "conviction": "medium",
+    "last_visit": "2026-12-04",
     "verdict": "no_edge"
   },
   "CNX": {
@@ -373,6 +388,11 @@
     "conviction": "medium",
     "last_visit": "2026-09-10",
     "verdict": "no_model"
+  },
+  "DHT": {
+    "conviction": "medium",
+    "last_visit": "2026-12-04",
+    "verdict": "no_edge"
   },
   "DNLI": {
     "conviction": "high",
@@ -523,6 +543,11 @@
     "conviction": "high",
     "last_visit": "2026-10-30",
     "verdict": "no_model"
+  },
+  "GTN": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
+    "verdict": "no_edge"
   },
   "GTX": {
     "conviction": "low",
@@ -705,9 +730,9 @@
     "verdict": "no_model"
   },
   "LE": {
-    "conviction": "low",
-    "last_visit": "2026-09-04",
-    "verdict": "no_edge"
+    "conviction": "medium",
+    "last_visit": "2026-12-04",
+    "verdict": "rich"
   },
   "LGND": {
     "conviction": "low",
@@ -764,10 +789,20 @@
     "last_visit": "2026-09-15",
     "verdict": "no_model"
   },
+  "MCY": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
+    "verdict": "no_edge"
+  },
   "MFIN": {
     "conviction": "high",
     "last_visit": "2026-10-23",
     "verdict": "no_edge"
+  },
+  "MGEE": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
+    "verdict": "no_model"
   },
   "MGNI": {
     "conviction": "medium",
@@ -832,6 +867,11 @@
   "NEWT": {
     "conviction": "low",
     "last_visit": "2026-09-17",
+    "verdict": "no_edge"
+  },
+  "NHC": {
+    "conviction": "low",
+    "last_visit": "2026-12-04",
     "verdict": "no_edge"
   },
   "NHI": {
@@ -923,6 +963,11 @@
     "conviction": "low",
     "last_visit": "2026-09-22",
     "verdict": "no_model"
+  },
+  "POWI": {
+    "conviction": "medium",
+    "last_visit": "2026-12-04",
+    "verdict": "rich"
   },
   "PRAX": {
     "conviction": "medium",

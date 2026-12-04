@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>MCY — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Financials / MCY</p><h1>MCY <span style='color:var(--faint);font-weight:400'>MERCURY GENERAL</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$78.36</b></div><div>Analyst gap<b>-2%</b></div><div>Dated<b>2026-12-04</b></div></div><div class='prose'><h1>MCY — MERCURY GENERAL</h1><p><em>Financials · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-04 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $78.36 · fair value $76.76 · gap -2.0%</li><li><strong>Sustainable ROTCE:</strong> screen said +18.0%, analyst says +15.0%</li><li><strong>P/TBV:</strong> justified 1.80 vs actual 1.83 on tangible book of $42.75/share</li></ul><p><strong>The case for the price.</strong> At $78.36, down 23.7% in 21 days and 25.9% in 63, the market is pricing Mercury as a California personal-lines insurer at the top of its margin cycle with an unhedgeable tail. The 89.8% nine-month combined ratio is a peak, not a run rate: it includes $102M of favourable prior-year development, so the accident-period figure is ~92%, and it follows a 2025 in which the Palisades and Eaton wildfires produced $489M of catastrophe losses in nine months, a 99.0% combined ratio and $101M of reinstatement premiums to rebuild fully exhausted reinsurance layers. Mercury also carries its entire investment portfolio at fair value through the income statement, so the Q3 rate move produced a $262M pre-tax realised loss and a GAAP net LOSS of $13.7M for the quarter — and with a strengthening El Niño raising hillside and winter-storm risk in exactly the areas still recovering from the 2025 fires, the market is marking down both the earnings multiple and the book value at the same time. Prop 103 rate approval means Mercury cannot reprice freely when loss costs turn.</p><p><strong>What changed.</strong> Q3 2026 (11-03): net premiums earned $1,545.4M (+9.6%), nine-month $4,495.5M (+10.7%). Nine-month combined ratio 89.8% against 99.0%, a 9.2pt improvement; Q3 combined ratio 90.2% against 87.0%, a 3.2pt DETERIORATION sequentially against the prior-year quarter. Catastrophe losses net of reinsurance $23M in Q3 and $191M for nine months against $489M, with 2026&#x27;s losses coming from Oklahoma and Texas storms AND adverse reserve development on the Palisades and Eaton wildfires. Favourable prior-year development $58M in Q3 and $102M for nine months, driven by automobile and partially offset by ADVERSE homeowners development related to the wildfires. Net realised investment losses $262M pre-tax in Q3 and $180M for nine months, from the fair-value option against rising market interest rates — producing a Q3 GAAP net loss of $13.7M despite an adjusted EPS beat. Total shareholders&#x27; equity $2,804.8M at 2026-09-30 against $2,417.3M at 2025-12-31 (+16.0%) and $2,232.3M a year earlier (+25.6%); book value per share $50.64 against $43.64. Statutory surplus $2.88bn against $2.39bn. The news store carries nothing on this company after 2026-11-05, so I have no sourced explanation for the bulk of the 21-day decline.</p><p><strong>Base case.</strong> Sustainable ROTCE of 15%, not the 18.0% the engine averaged. The engine&#x27;s figure averages three GAAP returns spanning 6.4% to 24.7% — the low end is the 2025 wildfire year and the high end a year with neither a catastrophe nor an adverse rate move, so the average describes no state of the world. Building it instead: a through-cycle accident-period combined ratio of ~96% is defensible for Mercury (89.8% nine-month 2026 is a peak flattered by $102M of releases; 99.0% in 2025 is a cat year; the truth is in between and must carry a wildfire load), which on ~$6.0bn of annual earned premium is ~$240M of underwriting profit. Add net investment income of roughly $290M pre-tax on a ~$6.5bn portfolio, tax at 21%, and the result is ~$419M against tangible common equity of $2,762M — about 15%. That is a good insurer, not an exceptional one, and it is well short of 18%. Note the one correction that runs the other way and is larger than it looks: the engine prices today against LAST year-end&#x27;s tangible book.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The best case against my 15% is that Mercury has structurally repriced and I am averaging in a disaster that cannot repeat on the same terms. Book value per share has gone from $43.64 to $50.64 in nine months and from roughly $40 a year ago — 25.6% equity growth — while statutory surplus rose from $2.39bn to $2.88bn and premiums grew 10.7%. Rising ROTCE together with rising tangible book is the signature of an operating recovery rather than a reserve release flattering a stagnant book (the VLY test, and Mercury passes it). Post-2025 Mercury also bought a Catastrophe Participation contract, a Property Quota Share and a Catastrophe Quota Share — the reinsurance structure that failed in January 2025 has been rebuilt differently, so the tail is not the same tail. And the $180M of realised losses are non-economic marks on a bond portfolio Mercury holds in substance to maturity, which the JXN lesson says must not be read as a return.</li><li>What would prove it: The Q4 2026 and FY2026 accident-period combined ratio stripped of prior-year development, and the 2027 catastrophe season. If Mercury prints a sub-93% accident-period combined ratio for a full year with a normal cat load, 18% is the right sustainable number and the name is cheap on a current tangible book. The adverse homeowners development on the wildfires, disclosed but unsized, is the second test — it is still running against them.</li><li>Already visible today: Both sides are. In favour of the bull: equity +25.6% year over year with premiums +10.7% and surplus up $490M. Against it: the Q3 combined ratio DETERIORATED 3.2pt year over year even as the nine-month figure improved 9.2pt, which says the easy comparisons are done; and the company disclosed adverse prior-year development on the Palisades and Eaton homeowners reserves in the same breath as the favourable auto development, nearly two years after the event.</li><li>Left unresolved: I could not establish why the stock fell 23.7% in 21 days. The news store stops at 2026-11-05 and my own searches returned only the 13.4% post-earnings drop on 2026-11-04; the remaining ~12% of decline through 2026-12-03 is unexplained by anything I could source. That is a real gap, and on a California insurer entering December it could be a catastrophe event I cannot see. I also could not size the adverse wildfire development.</li></ul><p><strong>Key risks.</strong> A 23.7% 21-day decline I could not explain from any source — on a California insurer in wildfire season that is the dominant risk to this verdict; Adverse prior-year development on the Palisades and Eaton homeowners reserves, disclosed but not sized; Prop 103 rate approval delays Mercury&#x27;s ability to reprice when loss costs turn; Entire investment portfolio at fair value through income, so rising rates hit both earnings and book value; The 89.8% nine-month combined ratio includes $102M of favourable development and is a cycle peak <strong>Watch for.</strong> Any 8-K or press release explaining the November-December decline, and any December California catastrophe; FY2026 accident-period combined ratio excluding prior-year development; Further adverse development on the 2025 wildfire reserves, and the cost of the 2027 reinsurance renewal</p><p><strong>Data quality.</strong> Two errors on this name, running in OPPOSITE directions, and they roughly cancel — which is why a one-sided correction would be worse than none. (1) STALE TANGIBLE BOOK, CONFIRMED AGAINST THE FILING: the engine prices $78.36 against tangible book per share of $42.75. The 2025-12-31 balance sheet gives (equity $2,417.275M less goodwill $42.796M) / 55.389M shares = $42.87 — so $42.75 is LAST YEAR-END&#x27;s figure, nine months stale. The 2026-09-30 10-Q reports equity of $2,804.754M and the same $42.796M of goodwill, giving a current tangible book of $49.86 per share. The actual P/TBV is therefore 1.571, not the 1.83 printed — a 16.3% understatement of book that makes the stock look RICHER than it is. This is the stale-tangible-book defect in its false-sell direction and it is now on file many times over. (2) UNSTABLE ROTCE, flag correctly raised at 6.4%-24.7%: the engine&#x27;s 18.0% average spans the 2025 wildfire year and a clean year, so it describes no state of the world, and GAAP net income is the wrong numerator for a company carrying its whole portfolio at fair value through income ($262M of pre-tax marks in Q3 alone produced a GAAP quarterly LOSS). I have overridden to 15%. NET EFFECT: correcting the book alone would move the gap from +20.5% to roughly +40%; correcting the ROTCE alone would move it to about -4%; doing both, with the engine&#x27;s 9.2% cost of equity, lands near +15%, and at a defensible 0.95 beta for a California wildfire-exposed insurer (against the engine&#x27;s 0.757 at R-squared 0.172) it lands at roughly zero. BE AWARE THAT THE RECORDED FAIR VALUE IS COMPUTED OFF THE STALE $42.75 BOOK and therefore UNDERSTATES value by ~16%; it is admissible only because it is conservative relative to a no_edge verdict.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/64996/000119312526445341/d105967dex991.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/64996/000119312526445341/d105967dex991.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/64996/000006499626000027/mcy-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/64996/000006499626000027/mcy-20260930.htm</a></li><li><a href="https://news.alphastreet.com/mercury-general-mcy-plunges-13-4-to-88-97/" rel="noopener">https://news.alphastreet.com/mercury-general-mcy-plunges-13-4-to-88-97/</a></li><li><a href="https://finance.yahoo.com/real-estate/articles/el-ni-os-hidden-hillside-140600918.html" rel="noopener">https://finance.yahoo.com/real-estate/articles/el-ni-os-hidden-hillside-140600918.html</a></li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Financials/MCY.md'>research/Financials/MCY.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

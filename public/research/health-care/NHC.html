@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>NHC — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Health Care / NHC</p><h1>NHC <span style='color:var(--faint);font-weight:400'>NATIONAL HEALTHCARE CORP</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$189.16</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-04</b></div></div><div class='prose'><h1>NHC — NATIONAL HEALTHCARE CORP</h1><p><em>Health Care · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-04 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $189.16</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $189.16 the market is paying ~16x a current-year free cash flow run-rate for the oldest publicly traded long-term care company, and the price embeds the view that 2026&#x27;s margin is as good as skilled nursing gets. The operating improvement is real — nine-month income from operations $121.8M against $95.2M — but a large part of it is a bookkeeping change rather than a business one: facility rent collapsed from $11.3M to $1.4M in the third quarter while interest expense rose from $1.5M to $7.0M and depreciation from $11.2M to $14.6M, which is a lease buyout converting rent into debt service and depreciation. Strip that and third-quarter income from operations was roughly flat year over year. The business is also a reimbursement business: 80 skilled nursing facilities with 10,323 beds funded largely by Medicare and Medicaid, into state budgets under pressure and federal minimum-staffing rules, with patient-care liability its own named risk. And GAAP earnings are partly a mark — $17.6M of unrealised losses on marketable equity securities turned a $39.2M prior-year quarter into $13.6M. A mid-teens multiple on a peak reimbursement cycle with no pricing power is not obviously wrong.</p><p><strong>What changed.</strong> Q3 2026 (10-Q filed 11-05): nine-month net operating revenues $1,197.8M (+5.9%), income from operations $121.8M against $95.2M (+28%), but facility rent fell to $1.365M in Q3 from $11.345M while interest expense rose to $6.991M from $1.456M and depreciation to $14.576M from $11.158M — a lease-to-own conversion that accounts for most of the apparent operating gain. Q3 net income attributable to NHC $13.6M ($0.85 diluted) against $39.2M, after $17.6M of unrealised LOSSES on marketable equity securities against $20.8M of gains a year earlier; nine-month $89.8M against $95.2M, i.e. DOWN. Nine-month net cash provided by operating activities $205.0M against $168.3M, capex $35.7M, so nine-month free cash flow ~$169.3M. Weighted-average basic shares 15.64M. 8-K of 2026-11-05: quarterly dividend raised to 67 cents, payable 2027-01-29. As of 2026-11-01 the estate is 80 skilled nursing facilities (10,323 beds), 26 assisted living communities, nine independent living communities, three behavioural health hospitals, 34 homecare and 33 hospice agencies. No earnings press release is issued — the 8-K exhibits are dividend announcements only.</p><p><strong>Base case.</strong> The engine&#x27;s -24.5% gap is an artefact of a cash-flow base that is roughly 2.3x too low, and once corrected the name is close to fair rather than rich — which is why the verdict moves but no number is published. The FCFF base of $107.0M is the mean of FY2023-25 free cash flow ($83.3M, $79.7M, $148.6M); nine-month 2026 free cash flow is already $169.3M, which annualises to ~$226M, and the forward figure carries a larger after-tax interest add-back now that leases have been converted to debt — call it ~$247M of FCFF against a $107.0M base. On that base the enterprise value of $3.555bn is 14.4x, and at a defensible 8.8% WACC the price requires only about +1.0% FCFF growth, not the +13.6% printed. I will not treat that as cheap, though, for two reasons given in the devil&#x27;s-advocate pass: the lease buyout inflates the 2026 cash-flow improvement, and skilled-nursing margins in 2025-26 are a post-pandemic reimbursement peak that the demographic argument does not protect.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The case against my &#x27;the engine is wrong, it&#x27;s fair&#x27; conclusion is that the engine&#x27;s rich verdict might be right for a reason the engine never considered: the 2026 cash flow is not a run-rate at all. Nine-month operating cash flow of $205.0M is flattered by the lease buyout (rent leaves operating cash flow, principal goes to financing), by $35.7M of capex that is far below the $37.4M of nine-month depreciation on a newly enlarged owned-property base, and by whatever working capital the transaction moved. Meanwhile the number that cannot be dressed up — nine-month net income attributable to NHC — FELL, from $95.2M to $89.8M. A company whose earnings are falling while its reported operating cash flow rises 22% deserves scepticism, and capitalising the cash flow rather than the earnings is precisely the error that produces false buys.</li><li>What would prove it: FY2026 capex against depreciation now that the facilities are owned, and FY2027 operating cash flow once the lease conversion has fully anniversaried. If capex steps up toward or above depreciation and operating cash flow settles back toward $200M, the $247M forward FCFF I computed is too high and the engine&#x27;s rich verdict survives on better reasoning than its own.</li><li>Already visible today: Partly, and it won the argument against calling this cheap. Capex of $35.7M against $37.4M of depreciation for nine months is already below replacement on an owned estate — the CTOS/WLFC test applied here says capex sitting below depreciation closes a maintenance-versus-growth question against the owner. And the nine-month earnings decline is visible in the filing. What is NOT visible is any management guidance, any earnings release, or any explanation of the new borrowing: NHC discloses the minimum, and the lease buyout has to be inferred from the rent, interest and depreciation lines rather than read anywhere.</li><li>Left unresolved: NHC files no earnings release and gives no guidance, so I have no management view on anything. I could not find the 8-K or agreement describing the facility purchase that caused the rent-to-interest shift, so I cannot size it or confirm my interpretation. I also could not establish how large NHC&#x27;s long-term marketable-securities portfolio is; per the documented defect, enterprise value deducts only cash and SHORT-TERM investments, so if that portfolio is material the $3.555bn enterprise value is too high and the name is cheaper than I have concluded.</li></ul><p><strong>Key risks.</strong> Medicaid and Medicare reimbursement is the revenue line; state budgets and federal staffing rules are both moving against the sector; Salaries, wages and benefits are 61% of revenue with no pricing power to offset wage inflation; Capex of $35.7M sits below nine-month depreciation of $37.4M on a newly enlarged owned estate; GAAP earnings include marks on a marketable equity portfolio and nine-month earnings fell year over year; Minimal disclosure: no earnings release, no guidance, and the lease buyout must be inferred from the income statement <strong>Watch for.</strong> FY2026 capex against depreciation, and FY2027 operating cash flow once the lease conversion anniversaries; Any filing describing the facility purchase and the associated borrowing; State Medicaid rate actions and the status of supplemental payment programmes in NHC&#x27;s core states</p><p><strong>Data quality.</strong> The engine&#x27;s -24.5% rich verdict is produced by two defects running in opposite directions, with the base error much the larger. (1) THE CASH-FLOW BASE IS ~2.3x TOO LOW: $107.0M is the mean of FY2023-25 free cash flow ($83.3M, $79.7M, $148.6M), while nine-month 2026 free cash flow is already $169.3M (operating cash flow $205.0M less $35.7M capex), annualising to ~$226M, and the forward figure carries a larger after-tax interest add-back now that leases have been converted to debt — call it ~$247M. (2) The <code>possible_peak_cycle_base</code> FLAG READS BACKWARDS, the documented ITRI failure: it warns that the newest free cash flow at 1.8x the oldest means growth applied to a peak overstates value, when the series is in fact a RECOVERY RAMP that has continued upward into the year the window does not cover. (3) FAILED BETA: 0.438 at R-squared 0.073 gives a 7.03% WACC for a reimbursement-dependent operator with patient-care liability; at a defensible ~0.95 beta the WACC is ~8.8%. Running the engine&#x27;s own implied_growth on all three corrections together — EV $3.555bn, base $247M, WACC 8.8% — the growth the price requires is +1.0%, against the +13.6% printed. So the name is close to fairly valued rather than 24.5% rich, and the whole printed gap is the base. (4) POSSIBLE EV OVERSTATEMENT, unresolved: NHC holds a marketable equity portfolio large enough to swing GAAP earnings by $17.6M in a quarter, and enterprise value deducts only cash and short-term investments, so the $3.555bn may be too high. No number is published because the WACC cannot be corrected in this schema and a final_growth priced through 7.03% on a corrected base would print a fair value far above the price that I cannot defend.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1047335/000143774926035256/nhc20260930_10q.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1047335/000143774926035256/nhc20260930_10q.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1047335/000143774926035417/nhc20261104_8k.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1047335/000143774926035417/nhc20261104_8k.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1047335/000143774926035415/nhc20261104c_8k.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1047335/000143774926035415/nhc20261104c_8k.htm</a></li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Health%20Care/NHC.md'>research/Health Care/NHC.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

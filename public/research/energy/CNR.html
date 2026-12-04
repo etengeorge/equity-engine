@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>CNR — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Energy / CNR</p><h1>CNR <span style='color:var(--faint);font-weight:400'>CORE NATURAL RESOURCES</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$77.65</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-04</b></div></div><div class='prose'><h1>CNR — CORE NATURAL RESOURCES</h1><p><em>Energy · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-04 — NO_EDGE (conviction: medium)</h2><ul><li><strong>Verdict:</strong> no_edge · price $77.65</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $77.65 the market is paying ~11x a ~$350M run-rate free cash flow for a company whose two largest profit engines are structurally challenged: PRB thermal (48.5Mt committed at $14.28/t against a $13.75-14.00/t cash cost, i.e. roughly a 3% cash margin) and high-CV thermal, where the Pennsylvania Mining Complex just showed &#x27;normal geologic variability&#x27; lifting cash cost per ton 7% sequentially. The met segment is the only high-margin leg ($120.18/t realized against $92.92/t cash cost) and it is the one that just broke: on 2026-12-01 Core idled Leer South for a second combustion event in under two years, with no restart date and no quantified cost. Q3 GAAP net income was $9.0M on $1.1bn of revenue and missed consensus EPS by 66%. The company is returning ~85% of free cash flow to holders and has shrunk the count ~10% since February 2025, so the market is pricing a melting ice cube being liquidated at a fair rate rather than a growth asset — and at a ~5.8x EV/EBITDA that is a defensible place for a coal equity with a terminal problem to trade.</p><p><strong>What changed.</strong> 2026-12-01 8-K (items 7.01/9.01): Leer South idled for combustion-related activity, the second such event since January 2025 (the first cost ~$30M and took months to seal and restart). No restart date, no cost estimate, no revised guidance. Q3 2026 (11-05): revenue $1.15bn (+14.2% y/y), adjusted EBITDA $165.2M, GAAP net income $9.0M ($0.18/sh), EPS 66% below consensus; CFO $174.6M, capex $94.4M, free cash flow $80.3M; 48.9M shares outstanding, down ~10% since Feb 2025; $443.9M cash and short-term investments, $1.0bn total liquidity. 29.4Mt of new sales commitments secured at improved prices, including 2.4Mt of 2027 met at a higher average fixed price than last year. 2026 guidance: capex $325-375M, DD&amp;A $600-650M, cash tax rate 0-5%. CEO transition flagged as a risk factor (8-K item 5.02, 2026-08-19).</p><p><strong>Base case.</strong> Core is a liquidating cash stream, not a growth asset, and the honest long-run FCFF growth rate is approximately zero to slightly negative in nominal terms. Building the 2026 run-rate from the company&#x27;s own guidance: met ~9.25Mt at a ~$31/t cash margin (~$290M), high-CV thermal ~32Mt at ~$18.5/t (~$590M), PRB ~48.5Mt at ~$0.4/t (~$20M), less ~$92M of cash G&amp;A gives ~$810M of segment cash margin, against which Q3&#x27;s actual $165.2M of adjusted EBITDA annualises to only ~$660M — the gap is the mine-level cost inflation and shipment slippage management calls &#x27;variability&#x27;. Net of $350M of capex and a 0-5% cash tax rate that is ~$300-330M of free cash flow, which is close to the engine&#x27;s $353.2M base by coincidence rather than by construction. Forward, PRB is at a ~3% cash margin and in secular decline, high-CV thermal is being supported by data-centre power demand that is real but finite, and met is cyclical with the best mine now idle. Nothing in that mix compounds. I will not publish a per-share number: see data_quality_note — the input that decides this name is the discount rate, and the schema has no field for it.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The bull case is that this is genuinely cheap and I am talking myself out of it with a discount-rate argument. Core has $1.0bn of liquidity, essentially zero net debt, a 0-5% cash tax rate, and is returning ~85% of free cash flow while retiring ~10% of its shares a year; at a ~9% free-cash-flow yield a buyer compounds at high single digits with no growth at all, and the share count shrinking 10% a year is itself the growth. David Einhorn&#x27;s Greenlight owns it and wrote it up in its Q3 2026 letter, which is a sophisticated outside investor pricing the equity above the market. On that framing Leer South is a timing problem — it was sealed and restarted once already — and the +261% screen gap, while overstated, is directionally pointing at something real.</li><li>What would prove it: A restart date and a quantified cost for Leer South, and the Q4 2026 / FY2026 free cash flow print against the $325-375M capex guide. If Core delivers ~$300M+ of free cash flow for 2026 with Leer South down for a month and then restarts the longwall in H1 2027, the cash-generative claim survives the event and the name is cheap at ~11x.</li><li>Already visible today: Partly, and it cuts against the bull. The three quarters to 2026-09-30 produced $80.3M of free cash flow in Q3 alone but the full-year capex guide of $325-375M against DD&amp;A of $600-650M says Core is under-investing relative to depletion — which flatters near-term free cash flow and is exactly what a terminal-value business does. The 2.4Mt of 2027 met committed at a higher fixed price is real and visible and supports the bull. Leer South&#x27;s cost and restart date are not visible at all: the 2026-12-01 release gives neither.</li><li>Left unresolved: I cannot size the Leer South outage. The release quantifies nothing and there has been no 8-K since. I also cannot separate how much of the &#x27;geologic variability&#x27; in the Pennsylvania Mining Complex cost increase is transitory versus a new cost base, and the CEO transition risk factor is unexplained.</li></ul><p><strong>Key risks.</strong> Leer South is Core&#x27;s highest-margin mine and it is idle for the second time in under two years with no restart date or cost estimate disclosed; PRB thermal is committed at a ~3% cash margin, so a small cost increase takes the segment&#x27;s contribution to zero; Capex guidance of $325-375M sits far below DD&amp;A of $600-650M, which flatters current free cash flow relative to depletion; Coal has a terminal-value problem that the engine&#x27;s fixed 2% perpetual growth assumption does not reflect; CEO transition flagged as a standing risk factor since August 2026 <strong>Watch for.</strong> An 8-K quantifying the Leer South outage cost and naming a longwall restart date; FY2026 free cash flow against the $325-375M capex guide, and whether 2027 capex closes the gap to DD&amp;A; 2027 met coal commitments beyond the 2.4Mt already fixed, and the price at which they are struck</p><p><strong>Data quality.</strong> Three documented defects produce the +261% gap and I resolved all three; none of them can be corrected inside this schema, which is why no number is published. (1) The naive baseline of +25.0% is the clamped 5-year revenue CAGR of +36.5%, and that revenue growth is entirely BOUGHT — Core was created in January 2025 by the CONSOL/Arch merger. This is the serial-acquirer defect in its purest form: merger-driven revenue growth applied mechanically to FCFF. (2) The FCFF window mixes two different companies. The series [&#x27;$21.2M&#x27;,&#x27;$298.4M&#x27;,&#x27;$690.2M&#x27;] is FY2025 (combined, and depressed by the first Leer South fire and merger costs), FY2024 and FY2023 (CONSOL standalone, with FY2023 a cycle peak), priced against a COMBINED enterprise value of $3.78bn — the SM/HOG standalone-base-against-combined-EV defect, running in BOTH directions at once so the net error is unsignable. (3) FAILED BETA: 0.539 at R-squared 0.052 gives a WACC of 8.66% for a coal producer. Re-running the engine&#x27;s own implied_growth at a defensible 10.5% WACC (beta ~1.3) moves the growth the price requires from -6.0% to -0.7% — against my own base case of 0.0%, i.e. the name is almost exactly fairly valued once the discount rate is right, and the entire +261% gap is the beta. The <code>possible_trough_cycle_base</code> flag reads backwards here in the documented way: it tells the analyst that growth applied to a trough understates value, when the trough year is the only year that describes the company that actually exists. RESOLVED AND CLEAN: the share count. Market cap $3.781bn at $77.65 implies 48.7M shares against the 48.9M management reported for 2026-09-30, and net debt is genuinely near zero. Supplying a final_growth would price 0.0% through the 8.66% WACC and print a fair value roughly 30% above the price — generous in the wrong direction for a no_edge verdict — so per the FIBK/WDFC admissibility rule it is withheld.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr8-k12012026xexhibit991.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr8-k12012026xexhibit991.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnrq32026er-exhibit991.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnrq32026er-exhibit991.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1710366/000171036626000068/cnr-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1710366/000171036626000068/cnr-20260930.htm</a></li><li><a href="https://www.nasdaq.com/press-release/core-natural-resources-provides-update-ongoing-efforts-resume-longwall-operations" rel="noopener">https://www.nasdaq.com/press-release/core-natural-resources-provides-update-ongoing-efforts-resume-longwall-operations</a></li><li><a href="https://www.yahoo.com/news/fire-leer-south-mine-barbour-165202181.html" rel="noopener">https://www.yahoo.com/news/fire-leer-south-mine-barbour-165202181.html</a></li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Energy/CNR.md'>research/Energy/CNR.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

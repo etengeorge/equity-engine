@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>POWI — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Information Technology / POWI</p><h1>POWI <span style='color:var(--faint);font-weight:400'>POWER INTEGRATIONS</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-rich'>rich</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$44.76</b></div><div>Analyst gap<b>-59%</b></div><div>Dated<b>2026-12-04</b></div></div><div class='prose'><h1>POWI — POWER INTEGRATIONS</h1><p><em>Information Technology · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-04 — RICH (conviction: medium)</h2><ul><li><strong>Verdict:</strong> rich · price $44.76 · fair value $18.25 · gap -59.2%</li><li><strong>Growth:</strong> market implies +36.1%, analyst says +8.0% (delta -28.1%)</li><li><strong>FCFF base overridden</strong> by the analyst to $60.0M</li></ul><p><strong>Scenarios.</strong> Fair value at each growth case, across the discount rate.</p><p>| case | growth | 10.6% | 11.6% | 12.6% | 13.6% | 14.6% | |---|---|---|---|---|---|---| | bear | +1.0% | $17.33 | $16.07 | $15.05 | $14.21 | $13.49 | | base | +8.0% | $21.41 | $19.67 | $18.25 | $17.09 | $16.10 | | bull | +15.0% | $26.61 | $24.24 | $22.31 | $20.73 | $19.39 |</p><p>At the point WACC of 12.6%: bear -66.4%, base -59.2%, bull -50.1% Across the whole grid the gap ranges -69.9% to -40.6% — that spread is the honest precision of this model, not the point estimate.</p><p><strong>The case for the price.</strong> At $44.76 and a $2.50bn market capitalisation against ~$288M of net cash, the market is paying ~23x a stock-compensation-expensed current-year free cash flow for an analog franchise it believes is on the edge of an inflection. The case is coherent: Power Integrations owns high-voltage power conversion IP at a moment when, in the CEO&#x27;s words, &#x27;power is becoming a critical constraint thanks to AI and electrification&#x27;. PowiGaN drove the 5% sequential revenue gain, industrial revenue is up 13% year to date, gross margin is 54-55%, and the company is pointing at 800V DC data-centre and EV architectures where high-voltage conversion is the bottleneck. Opex discipline took non-GAAP operating margin to a guided 19-21%. The company has no debt, is raising the dividend to $0.22 for all four quarters of 2027, and has a five-year revenue trough behind it ($703M in 2021 to $419M in 2024, recovering to ~$475M in 2026). Buying the IP owner ahead of the content win is how this kind of name is always bought.</p><p><strong>What changed.</strong> Q3 2026 (11-04): revenue $125.5M, +5% sequentially and +6% year over year; nine-month revenue $352.7M against $340.3M. Gross profit $69.7M on a 55.6% margin. GAAP net income $18.3M ($0.32 diluted) against a $0.02 LOSS a year earlier; non-GAAP $26.1M ($0.46) against $0.36. Operating cash flow $42.6M in the quarter; nine-month operating cash flow $84.6M against $85.3M — i.e. FLAT — with nine-month capex of $12.4M, so nine-month free cash flow ~$72.2M. Nine-month stock-based compensation $26.9M, DOWN from $40.0M. Q4 2026 outlook: revenue $118.0-126.0M, which at the midpoint is BELOW the $125.5M just delivered; GAAP operating margin 10-12%, non-GAAP 19-21%. Dividend to rise to $0.22 per quarter for 2027. Non-GAAP excludes an accrual for a judgment in a legal matter and a Q1 2026 restructuring charge. Jen Lloyd is now CEO following Balu Balakrishnan&#x27;s July 2025 retirement, whose award modification put $8.4M of stock compensation through other operating expenses in 2025, with a $1.2M nine-month credit reversing part of it in 2026.</p><p><strong>Base case.</strong> I underwrite 8% five-year FCFF growth off a stock-compensation-expensed base of $60M, and I am explicit that I treat stock compensation as a real cost — it is 53% of the engine&#x27;s base, and a company paying out $36M a year in equity while buying back stock to hold the count flat is paying cash for it in substance. The base: nine-month operating cash flow of $84.6M less $12.4M of capex annualises to ~$96M of free cash flow for 2026; deducting ~$36M of annual stock compensation leaves ~$60M, and Power Integrations has no debt so there is no interest add-back. On that base, 8% requires revenue to compound roughly 6-7% to ~$640M by 2031 — still below the 2021 peak of $703M — with non-GAAP operating margin widening from ~20% to ~24% on an opex base management is deliberately holding flat. That is the recovery case, not the AI case: it needs the industrial cycle and PowiGaN share gains, and it does not require Power Integrations to win data-centre content. I differ from the naive baseline of -1.9% because that is the five-year revenue CAGR measured from a 2021 semiconductor peak through a trough, which describes the cycle rather than the company. THE GAP IS LARGE AND IT IS NOT A DATA ARTEFACT. At an enterprise value of $2.213bn against a $60M stock-compensation-expensed base, the engine&#x27;s own reverse DCF says the price requires +38.7% five-year FCFF growth (+36.1% on the engine&#x27;s unadjusted $65.3M base). My +8% is a fifth of that. This is the one name in today&#x27;s ten where the discount rate is defensible — beta 1.373 at R-squared 0.244, a working regression — so the gap cannot be waved away as a WACC artefact the way it can on five of the others. Priced through the model my base case gives roughly $18 per share against $44.76. I do not believe a 59% decline is the expected outcome, and I would not short this; what I do believe is that the price requires an inflection of a size that nothing in the filings yet supports, and the honest label for that is rich.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The strongest bear argument is that nothing is actually inflecting and I have mistaken a flat line for a ramp. Nine-month operating cash flow is $84.6M against $85.3M a year earlier — dead flat — while revenue grew only 3.6%. The fourth-quarter revenue guide midpoint of $122M is BELOW the $125.5M just reported, so the sequential growth management highlighted stops immediately. Revenue of ~$475M in 2026 is still 32% below the 2021 peak five years later, which for a company in supposedly secular end-markets (EV, renewables, now AI) is a damning record — those markets grew enormously over that period and Power Integrations did not. The AI power narrative is, so far, entirely in the CEO&#x27;s commentary and not in a single disclosed design win, order or revenue figure. And the one item that genuinely improved — stock compensation falling from $40.0M to $26.9M — is a compensation decision, not operating leverage.</li><li>What would prove it: A disclosed data-centre or 800V DC design win with revenue attached, or four consecutive quarters of sequential revenue growth taking the run-rate above $135M. On the other side, two consecutive quarters of flat-to-down revenue with operating cash flow still flat would settle it against me.</li><li>Already visible today: The bear&#x27;s evidence is visible and it moved my number down. Flat nine-month operating cash flow and a Q4 guide below the Q3 actual are both in the release, and they are why I used 8% rather than the ~12% the medium-term margin case would support. The bull&#x27;s evidence is NOT visible: there is no disclosed AI or data-centre revenue anywhere in the filings. I have therefore underwritten the industrial recovery only.</li><li>Left unresolved: I could not size the legal judgment accrual that non-GAAP excludes, and a judgment large enough to matter would change the cash picture. I also could not find any quantification of Power Integrations&#x27; data-centre opportunity, so the entire bull case rests on management narrative. The honest limit on this verdict is the terminal-growth assumption: <code>forward_dcf</code> fixes terminal growth at 2% with no schema field, and for a 55%-gross-margin analog franchise with genuine IP a higher terminal rate is not unreasonable — at 3% a material part of the gap closes. That is what caps conviction at medium rather than high.</li></ul><p><strong>Key risks.</strong> Nine-month operating cash flow is flat year over year and the Q4 revenue guide midpoint is below the Q3 actual; Revenue remains ~32% below the 2021 peak five years on, in end-markets that grew over the period; The AI and data-centre power thesis is management narrative with no disclosed design win or revenue; Stock compensation at ~$36M a year is over half of true free cash flow; Tariffs give customers a direct incentive to design out content to offset their own cost increases <strong>Watch for.</strong> Any disclosed 800V DC or data-centre design win with revenue attached; Whether Q1 2027 breaks the pattern of flat sequential revenue, and whether operating cash flow finally rises; The size and resolution of the legal judgment accrual excluded from non-GAAP</p><p><strong>Data quality.</strong> This is the cleanest extract of the ten and the only one whose WACC I can defend, which is why it is the only fcff name today carrying a number. Beta 1.373 at R-squared 0.244 is a working regression — the best fit in today&#x27;s ten and the only one comfortably above the ~0.15 threshold the BETA_MIN_R2 work established — giving a 12.63% WACC appropriate for a cyclical analog semiconductor company. No debt, so no interest add-back and no missing-debt exposure. Two flags, and I resolved both. (1) <code>stock_comp_is_53%_of_fcff</code> — correct and material; I have expensed it, which is the conservative treatment, and said so. (2) <code>possible_peak_cycle_base</code> READS BACKWARDS, the ITRI failure for the third time in today&#x27;s ten: the newest free cash flow at 1.9x the oldest is a RECOVERY from the 2023-24 semiconductor trough ($44.9M, $63.9M, $87.1M), not a peak, and 2026 is running higher still at ~$96M. CORRECTION TO MY OWN FIRST PASS, recorded because it nearly produced a wrong verdict: I initially estimated the growth the price requires at ~+9.7% using a Gordon-growth shortcut and was about to record no_edge. That was wrong. The engine prices a FIVE-YEAR explicit stage and then drops to a FIXED 2% terminal, so a perpetuity formula overstates the value of a high explicit growth rate by a wide margin at a 12.63% discount rate. Re-run through <code>valuation.implied_growth</code> the correct figure is +38.7% on my $60M base and +36.1% on the engine&#x27;s own, which is what the brief printed all along. The lesson is that the reverse-DCF number in the brief must be re-derived with the engine&#x27;s own function, never by hand. I have overridden the base to $60M, which is the 2026 run-rate NET of stock compensation; note the override is LOWER than the engine&#x27;s $65.3M even though the gross run-rate is higher, because expensing stock compensation more than offsets the base-year correction, and it therefore makes the recorded gap slightly WIDER rather than narrower — the conservative direction for a rich verdict is the opposite, so read the recorded fair value as the low end of a range whose top is the ~$20 the unadjusted base would give.</p><p><em>Horizon: 36 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/833640/000083364026000156/powi-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/833640/000083364026000156/powi-20260930.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104.htm</a></li></ul></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Information%20Technology/POWI.md'>research/Information Technology/POWI.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

@@ -1,0 +1,57 @@
+{
+  "ticker": "BEAM",
+  "date": "2026-12-04",
+  "sector": "Health Care",
+  "name": "BEAM THERAPEUTICS",
+  "method": "fcff",
+  "verdict": "no_model",
+  "conviction": "low",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 28.510000228881836,
+  "market_implied_growth": null,
+  "cohort_pct": null,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The argument against refusing is that the comparables table is right there and says the stock is roughly fairly valued: a $25.47 blend against $28.51, a -10.7% gap, from EV/sales at 14.4x against a 4.5x cohort median and price/tangible book at 3.1x against 3.9x. One could argue that a 3.1x tangible book on a company that is mostly cash is a meaningful anchor and that the engine has information it is throwing away.",
+    "what_would_prove_it": "Nothing available could make that table informative, which is the point. It would require the cohort to be composed of companies at a comparable stage with comparable revenue quality, and the Health Care bucket is explicitly not ranked.",
+    "already_visible": "The table refutes itself. The two rows straddle the price in OPPOSITE directions \u2014 EV/sales at the median says $15.17 (-47%) while price/tangible book says $35.76 (+25%) \u2014 which is the exact disqualifying condition the RIOT/EPRT rule names, and the cohort is unranked on top of it. Worse, the EV/sales row is applied to collaboration and licence revenue, not product revenue: Beam has no product. EV/sales of 14.4x on a pre-commercial company's collaboration income is, in the project documentation's own phrase, noise with a decimal point. And the price/tangible book row is largely pricing the cash pile at a multiple, which is circular. The blend of $25.47 is the average of two meaningless numbers.",
+    "unresolved": "Why the stock rose 19.6% in the five sessions to 2026-12-03. The news store holds nothing on this company after 2026-09-10 \u2014 four items whose newest is 85 days old \u2014 and my own searches surfaced only the 2026-11-10 pivotal readout and the ~6.9% decline that followed it. A near-20% move in a week on a company expecting a landmark BLA within weeks is exactly the kind of thing I should be able to explain and cannot."
+  },
+  "what_changed": "Q3 2026 (11-03): cash, cash equivalents and marketable securities $1.0bn against $1.2bn at 2025-12-31. Nine-month net cash used in operating activities $305.4M against $261.8M, on a nine-month net loss of $351.4M against $323.0M \u2014 a burn running at roughly $400M a year and widening. Runway stated into mid-2029, conditional on drawing an additional $200M from the Sixth Street facility and on satisfying the conditions attached to it. The runway is explicitly scoped to cover the potential launch of risto-cel in sickle cell, the BEAM-302 pivotal programme in AATD and clinical proof of concept for BEAM-304 in PKU. On 2026-11-10 Beam reported positive topline pivotal BEACON data \u2014 all primary efficacy and safety endpoints met \u2014 and the stock FELL ~6.9% that session, attributed in coverage to a weaker Q3, profit-taking and residual regulatory uncertainty. BLA timing is 'as early as year-end 2026' in the company's own language, though a later investor-conference summary points to as early as January 2027. BEAM-302 updated Phase 1/2 data was presented at the European Respiratory Society Congress on 2026-09-08.",
+  "consensus_case": "At $28.51 and a $3.0bn market capitalisation against $1.0bn of cash, the market is paying roughly $2.0bn of enterprise value for a first-in-class position in base editing with a near-term regulatory event. The case is specific: risto-cel (formerly BEAM-101) met all primary efficacy and safety endpoints in the BEACON pivotal trial at the prespecified interim analysis, and a biologics licence application \u2014 which would be the first BLA ever filed for a base-editing therapy \u2014 is expected as early as year-end 2026, with updated BEACON data due by then too. Behind it sit BEAM-302 for alpha-1 antitrypsin deficiency, which has already shown restored AAT levels and is heading into a pivotal plan with an accelerated-approval path discussed publicly, and BEAM-304 for PKU approaching clinical proof of concept. Financing is arranged rather than hoped for: $1.0bn on hand plus a senior secured facility with Sixth Street of up to $500M, $200M of which is expected to be drawn and $100M of which is tied to FDA acceptance of the risto-cel BLA, funding the plan into mid-2029. A buyer is paying for a platform with three shots and the money to take them.",
+  "base_case_rationale": "No cash-flow valuation is possible and none should be attempted. Beam has no product revenue, consumes roughly $400M of cash a year, and the nine-month net loss of $351.4M is the operating reality; normalised FCFF is deeply negative in every year of the window and EBITDA is negative, so the engine's gates refuse correctly. The value of this company is the probability-weighted present value of three binary clinical and regulatory outcomes plus a platform option, and nothing in a two-stage FCFF model or a sector multiple speaks to that. Writing down a growth rate here would be inventing a fair value for a no_model name, which the standing rules forbid and which would be the single most misleading thing I could put on the dashboard for this ticker.",
+  "key_risks": [
+    "Cash burn of ~$400M a year and widening, against $1.0bn on hand",
+    "The mid-2029 runway depends on drawing $200M more from Sixth Street, including a $100M tranche conditional on FDA acceptance of the risto-cel BLA",
+    "Approved sickle-cell gene therapies have shown that approval does not imply commercial uptake",
+    "The entire valuation rests on binary regulatory and clinical outcomes that no cash-flow model can represent",
+    "The stock fell on positive pivotal data, which says positioning rather than science may drive the next move"
+  ],
+  "watch_for": [
+    "Submission and then FDA ACCEPTANCE of the risto-cel BLA \u2014 acceptance also releases the $100M Sixth Street tranche",
+    "Updated BEACON data due by year-end 2026",
+    "The BEAM-302 pivotal design agreed with the FDA, and whether accelerated approval is granted as a path"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-20261103.htm",
+    "https://www.stocktitan.net/news/BEAM/beam-therapeutics-announces-positive-topline-pivotal-data-from-3hi71xhokyvy.html",
+    "https://finance.yahoo.com/healthcare/articles/beam-stock-falls-7-despite-170600361.html",
+    "https://finance.yahoo.com/healthcare/articles/beam-therapeutics-presents-updated-clinical-100000543.html"
+  ],
+  "flags": [
+    "negative_fcf_year_in_window",
+    "nonpositive_normalized_fcff",
+    "negative_ebitda_valued_on_revenue_or_gross_profit_only"
+  ]
+}

@@ -1,189 +1,54 @@
 {
   "ticker": "LE",
-  "date": "2026-09-04",
+  "date": "2026-12-04",
   "sector": "Consumer Discretionary",
   "name": "LAND END",
   "method": "fcff",
-  "verdict": "no_edge",
-  "conviction": "low",
-  "final_growth": 0.02,
-  "bear_growth": -0.06,
-  "bull_growth": 0.08,
+  "verdict": "rich",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": -0.15,
+  "bull_growth": 0.06,
   "rotce_override": null,
-  "horizon_months": 24,
-  "price_at_verdict": 10.819999694824219,
-  "market_implied_growth": -0.19776549517192615,
-  "cohort_pct": 87.5,
+  "horizon_months": 18,
+  "price_at_verdict": 7.159999847412109,
+  "market_implied_growth": -0.2919568477097739,
+  "cohort_pct": 95.9,
   "priced": {
-    "ok": true,
-    "method": "fcff",
-    "analyst_growth": 0.02,
-    "market_implied_growth": -0.19776549517192615,
-    "growth_delta": 0.21776549517192614,
-    "fair_value": 11.845257649325717,
-    "price": 10.819999694824219,
-    "gap": 0.09475582101836233,
-    "fair_value_band": {
-      "low": 10.73297845548137,
-      "point": 11.845257649325717,
-      "high": 13.236537643480279
-    },
-    "fcff_base_used": 30000000,
-    "base_overridden": true,
-    "scenarios": {
-      "ok": true,
-      "wacc_point": 0.10973304683052,
-      "wacc_steps": [
-        -0.02,
-        -0.01,
-        0.0,
-        0.01,
-        0.02
-      ],
-      "fcff_base_used": 30000000,
-      "price": 10.819999694824219,
-      "grid": [
-        {
-          "case": "bear",
-          "growth": -0.06,
-          "cells": [
-            {
-              "wacc": 0.08973304683052,
-              "fair_value": 10.770025160711857,
-              "gap": -0.004618718624943008
-            },
-            {
-              "wacc": 0.09973304683052,
-              "fair_value": 9.570908457210068,
-              "gap": -0.11544281634422382
-            },
-            {
-              "wacc": 0.10973304683052,
-              "fair_value": 8.63730904865244,
-              "gap": -0.20172742215657136
-            },
-            {
-              "wacc": 0.11973304683052,
-              "fair_value": 7.889429604374544,
-              "gap": -0.2708475206197577
-            },
-            {
-              "wacc": 0.12973304683052,
-              "fair_value": 7.2765570391955,
-              "gap": -0.32749008831522763
-            }
-          ],
-          "fair_value_at_point_wacc": 8.63730904865244,
-          "gap_at_point_wacc": -0.20172742215657136
-        },
-        {
-          "case": "base",
-          "growth": 0.02,
-          "cells": [
-            {
-              "wacc": 0.08973304683052,
-              "fair_value": 15.026847956082264,
-              "gap": 0.38880299259808715
-            },
-            {
-              "wacc": 0.09973304683052,
-              "fair_value": 13.236537643480279,
-              "gap": 0.22333992761682042
-            },
-            {
-              "wacc": 0.10973304683052,
-              "fair_value": 11.845257649325717,
-              "gap": 0.09475582101836233
-            },
-            {
-              "wacc": 0.11973304683052,
-              "fair_value": 10.73297845548137,
-              "gap": -0.008042628631909854
-            },
-            {
-              "wacc": 0.12973304683052,
-              "fair_value": 9.823423823830622,
-              "gap": -0.0921049814326993
-            }
-          ],
-          "fair_value_at_point_wacc": 11.845257649325717,
-          "gap_at_point_wacc": 0.09475582101836233
-        },
-        {
-          "case": "bull",
-          "growth": 0.08,
-          "cells": [
-            {
-              "wacc": 0.08973304683052,
-              "fair_value": 19.15095549305131,
-              "gap": 0.7699589679482366
-            },
-            {
-              "wacc": 0.09973304683052,
-              "fair_value": 16.778984690168045,
-              "gap": 0.5507380003156863
-            },
-            {
-              "wacc": 0.10973304683052,
-              "fair_value": 14.937722216683348,
-              "gap": 0.38056586303129514
-            },
-            {
-              "wacc": 0.11973304683052,
-              "fair_value": 13.467444687685102,
-              "gap": 0.24468069016002802
-            },
-            {
-              "wacc": 0.12973304683052,
-              "fair_value": 12.26665555083489,
-              "gap": 0.13370202373505458
-            }
-          ],
-          "fair_value_at_point_wacc": 14.937722216683348,
-          "gap_at_point_wacc": 0.38056586303129514
-        }
-      ],
-      "summary": {
-        "bear": -0.20172742215657136,
-        "base": 0.09475582101836233,
-        "bull": 0.38056586303129514
-      },
-      "downside": -0.32749008831522763,
-      "upside": 0.7699589679482366
-    },
-    "fundamentals_source": "store",
-    "flags": []
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
   },
-  "parse_notes": [],
+  "parse_notes": [
+    "no usable final_growth"
+  ],
   "devils_advocate": {
-    "strongest_counter": "The bear case on my own conclusion is that I am under-crediting the transaction. Lands' End converted an unmonetised intangible into $300M of cash, extinguished $234M of debt and ~$30M a year of interest, and kept 50% of the upside on a brand it could never have licensed globally on its own. The $50M royalty is roughly offset by the interest it eliminated, so the net cash cost of the deal to LE is small, and in exchange it gained a partner with a $45.00-per-share view of the equity. On that reading the FCFF base is not $30M but closer to $45M, growth is higher, and the stock at 5.5x EBITDA with a strategic holder at 7.2% is genuinely cheap.",
-    "what_would_prove_it": "Two things, both observable within four quarters: JV equity-method income and cash distributions to LE scaling materially above the $4.2M/quarter and $2.4M/half seen so far \u2014 that is the only evidence that the 50% retained stake is worth more than the royalty it costs; and adjusted EBITDA holding the guided $62-70M in FY2027 without a tariff-refund tailwind, on a full twelve months of royalty.",
-    "already_visible": "Partially, and it cuts both ways. The interest-for-royalty swap is real and roughly neutral in cash. But Q2 adjusted EBITDA FELL $4M year on year on +3% revenue and +320bp of gross margin \u2014 which is the signature of the royalty landing on the P&L faster than the interest saving lands below it. And the company cut the top of its revenue range in the same release. The JV income is real but small.",
-    "unresolved": "I could not determine what the JV's third-party licensing pipeline actually contains, because that lives in WHP Global's plans and not in any Lands' End filing. That is the single input that decides whether the retained 50% stake is worth more or less than the royalty stream it costs, and I have no basis to value it. I have therefore given it no value, which is a conservative choice I cannot defend as correct."
+    "strongest_counter": "The strongest case against a rich verdict is the balance sheet item the FCFF model cannot see: Lands' End carries its 50% interest in LE Topco LLC at $374.6M, which is 1.8x the entire equity market capitalisation of $211.5M, and that stake earned $6.583M of equity-method income in the third quarter alone \u2014 up from $4.2M in the second, and annualising above $26M and rising. On a sum-of-the-parts view the brand JV alone, at anything near carrying value, covers the market capitalisation and the $113.8M of net debt with room to spare, which means the market is ascribing a deeply NEGATIVE value to a $1.3bn-revenue operating business that still generates $34-38M of adjusted EBITDA. And WHP Global \u2014 a sophisticated outside buyer who paid $300M for the controlling half of the brand \u2014 tendered for $100M of LE shares at $45.00 in April 2026. On that framing Q3 is a warm-October, botched-warehouse quarter inside a structurally transformed company, and $7.16 is the stub mispriced.",
+    "what_would_prove_it": "Cash distributions from the JV to Lands' End, as distinct from equity-method income. Income on a 50% non-controlling interest in an entity you do not control is an accounting entry; a distribution is money. The 10-Q discloses distributions received and whether they exceed cumulative earnings (the excess being a return OF investment), and scaling distributions would settle whether the $374.6M carrying value is an asset or a number. The second test is the guided Q4 adjusted EBITDA of $28.5-32.5M, which is the first quarter where a clean holiday result could re-establish a base.",
+    "already_visible": "The JV income is visible and it is the one thing working: $6.583M in Q3 against $4.2M in Q2 clears the ~$4M-per-quarter bar the prior pass set, so THAT test passed in the bull's favour. But two things cut hard the other way and they are why the red team did not win outright. First, the equity-method income is already INSIDE the adjusted EBITDA I am capitalising \u2014 it sits in operating income \u2014 so crediting the JV separately would double-count it; strip it out and the operating business generates roughly $25M of EBITDA against $40M of capex. Second, the carrying value is not a market value: it was struck at fair value when the $491.6M gain was booked, and the filing says WHP bought a 50% CONTROLLING stake, so LE holds an illiquid minority in an entity it does not direct. The prior pass flagged exactly that and gave it no value; I have reached the same conclusion for the same reason, now with a number attached to it.",
+    "unresolved": "I did not extract the cash distributions received from the JV, which is the single observable that would value the $374.6M stake, and that is the main thing I would want checked before anyone acts on this. I also cannot split the $143M nine-month operating cash outflow between the cash tax on the WHP gain (one-time) and inventory and operating deterioration (recurring) \u2014 the release attributes it to both without separating them \u2014 and that split decides whether the ABL draw reverses in Q4."
   },
-  "what_changed": "Everything that matters, and none of it is in the model's cash-flow window. (1) 2026-04-01: the WHP Global transaction closed \u2014 IP contributed to LE Topco LLC, 50% sold for $300M, long-term license back with a $50.0M/yr guaranteed minimum royalty through contract year 11, then +1%/yr through year 21. Royalty expense attributable to the JV was $15.4M in Q2 alone and $18.9M for the half; equity-method income from the JV was $4.2M in Q2 and $4.4M for the half. (2) Same date: the $234.0M term loan repaid in full, with a $2.3M prepayment premium and $6.9M of unamortized cost written off, a $9.2M loss on extinguishment. (3) Same date: WHP Global tendered for $100M of LE shares at $45.00 per share \u2014 roughly triple the market price \u2014 taking 7.2%; the 10-Q states the excess over trading price was accounted for as part of the transaction consideration, so this is deal economics, not a market quote. (4) 2026-09-03 Q2: revenue $302M (+2.7%), gross margin +320bp to 52%, US e-commerce +9%, but adjusted EBITDA $11M (down $4M YoY) and adjusted EPS missed by 10%. GAAP profitability was rescued by a $24.9M tariff refund \u2014 the fourth IEEPA-refund name this engine has seen after ANF, CRI and ENS. (5) FY2026 guidance: revenue $1.30-1.35B, adjusted EBITDA $62-70M, adjusted EPS $0.44-0.72; the high end of the revenue range was cut.",
-  "consensus_case": "Lands' End is no longer the company its cash-flow history describes. On 2026-04-01 it contributed all of its brand intellectual property to a joint venture, sold 50% of that JV to WHP Global for $300M cash, and licensed its own brand back under a guaranteed minimum royalty of $50.0M per year running through fiscal 2036. It used $234.0M of the proceeds to repay its term loan in full. The market's price says: this is a ~$1.33B revenue apparel business with a mid-single-digit EBITDA margin, no owned brand, a fixed $50M annual royalty that ranks ahead of equity, an ABL drawn $60.0M, tariff exposure, and revenue that has compounded at -1.7% over four years. FY2026 guidance of $62-70M adjusted EBITDA against a $333M market cap and ~$37M net debt is roughly 5.5x EV/EBITDA \u2014 a fair multiple for a structurally shrinking cataloguer whose brand economics are now shared 50/50 with a licensing partner. The Q2 print supports that reading: revenue $302M (+3%), but adjusted EBITDA fell $4M year on year to $11M and the top end of the full-year revenue outlook was cut.",
-  "base_case_rationale": "The engine's $71.3M FCFF base cannot be used and I have replaced it. Two independent reasons: the three-year window [$20.4M, $15.4M, $95.6M] predates the $50M annual royalty entirely, and $27.5M of the $71.3M is an after-tax add-back of FY2025 interest on a term loan that no longer exists. The right forward base is management's own guidance: adjusted EBITDA of $62-70M (which is struck after royalty expense, since royalty sits in other cost of goods sold), less capex that has run $29-38M, less modest cash taxes and ~$5M of ABL interest. That lands at roughly $30M of unlevered free cash flow, which is what I have used as fcff_base_override. On growth: revenue is guided flat to slightly down and has compounded at -1.7% for four years, but gross margin is genuinely expanding (+320bp in Q2) on a mix shift to owned e-commerce and Outfitters, and the $50M royalty is FIXED \u2014 so every incremental gross profit dollar above it drops through. Flat revenue with 50-100bp of annual margin expansion produces low-single-digit FCFF growth. I use 2%, deliberately below the naive -1.7% baseline in the sense that matters (the baseline applies revenue decline to a cash-flow base that no longer exists) and deliberately below any operating-leverage story I cannot yet see in the numbers.",
+  "what_changed": "Q3 FY2026 reported 2026-12-03 (quarter ended October 30), after both the engine's 2026-07-31 balance sheet and its entire FCFF window \u2014 and it settled all three tests the 2026-09-04 pass nominated. Net revenue $298.8M (-5.9%); gross margin -1,010bp to 41.7%, of which ~600bp is the WHP JV royalty and ~200bp warehouse-system fulfilment cost; ADJUSTED EBITDA $544 THOUSAND against $30,272 thousand (-98%); net loss $25.7M ($0.88/sh); nine-month operating LOSS $51.3M against +$18.4M income, including $39.6M of other operating expense against $7.5M. Nine-month net income of $308.5M exists only because of a $491.6M gain on the WHP transaction. Interest expense fell to $1.7M in the quarter from $9.4M, and to $8.2M from $27.9M for nine months \u2014 the term loan is genuinely gone. Cash $17.2M against $36.3M; inventories $396.4M (+14%); NINE-MONTH NET CASH USED IN OPERATING ACTIVITIES $143M against $15.2M. ABL borrowings $131.0M with $82.7M of availability, against $75.0M and $115.1M a year earlier. Equity method investment income $6.583M in the quarter and $11.022M for nine months, with the 50% stake in LE Topco LLC carried at $374.610M. GUIDANCE CUT: FY2026 revenue $1.28-1.31bn, adjusted EBITDA $34.0-38.0M (against the $62-70M the prior pass underwrote), adjusted net result between a $2.0M loss and $2.0M of income, capex ~$40.0M; Q4 revenue $440-470M and adjusted EBITDA $28.5-32.5M. Four 8-K item 5.02 officer changes since June 2026.",
+  "consensus_case": "At $7.16, down 54.4% over twelve months, the market is pricing the operating stub of Lands' End as close to worthless and the retained brand stake as illiquid. The arithmetic supports it. The WHP Global transaction brought in $300M and retired the $234.0M term loan, but it sold the brand's economics: the royalty structure took 600bp off third-quarter gross margin on its own, permanently. Add 200bp of warehouse-management-system remediation that management's own guidance says continues, and Q3 gross margin fell 1,010bp to 41.7%, adjusted EBITDA fell from $30.3M to $544 THOUSAND, and the nine-month operating line swung from +$18.4M to a $51.3M LOSS. Management then cut full-year adjusted EBITDA guidance to $34.0-38.0M against approximately $40.0M of capital expenditure \u2014 i.e. the whole enterprise generates no free cash flow this year. It funded that with the revolver: ABL borrowings went from $75.0M a year ago to $131.0M, leaving $82.7M of availability against a covenant that bites below roughly $22.5M. A $211M equity value on a business consuming cash into its own peak selling season is a solvency-adjusted price, not a pessimistic one.",
+  "base_case_rationale": "The prior pass's $30.0M FCFF base and $11.85 fair value are WITHDRAWN, and the reason is the number that pass itself nominated as its test. It asked for 'Q3 (holiday-quarter) adjusted EBITDA against the guided $14-18M \u2014 the first clean quarter with a full royalty and no tariff refund'. Q3 adjusted EBITDA came in at $544 thousand. Management then cut full-year adjusted EBITDA guidance from $62-70M to $34.0-38.0M against ~$40.0M of capital expenditure, so unlevered free cash flow for FY2026 is approximately NEGATIVE $4M before interest and tax \u2014 there is no $30M base. The recovery case is the most I can defend: if the ~200bp of warehouse-system cost (about $26M a year on $1.3bn of revenue) fully reverses and revenue stops declining, normalised adjusted EBITDA is ~$60M, less $40M of capex, giving ~$20M of unlevered free cash flow. Priced through the engine's own model at +2% growth and an 11.15% WACC against a CORRECTED enterprise value \u2014 market cap $211.5M plus $131.0M of ABL less $17.2M of cash \u2014 that $20M base is worth about $3.70 per share. The sensitivity is the whole story: a $12M base gives $0.65, $18M gives $2.83, $25M gives $5.36, and it takes a $30M base to reach $7.18, i.e. today's price. Every base I can defend from the company's own guidance puts fair value at or below the market price, which is why this is rich rather than unmodellable, and why the direction is adverse even though the magnitude is not knowable.",
   "key_risks": [
-    "The $50M/yr guaranteed minimum royalty is fixed through fiscal 2036 and ranks ahead of equity in a downturn",
-    "Tariffs: Q2 GAAP profit depended on a $24.9M one-time IEEPA refund that does not repeat",
-    "Revenue has compounded at -1.7% for four years and the top end of FY2026 guidance was just cut",
-    "ABL drawn $60.0M into the seasonal holiday build, with $11.3M of letters of credit",
-    "The retained 50% JV stake is illiquid and LE does not control it \u2014 WHP bought a controlling economic position in the brand"
+    "FY2026 guided adjusted EBITDA of $34.0-38.0M against ~$40.0M of capex: the enterprise generates no free cash flow this year",
+    "ABL availability of $82.7M against a covenant trigger near $22.5M, entering the quarter with the largest inventory position in years",
+    "600bp of gross margin permanently transferred to the WHP JV royalty, making every pre-2026 margin and cash flow non-comparable",
+    "Warehouse management system costs are in their fourth consecutive quarter and are in FY2026 guidance with no stated end",
+    "The $374.6M JV carrying value is an illiquid 50% non-controlling interest in an entity WHP Global controls",
+    "Four officer changes by 8-K item 5.02 in five months"
   ],
   "watch_for": [
-    "Q3 (holiday-quarter) adjusted EBITDA against the guided $14-18M \u2014 the first clean quarter with a full royalty and no tariff refund",
-    "JV equity-method income and cash distributions scaling above ~$4M/quarter, which is the only proof the retained stake has value",
-    "Any change in the ABL balance above the $60.0M drawn at 2026-07-31"
+    "CASH DISTRIBUTIONS from LE Topco to Lands' End, not equity-method income \u2014 the only test of whether the $374.6M carrying value is an asset",
+    "Q4 FY2026 adjusted EBITDA against the guided $28.5-32.5M, and the year-end ABL balance against $131.0M",
+    "Whether the ~200bp warehouse-system cost comes out of FY2027 gross margin as management implies"
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000799288/000119312526381873/le-20260731.htm",
-    "https://www.globenewswire.com/news-release/2026/09/03/3355736/30720/en/lands-end-announces-second-quarter-fiscal-2026-results.html",
-    "https://investors.landsend.com/news-releases/news-release-details/lands-end-and-whp-global-complete-joint-venture-accelerate",
-    "https://www.retailtouchpoints.com/features/mergers-and-acquisitions/whp-global-pays-300-million-for-lands-end-ip-plus-50-stake-in-new-joint-venture",
-    "https://finance.yahoo.com/markets/stocks/articles/lands-end-inc-le-q2-210059024.html",
-    "data/adhoc/LE/2026-09-03-10-Q-le-20260731.htm.txt (fetched via adhoc-fetch)",
-    "data/adhoc/LE/2026-09-03-EX-99.1.txt"
+    "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/799288/000119312526486951/le-20261030.htm",
+    "https://www.sec.gov/Archives/edgar/data/799288/000119312526380961/le-ex99_1.htm",
+    "https://wwd.com/business-news/retail/lands-end-reports-q3-declines-lowers-full-year-forecast-1239478874/",
+    "https://www.supplychaindive.com/news/lands-end-continues-backlog-recovery-from-wms-hiccup/829953/"
   ],
   "flags": [
     "interest_expense_implies_no_debt_found_on_reported_debt_debt_likely_understated",

@@ -1,0 +1,55 @@
+{
+  "ticker": "MGEE",
+  "date": "2026-12-04",
+  "sector": "Utilities",
+  "name": "MGE ENERGY",
+  "method": "fcff",
+  "verdict": "no_model",
+  "conviction": "low",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 79.79000091552734,
+  "market_implied_growth": null,
+  "cohort_pct": null,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The argument for engaging rather than refusing is that the multiples table is not actually useless here: unlike the pre-revenue cases the engine usually refuses, both rows agree. EV/sales values MGE Energy at $67.27 at the cohort median and price/tangible book at $75.80, a reasonably tight band around a $71.53 blend against a $79.79 price \u2014 a consistent ~10% premium to the Utilities cohort on two independent measures. If a reader takes that at face value, MGE Energy is modestly expensive and the name is a mild 'rich' rather than a refusal.",
+    "what_would_prove_it": "Whether the ~10% premium is explained by a higher earned return on equity and faster rate-base growth than the cohort, or whether it is unexplained multiple. That requires the allowed and earned ROE and the rate-base growth plan against peers \u2014 none of which is in the brief or the quarterly release.",
+    "already_visible": "Not from the material available. What IS visible is the reason the comparison cannot carry weight: the cohort is explicitly 'not ranked \u2014 too few comparable Utilities names', with n=30 on EV/sales and n=29 on price/tangible book, and EV/sales on a regulated utility prices a revenue line that is a pass-through of fuel and purchased power rather than an economic top line. The p25-to-p75 range on EV/sales alone spans $35.98 to $86.48, a 2.4x band. A 10% 'premium' inside that is noise.",
+    "unresolved": "Everything that would decide the name: the allowed and earned return on equity, the five-year rate-base growth plan, and the regulatory calendar. None of it is in the brief, and MGE Energy's quarterly release does not provide it. I did not dispatch for the rate filings because a rate case would not change the conclusion that a DCF on negative free cash flow is the wrong instrument."
+  },
+  "what_changed": "Q3 2026 (11-04): GAAP earnings $56.4M or $1.48 per diluted share against $44.5M and $1.22. Operating revenues $190.4M against $175.7M; operating income $58.1M. Electric segment earnings up $11.6M on strategic capital investment that grew rate base, 'largely driven by the successful deployment of key renewable energy projects', with AFUDC equity on Koshkonong, High Noon, Sunnyside and other early development projects up $3.3M year over year. Gas net income flat. Earnings also benefited from ~$2.2M of higher investment gains, including returns from venture capital funds. 8-K of 2026-10-05 (items 1.01/2.03): MGE Energy and Madison Gas and Electric amended and restated their credit agreements to extend maturities to 2031 and increased the aggregate commitments on one MGE facility with JPMorgan from $90M to $210M \u2014 a liquidity expansion consistent with the construction programme, on otherwise unchanged terms.",
+  "consensus_case": "At $79.79 MGE Energy trades at roughly 2.0x book and ~18-20x earnings, a premium to its utility peers, and the premium is the thesis rather than a mistake. This is a small, single-jurisdiction Wisconsin utility with an unusually constructive regulator, a long record of annual dividend increases, and a rate base growing through a defined renewable build \u2014 Koshkonong, High Noon, Sunnyside and earlier-stage projects. Third-quarter GAAP earnings rose to $56.4M ($1.48 per diluted share) from $44.5M ($1.22), with the electric segment up $11.6M on rate-base growth and $3.3M of that increase coming from higher AFUDC equity on construction in progress. Buyers of regulated utilities are buying a contracted, inflation-linked return on an expanding asset base, and they pay up for the jurisdictions where the allowed return is actually earned. Nothing about the price looks anomalous.",
+  "base_case_rationale": "No FCFF number is appropriate or possible here, and that is a property of the business model rather than a data failure. A rate-regulated utility in a rate-base growth phase deliberately spends more on capital expenditure than it generates from operations, because every dollar of approved capital earns a regulated return for decades \u2014 so CFO minus capex is negative by design, the engine's gates correctly refuse, and the refusal is the right answer rather than a gap to be filled. The company's own disclosure makes the point: a material part of the earnings increase is AFUDC equity, which is a non-cash return accrued on construction in progress and recovered later in rates. Valuing MGE Energy requires price against rate base and the allowed versus earned return on equity, which this engine does not model and which the brief does not supply. I will not manufacture a growth rate for a framework that does not apply.",
+  "key_risks": [
+    "Rate-case risk: a disallowance or an allowed-ROE cut on the renewable programme",
+    "Rising interest rates raise both the financing cost of the build and the discount rate applied to a bond-proxy equity at 2.0x book",
+    "Single-jurisdiction concentration in Wisconsin",
+    "Execution and cost risk on Koshkonong, High Noon and Sunnyside",
+    "A rising share of earnings from AFUDC equity, which is non-cash and recovered only later in rates"
+  ],
+  "watch_for": [
+    "The next Public Service Commission of Wisconsin rate order: allowed ROE, equity layer and treatment of the renewable programme",
+    "Any disclosure of a multi-year rate-base growth plan or a data-centre load commitment",
+    "Whether AFUDC equity keeps rising as a share of reported earnings"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1161728/000119312526446285/mgee-ex99_1.htm",
+    "https://www.sec.gov/Archives/edgar/data/1161728/000119312526446283/mgee-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1161728/000119312526414025/mgee-20261001.htm"
+  ],
+  "flags": [
+    "negative_fcf_year_in_window",
+    "lumpy_fcff_spread_15.3x_of_mean",
+    "nonpositive_normalized_fcff"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ticker": "NHC",
+  "date": "2026-12-04",
+  "sector": "Health Care",
+  "name": "NATIONAL HEALTHCARE CORP",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "low",
+  "final_growth": null,
+  "bear_growth": -0.04,
+  "bull_growth": 0.07,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 189.16000366210938,
+  "market_implied_growth": 0.13556540969140507,
+  "cohort_pct": 43.7,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The case against my 'the engine is wrong, it's fair' conclusion is that the engine's rich verdict might be right for a reason the engine never considered: the 2026 cash flow is not a run-rate at all. Nine-month operating cash flow of $205.0M is flattered by the lease buyout (rent leaves operating cash flow, principal goes to financing), by $35.7M of capex that is far below the $37.4M of nine-month depreciation on a newly enlarged owned-property base, and by whatever working capital the transaction moved. Meanwhile the number that cannot be dressed up \u2014 nine-month net income attributable to NHC \u2014 FELL, from $95.2M to $89.8M. A company whose earnings are falling while its reported operating cash flow rises 22% deserves scepticism, and capitalising the cash flow rather than the earnings is precisely the error that produces false buys.",
+    "what_would_prove_it": "FY2026 capex against depreciation now that the facilities are owned, and FY2027 operating cash flow once the lease conversion has fully anniversaried. If capex steps up toward or above depreciation and operating cash flow settles back toward $200M, the $247M forward FCFF I computed is too high and the engine's rich verdict survives on better reasoning than its own.",
+    "already_visible": "Partly, and it won the argument against calling this cheap. Capex of $35.7M against $37.4M of depreciation for nine months is already below replacement on an owned estate \u2014 the CTOS/WLFC test applied here says capex sitting below depreciation closes a maintenance-versus-growth question against the owner. And the nine-month earnings decline is visible in the filing. What is NOT visible is any management guidance, any earnings release, or any explanation of the new borrowing: NHC discloses the minimum, and the lease buyout has to be inferred from the rent, interest and depreciation lines rather than read anywhere.",
+    "unresolved": "NHC files no earnings release and gives no guidance, so I have no management view on anything. I could not find the 8-K or agreement describing the facility purchase that caused the rent-to-interest shift, so I cannot size it or confirm my interpretation. I also could not establish how large NHC's long-term marketable-securities portfolio is; per the documented defect, enterprise value deducts only cash and SHORT-TERM investments, so if that portfolio is material the $3.555bn enterprise value is too high and the name is cheaper than I have concluded."
+  },
+  "what_changed": "Q3 2026 (10-Q filed 11-05): nine-month net operating revenues $1,197.8M (+5.9%), income from operations $121.8M against $95.2M (+28%), but facility rent fell to $1.365M in Q3 from $11.345M while interest expense rose to $6.991M from $1.456M and depreciation to $14.576M from $11.158M \u2014 a lease-to-own conversion that accounts for most of the apparent operating gain. Q3 net income attributable to NHC $13.6M ($0.85 diluted) against $39.2M, after $17.6M of unrealised LOSSES on marketable equity securities against $20.8M of gains a year earlier; nine-month $89.8M against $95.2M, i.e. DOWN. Nine-month net cash provided by operating activities $205.0M against $168.3M, capex $35.7M, so nine-month free cash flow ~$169.3M. Weighted-average basic shares 15.64M. 8-K of 2026-11-05: quarterly dividend raised to 67 cents, payable 2027-01-29. As of 2026-11-01 the estate is 80 skilled nursing facilities (10,323 beds), 26 assisted living communities, nine independent living communities, three behavioural health hospitals, 34 homecare and 33 hospice agencies. No earnings press release is issued \u2014 the 8-K exhibits are dividend announcements only.",
+  "consensus_case": "At $189.16 the market is paying ~16x a current-year free cash flow run-rate for the oldest publicly traded long-term care company, and the price embeds the view that 2026's margin is as good as skilled nursing gets. The operating improvement is real \u2014 nine-month income from operations $121.8M against $95.2M \u2014 but a large part of it is a bookkeeping change rather than a business one: facility rent collapsed from $11.3M to $1.4M in the third quarter while interest expense rose from $1.5M to $7.0M and depreciation from $11.2M to $14.6M, which is a lease buyout converting rent into debt service and depreciation. Strip that and third-quarter income from operations was roughly flat year over year. The business is also a reimbursement business: 80 skilled nursing facilities with 10,323 beds funded largely by Medicare and Medicaid, into state budgets under pressure and federal minimum-staffing rules, with patient-care liability its own named risk. And GAAP earnings are partly a mark \u2014 $17.6M of unrealised losses on marketable equity securities turned a $39.2M prior-year quarter into $13.6M. A mid-teens multiple on a peak reimbursement cycle with no pricing power is not obviously wrong.",
+  "base_case_rationale": "The engine's -24.5% gap is an artefact of a cash-flow base that is roughly 2.3x too low, and once corrected the name is close to fair rather than rich \u2014 which is why the verdict moves but no number is published. The FCFF base of $107.0M is the mean of FY2023-25 free cash flow ($83.3M, $79.7M, $148.6M); nine-month 2026 free cash flow is already $169.3M, which annualises to ~$226M, and the forward figure carries a larger after-tax interest add-back now that leases have been converted to debt \u2014 call it ~$247M of FCFF against a $107.0M base. On that base the enterprise value of $3.555bn is 14.4x, and at a defensible 8.8% WACC the price requires only about +1.0% FCFF growth, not the +13.6% printed. I will not treat that as cheap, though, for two reasons given in the devil's-advocate pass: the lease buyout inflates the 2026 cash-flow improvement, and skilled-nursing margins in 2025-26 are a post-pandemic reimbursement peak that the demographic argument does not protect.",
+  "key_risks": [
+    "Medicaid and Medicare reimbursement is the revenue line; state budgets and federal staffing rules are both moving against the sector",
+    "Salaries, wages and benefits are 61% of revenue with no pricing power to offset wage inflation",
+    "Capex of $35.7M sits below nine-month depreciation of $37.4M on a newly enlarged owned estate",
+    "GAAP earnings include marks on a marketable equity portfolio and nine-month earnings fell year over year",
+    "Minimal disclosure: no earnings release, no guidance, and the lease buyout must be inferred from the income statement"
+  ],
+  "watch_for": [
+    "FY2026 capex against depreciation, and FY2027 operating cash flow once the lease conversion anniversaries",
+    "Any filing describing the facility purchase and the associated borrowing",
+    "State Medicaid rate actions and the status of supplemental payment programmes in NHC's core states"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035256/nhc20260930_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035417/nhc20261104_8k.htm",
+    "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035415/nhc20261104c_8k.htm"
+  ],
+  "flags": [
+    "possible_peak_cycle_base_newest_fcf_1.8x_oldest_growth_applied_to_a_peak_overstates_value"
+  ]
+}

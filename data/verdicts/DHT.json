@@ -1,0 +1,53 @@
+{
+  "ticker": "DHT",
+  "date": "2026-12-04",
+  "sector": "Energy",
+  "name": "DHT HOLDINGS",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": -0.12,
+  "bull_growth": 0.04,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 21.950000762939453,
+  "market_implied_growth": -0.058409384281827015,
+  "cohort_pct": 38.0,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The best case against my 'cyclical peak, no edge' framing is that DHT has already converted the peak into contracted cash flow and the cycle risk is therefore smaller than I am assuming. Management fixed two eleven-year-old ships on THREE-YEAR charters at $75,000 and $100,000 per day \u2014 four and a half times the 2027 cash breakeven, locked in to 2029 \u2014 which is not a company riding the spot market naked, it is a company selling the top. Financial leverage is 10.5% of fleet market value with $555M of liquidity, and they prepaid $85.6M of debt in the fourth quarter on top of distributing everything. If the mid-cycle rate has genuinely reset upward because the compliant fleet has structurally shrunk, then capitalising $286M of mid-cycle FCFF understates the asset, and the right base is higher than the 2023-25 mean rather than lower than the 2026 print.",
+    "what_would_prove_it": "The 2027 spot average once the fourth-quarter spike has washed through, against the three-year charter rates of $75,000-100,000. If 2027 spot settles above those charter rates, management sold too early and the structural-reset case is right; if it settles below, the charters were the right call and the spot print was a spike. The second observable is the 2028-29 global VLCC orderbook \u2014 a sharp increase would resolve it against the bull.",
+    "already_visible": "The charter fixtures are visible and they are the strongest piece of evidence in the file, and they genuinely moved me off 'rich' toward 'no edge': a management team with better information than mine chose to lock three years of revenue on two ships rather than stay spot. What is NOT visible is any 2027 rate evidence at all \u2014 the fourth quarter is not yet complete and nothing beyond it is contracted for the spot fleet.",
+    "unresolved": "I could not obtain the fleet age profile or the average remaining life, which determines how much of the current cash flow is return OF capital rather than return ON it \u2014 the decisive question for a 100%-payout shipowner. DHT is a 20-F foreign private issuer and the engine's filing index returns no documents for it at all, so I had to fetch the 6-K exhibit by URL; the fleet list lives on the company website, which I could not reach."
+  },
+  "what_changed": "Q3 2026 (6-K, 11-09): profit after tax $270.9M; ordinary net income $234.5M ($1.45 per share) excluding a $34.2M vessel-sale gain and a $2.2M derivative gain; shipping revenue $332.1M. Combined time-charter-equivalent earnings $141,300 per day \u2014 $167,100 spot and $114,200 on time charter. Interest-bearing debt $498.7M and NET DEBT $344.0M at quarter end, financial leverage 10.5% of fleet market values, liquidity $555M. Dividend $1.45 per share, the 67th consecutive quarterly payment, in line with a policy of distributing 100% of ordinary net income. Fleet of 23 VLCCs, 7,183,236 dwt. Two three-year time charters fixed in the quarter: DHT Jaguar (2015-built) at $75,000 per day from September and DHT Panther (2016-built) at $100,000 per day from October \u2014 both with global energy companies. Fourth quarter to date: 68% of available VLCC spot days booked at $579,900 per day discharge-to-discharge, and 86% of all VLCC days, spot and time charter combined, at $267,500 per day. 2027 breakeven estimated at $29,200 per day on a P&L basis and $20,600 on a cash basis. In Q4 the company prepaid $59.1M under the DHT Nokota facility and $26.5M under the DHT Jaguar facility. Another VLCC ordered from Hanwha Ocean for April 2029 delivery.",
+  "consensus_case": "At $21.95, after a 107.7% twelve-month return, the market is refusing to capitalise the best VLCC spot market on record \u2014 and that is the right instinct. DHT has booked 68% of its fourth-quarter spot days at an average $579,900 per day against a 2027 cash breakeven of $20,600, a rate roughly 28 times its cost of running the ship. No one underwrites that as a forward assumption. The drivers DHT itself names are one-off or structural-but-finite: a private aggregator's fleet consolidation fragmenting spot supply, a growing share of vessels operating outside mainstream trades, and a thin near-term newbuilding schedule. The company pays out 100% of ordinary net income, so the shareholder receives the cycle in cash and owns no retained compounding \u2014 $1.45 for the third quarter alone, the 67th consecutive dividend. A fleet of 23 VLCCs with an average age in the mid-teens has to be replaced at today's elevated newbuild prices, and DHT has just ordered another VLCC from Hanwha Ocean for April 2029 delivery. Pricing the equity off a mid-cycle number rather than the spot print is exactly what a rational owner of a depleting asset does.",
+  "base_case_rationale": "There is no defensible five-year FCFF growth rate for a single-asset-class shipowner at the sharpest rate spike on record, and the engine's -2.5% gap already says no edge \u2014 but it says it for the wrong reason, and the corrected reason matters. The FCFF base of $286.0M (mean free cash flow of $251.3M, $298.2M, $276.6M plus after-tax interest) is, unusually, a reasonable MID-CYCLE number: it spans 2023-25, which were strong but not extraordinary, and it deliberately excludes the 2026 spike. Against an enterprise value of $3.879bn that is 13.6x. The problem is the discount rate: a 7.25% WACC on a VLCC owner comes from a beta of 0.46 at R-squared 0.055, and tanker equities are among the most volatile in the market. At a defensible 1.2 beta the WACC is ~10.2%, and re-running the engine's own reverse DCF there moves the growth the price requires from -5.9% to +4.1% \u2014 i.e. from 'the market expects decline' to 'the market expects a mid-cycle base to compound at 4% a year'. For a depleting 23-ship fleet with no pricing power and a 100% payout policy, +4.1% is a demanding expectation, not a conservative one. The honest position is modestly rich, with no publishable number because the broken input is the cost of capital.",
+  "key_risks": [
+    "A fourth-quarter spot rate of $579,900 per day against a $20,600 cash breakeven is a 28x spread that cannot persist and will anchor expectations",
+    "100% payout means no retained compounding; the holder owns a depleting fleet and receives the cycle in cash",
+    "23 VLCCs must be replaced at today's elevated newbuild prices, and DHT is adding to the 2029 orderbook",
+    "The named rate drivers \u2014 a private aggregator's consolidation and vessels outside mainstream trades \u2014 are sanctions- and policy-dependent and can reverse quickly",
+    "Foreign private issuer: no 8-K stream, no quarterly US filings, and the engine can see none of its documents"
+  ],
+  "watch_for": [
+    "The 2027 spot average against the $75,000-100,000 three-year charter rates just fixed",
+    "The global VLCC orderbook for 2028-29 delivery",
+    "Any further multi-year charter fixtures, which would signal management's own view that the top is in"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001331284/000114036126042813/ef20080524_ex99-1.htm",
+    "https://www.bairdmaritime.com/shipping/tankers/dht-holdings-third-quarter-profit",
+    "https://www.seatrade-maritime.com/tankers/dht-books-68-of-vlcc-q4-spot-days-at-a-staggering-579-900-average"
+  ],
+  "flags": [
+    "balance_sheet_338d_old_enterprise_value_may_predate_a_financing"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ticker": "CNR",
+  "date": "2026-12-04",
+  "sector": "Energy",
+  "name": "CORE NATURAL RESOURCES",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": -0.08,
+  "bull_growth": 0.05,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 77.6500015258789,
+  "market_implied_growth": -0.0602706771651233,
+  "cohort_pct": 94.0,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The bull case is that this is genuinely cheap and I am talking myself out of it with a discount-rate argument. Core has $1.0bn of liquidity, essentially zero net debt, a 0-5% cash tax rate, and is returning ~85% of free cash flow while retiring ~10% of its shares a year; at a ~9% free-cash-flow yield a buyer compounds at high single digits with no growth at all, and the share count shrinking 10% a year is itself the growth. David Einhorn's Greenlight owns it and wrote it up in its Q3 2026 letter, which is a sophisticated outside investor pricing the equity above the market. On that framing Leer South is a timing problem \u2014 it was sealed and restarted once already \u2014 and the +261% screen gap, while overstated, is directionally pointing at something real.",
+    "what_would_prove_it": "A restart date and a quantified cost for Leer South, and the Q4 2026 / FY2026 free cash flow print against the $325-375M capex guide. If Core delivers ~$300M+ of free cash flow for 2026 with Leer South down for a month and then restarts the longwall in H1 2027, the cash-generative claim survives the event and the name is cheap at ~11x.",
+    "already_visible": "Partly, and it cuts against the bull. The three quarters to 2026-09-30 produced $80.3M of free cash flow in Q3 alone but the full-year capex guide of $325-375M against DD&A of $600-650M says Core is under-investing relative to depletion \u2014 which flatters near-term free cash flow and is exactly what a terminal-value business does. The 2.4Mt of 2027 met committed at a higher fixed price is real and visible and supports the bull. Leer South's cost and restart date are not visible at all: the 2026-12-01 release gives neither.",
+    "unresolved": "I cannot size the Leer South outage. The release quantifies nothing and there has been no 8-K since. I also cannot separate how much of the 'geologic variability' in the Pennsylvania Mining Complex cost increase is transitory versus a new cost base, and the CEO transition risk factor is unexplained."
+  },
+  "what_changed": "2026-12-01 8-K (items 7.01/9.01): Leer South idled for combustion-related activity, the second such event since January 2025 (the first cost ~$30M and took months to seal and restart). No restart date, no cost estimate, no revised guidance. Q3 2026 (11-05): revenue $1.15bn (+14.2% y/y), adjusted EBITDA $165.2M, GAAP net income $9.0M ($0.18/sh), EPS 66% below consensus; CFO $174.6M, capex $94.4M, free cash flow $80.3M; 48.9M shares outstanding, down ~10% since Feb 2025; $443.9M cash and short-term investments, $1.0bn total liquidity. 29.4Mt of new sales commitments secured at improved prices, including 2.4Mt of 2027 met at a higher average fixed price than last year. 2026 guidance: capex $325-375M, DD&A $600-650M, cash tax rate 0-5%. CEO transition flagged as a risk factor (8-K item 5.02, 2026-08-19).",
+  "consensus_case": "At $77.65 the market is paying ~11x a ~$350M run-rate free cash flow for a company whose two largest profit engines are structurally challenged: PRB thermal (48.5Mt committed at $14.28/t against a $13.75-14.00/t cash cost, i.e. roughly a 3% cash margin) and high-CV thermal, where the Pennsylvania Mining Complex just showed 'normal geologic variability' lifting cash cost per ton 7% sequentially. The met segment is the only high-margin leg ($120.18/t realized against $92.92/t cash cost) and it is the one that just broke: on 2026-12-01 Core idled Leer South for a second combustion event in under two years, with no restart date and no quantified cost. Q3 GAAP net income was $9.0M on $1.1bn of revenue and missed consensus EPS by 66%. The company is returning ~85% of free cash flow to holders and has shrunk the count ~10% since February 2025, so the market is pricing a melting ice cube being liquidated at a fair rate rather than a growth asset \u2014 and at a ~5.8x EV/EBITDA that is a defensible place for a coal equity with a terminal problem to trade.",
+  "base_case_rationale": "Core is a liquidating cash stream, not a growth asset, and the honest long-run FCFF growth rate is approximately zero to slightly negative in nominal terms. Building the 2026 run-rate from the company's own guidance: met ~9.25Mt at a ~$31/t cash margin (~$290M), high-CV thermal ~32Mt at ~$18.5/t (~$590M), PRB ~48.5Mt at ~$0.4/t (~$20M), less ~$92M of cash G&A gives ~$810M of segment cash margin, against which Q3's actual $165.2M of adjusted EBITDA annualises to only ~$660M \u2014 the gap is the mine-level cost inflation and shipment slippage management calls 'variability'. Net of $350M of capex and a 0-5% cash tax rate that is ~$300-330M of free cash flow, which is close to the engine's $353.2M base by coincidence rather than by construction. Forward, PRB is at a ~3% cash margin and in secular decline, high-CV thermal is being supported by data-centre power demand that is real but finite, and met is cyclical with the best mine now idle. Nothing in that mix compounds. I will not publish a per-share number: see data_quality_note \u2014 the input that decides this name is the discount rate, and the schema has no field for it.",
+  "key_risks": [
+    "Leer South is Core's highest-margin mine and it is idle for the second time in under two years with no restart date or cost estimate disclosed",
+    "PRB thermal is committed at a ~3% cash margin, so a small cost increase takes the segment's contribution to zero",
+    "Capex guidance of $325-375M sits far below DD&A of $600-650M, which flatters current free cash flow relative to depletion",
+    "Coal has a terminal-value problem that the engine's fixed 2% perpetual growth assumption does not reflect",
+    "CEO transition flagged as a standing risk factor since August 2026"
+  ],
+  "watch_for": [
+    "An 8-K quantifying the Leer South outage cost and naming a longwall restart date",
+    "FY2026 free cash flow against the $325-375M capex guide, and whether 2027 capex closes the gap to DD&A",
+    "2027 met coal commitments beyond the 2.4Mt already fixed, and the price at which they are struck"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr8-k12012026xexhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnrq32026er-exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000068/cnr-20260930.htm",
+    "https://www.nasdaq.com/press-release/core-natural-resources-provides-update-ongoing-efforts-resume-longwall-operations",
+    "https://www.yahoo.com/news/fire-leer-south-mine-barbour-165202181.html"
+  ],
+  "flags": [
+    "speculative_cost_of_debt_but_only_11%_debt_weight",
+    "lumpy_fcff_spread_2.0x_of_mean",
+    "possible_trough_cycle_base_newest_fcf_0.03x_oldest_growth_applied_to_a_trough_understates_value"
+  ]
+}

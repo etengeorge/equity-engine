@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>GTN — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Communication / GTN</p><h1>GTN <span style='color:var(--faint);font-weight:400'>GRAY MEDIA INC</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$6.77</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-04</b></div></div><div class='prose'><h1>GTN — GRAY MEDIA INC</h1><p><em>Communication · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-04 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $6.77</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $6.77 Gray is a ~10% equity sliver sitting under ~$5.6bn of net debt and $600M of Series A perpetual preferred, at 5.70x consolidated total net leverage. The market is paying ~$697M for the residual on an ~$6.9bn enterprise, which is a rational price for an option on deleveraging rather than a judgment on cash flows: broadcast core advertising is in structural decline, retransmission consent revenue grew 6% only because acquisitions contributed $37M against continued subscriber declines, and political advertising — $630-640M expected for 2026 — is biennial and cannot be capitalised. The two comparable non-political years in the engine&#x27;s own window went from $300M of free cash flow to $181M, a 40% decline in two years, which is the signal underneath the political noise. On that trajectory a 12-13% discount rate on a thin, levered stub is exactly what the equity should cost, and the +56.6% twelve-month return has already paid the holder for the FCC ownership-cap story.</p><p><strong>What changed.</strong> Q3 2026 (11-06): political advertising revenue $198M, above the revised $195M guide and a record for an election-year third quarter, against $8M in Q3 2025, $173M in Q3 2024 and $144M in Q3 2022. Full-year 2026 political now guided to $630-640M, a midpoint 28% above 2024&#x27;s $497M and 23% above 2022&#x27;s $515M. Core advertising grew 1% despite political crowd-out, helped by the 2026 Acquisitions. Retransmission consent revenue $366M (+6%), Net Retransmission Revenue $150M (+14%). Balance sheet work is the bigger change: ~$2bn of maturities extended, the 10.500% first lien notes due 2029 reduced by almost $1bn via the $750M 7.500% 2034 notes (Aug 21) and the $675M Term Loan G (Oct 8/9), cutting annual interest expense by over $30M, leaving $200M of the 2029 notes outstanding; a further $175-200M of debt reduction guided for Q4 2026 out of political cash. Series A preferred reduced from 650,000 shares ($650M) to 600,000 ($600M). AR securitisation extended to 2029 at a lower margin (11-05). FCC Chairman Carr proposed modernising local ownership caps (11-24) with a Commission vote pending — the stock is +44.3% over 21 days and +14.6% over 5.</p><p><strong>Base case.</strong> I cannot publish a per-share number on this name and the reason is arithmetic, not judgment. The engine&#x27;s share count is wrong by 15%: market capitalisation of $592.6M at $6.77 implies 87.5M shares, while the 10-Q cover page dated 2026-10-30 reports 93,115,076 common plus 9,869,307 Class A, or 102,984,383 — the <code>share_count_1799d_stale</code> flag is correct and the true market capitalisation is $697.2M. Separately, the $600M Series A perpetual preferred is a claim senior to common and is absent from the $6.22bn enterprise value (which reconciles exactly to net debt plus the understated market cap). Correcting both gives an enterprise value of ~$6.90bn, 11% higher, and moves the FCFF growth the price requires from -0.2% to roughly +2% at the engine&#x27;s own 12.8% WACC. On the substance my view is that Gray&#x27;s FCFF is flat to modestly declining — the non-political trend is -40% over two years and retrans net revenue growth is being bought rather than earned — but that the equity can still compound because ~$200M a year of debt reduction transfers enterprise value to a $697M residual. That is a capital-structure thesis whose answer depends almost entirely on the discount rate applied to a 10% equity stub, and at a defensible WACC for this structure (~7.5-9.0%, weighting ~81% debt at the 7.500% coupon Gray actually issues at) the required growth falls all the way back to -12.1% and -7.4% respectively, i.e. the name looks materially cheap again. When the growth the market requires swings from -12% to +2% across the discount-rate range I can defend for a 10% equity sliver at 5.70x leverage, there is no edge to record.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The strongest case against my refusal is that the deleveraging is not a story, it is already done and disclosed, and I am hiding behind a discount-rate range to avoid calling a cheap stock cheap. Gray has retired almost $1bn of its most expensive paper, cut annual interest by over $30M, extended $2bn of maturities out to 2030-34, guided to another $175-200M of debt reduction in Q4, and is doing it with a political year that came in 28% above the prior cycle. Every dollar of that goes to a $697M equity. First lien net leverage is only 2.54x — the senior part of the structure is not distressed at all. And the FCC catalyst is dated and specific rather than a hope. On that reading the market requiring roughly +2% FCFF growth from a company about to delever through a record political cycle is not demanding, and the 97th cohort percentile is pointing at something true.</li><li>What would prove it: Q4 2026 and FY2026 actuals: whether the $175-200M of debt reduction lands, and what total net leverage reads at year end against the 5.70x at September. Then the 2027 non-political comparison — 2027 free cash flow against 2025&#x27;s $181M — which is the only clean read on whether the underlying business is declining at 40% per two years or stabilising. The FCC vote outcome is the third.</li><li>Already visible today: Much of it, and it is the reason I will not call this rich. The refinancings are completed and filed (8-Ks of 2026-08-21 and 2026-10-09 with their EX-99.1s), the interest saving is quantified by the company at over $30M a year, and the political number is effectively banked with the election behind them. What is NOT visible is any organic read on retransmission: the +6% and +14% figures both include $37M and $9M of acquisition contribution respectively, and the company says subscriber declines continued. So the one number that would settle the structural question is the one the disclosure obscures.</li><li>Left unresolved: I could not separate organic from acquired retransmission revenue, which is the crux. I also cannot defend a cost of equity for a 10% equity stub at 5.7x leverage to better than a wide range, and that range spans rich to cheap. Finally I did not establish what the Series A preferred costs in cash dividends annually, which matters for the residual.</li></ul><p><strong>Key risks.</strong> 5.70x consolidated total net leverage against a $697M equity — the residual is an option, and option-like payoffs cut both ways; Retransmission growth is acquisition-funded while subscribers decline; the organic rate is not disclosed; Non-political free cash flow fell from $300M to $181M across the engine&#x27;s own window; Political revenue is biennial and 2026 was a record, so 2027 free cash flow will drop sharply by construction; $600M of perpetual preferred ranks ahead of the common and is invisible to the model <strong>Watch for.</strong> FY2026 total net leverage against 5.70x, and whether the guided $175-200M Q4 debt reduction lands; The FCC vote on local ownership caps and whether Gray announces a duopoly acquisition with quantified synergies; 2027 non-political free cash flow against 2025&#x27;s $181M — the clean organic test</p><p><strong>Data quality.</strong> Two defects confirmed against the filing, both of which I corrected arithmetically and neither of which the schema can take, which is why no number is published. (1) SHARE COUNT: the <code>share_count_1799d_stale</code> flag is accurate. The engine&#x27;s $592.6M market cap at $6.77 implies 87.5M shares; the 2026-09-30 10-Q cover page reports 93,115,076 common and 9,869,307 Class A as of 2026-10-30, totalling 102,984,383 — a 15% understatement, so true market capitalisation is $697.2M. (2) PREFERRED OMITTED FROM ENTERPRISE VALUE: $6.2246bn EV reconciles to $592.6M market cap plus ~$5.632bn of net debt, leaving the 600,000 Series A perpetual preferred shares with a $600M aggregate liquidation value entirely out. Corrected enterprise value is ~$6.90bn, and at that EV the engine&#x27;s own implied_growth moves from -0.2% to +2.3% at the printed 12.77% WACC. (3) THE WACC IS THE REAL PROBLEM AND IT IS UNRESOLVABLE HERE. 12.77% is struck on a 91% debt weight with a synthetic cost of debt, while Gray&#x27;s actual new-issue coupon is 7.500%. At a WACC of 9.0% the corrected enterprise value requires -7.4% growth; at 7.5% it requires -12.1%; at 12.77% it requires +2.3%. So across the discount-rate band I can defend for a 10% equity sliver at 5.70x leverage, the growth the market requires swings from -12% to +2% — i.e. from &#x27;the market expects a collapse&#x27; to &#x27;the market expects modest growth&#x27;. The sign does not survive the band, which is the definition of no edge, and is why neither a number nor a rich/cheap call is defensible. (4) The naive +5.4% revenue CAGR baseline is partly acquired revenue (the &#x27;2026 Acquisitions&#x27; contributed $37M of retrans and $4M of political in Q3 alone), so it is not an organic growth rate. The beta of 1.33 at R-squared 0.141 is borderline but barely matters at a 9% equity weight. The <code>possible_trough_cycle_base</code> flag is, unusually, pointing at something real but reading it wrongly: the 0.60x ratio is the non-political-year DECLINE, not a cycle trough to revert from.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/43196/000143774926035398/ex_1037935.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/43196/000143774926035398/ex_1037935.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/43196/000143774926035462/gtn20260930_10q.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/43196/000143774926035462/gtn20260930_10q.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/43196/000143774926032446/ex_1024283.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/43196/000143774926032446/ex_1024283.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/43196/000143774926028749/gtn20260821_8k.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/43196/000143774926028749/gtn20260821_8k.htm</a></li><li><a href="https://finance.yahoo.com/media-advertising/articles/gray-media-applauds-chairman-carr-233300660.html" rel="noopener">https://finance.yahoo.com/media-advertising/articles/gray-media-applauds-chairman-carr-233300660.html</a></li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Communication/GTN.md'>research/Communication/GTN.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>
