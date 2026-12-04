@@ -1,5 +1,19 @@
 [
  {
+  "id": "bff985be-3379-3a49-8167-b5c69f33e9c4",
+  "ts": "2026-12-04T11:37:08+00:00",
+  "title": "How Is CSX Corporation's Stock Performance Compared to Other Industrial Stocks",
+  "summary": "CSX Corporation has outperformed other industrial stocks over the past year, and analysts remain moderately bullish on the stock.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9137641/how-is-csx-corporation-s-stock-performance-compared-to-other-industrial-stocks",
+  "tickers": [
+   "XLI"
+  ],
+  "source": "yfinance",
+  "sector": "Industrials",
+  "via": "XLI"
+ },
+ {
   "id": "48c0de65-85d1-3503-a446-1a8bed6a24da",
   "ts": "2026-12-01T20:04:39+00:00",
   "title": "Westinghouse Air Brake Technologies Stock Outlook: Is Wall Street Bullish or Bearish?",

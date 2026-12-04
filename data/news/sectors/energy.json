@@ -1,5 +1,75 @@
 [
  {
+  "id": "a1d00bde-40dc-335f-a7a5-eed8d9e38cf5",
+  "ts": "2026-12-04T18:52:48+00:00",
+  "title": "Sector Update: Energy Stocks Edge Lower Friday Afternoon",
+  "summary": "Energy stocks eased Friday afternoon with the NYSE Energy Sector Index dropping 0.1% and the State S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
+  "id": "94bf8c97-98c0-3f23-8dbf-e65ae78a1a0d",
+  "ts": "2026-12-04T18:13:48+00:00",
+  "title": "Exchange-Traded Funds, US Equities Lower After Midday",
+  "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were lower. Actively tr",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
+  "id": "ab1fad87-df93-35e0-a733-cbd003f5b72e",
+  "ts": "2026-12-04T14:26:24+00:00",
+  "title": "Sector Update: Energy Stocks Edge Higher Pre-Bell Friday",
+  "summary": "Energy stocks were edging higher premarket Friday, with the State Street Energy Select Sector SPDR E",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
+  "id": "011131ee-812f-3a0a-87ad-2a7659c15ca8",
+  "ts": "2026-12-04T14:24:45+00:00",
+  "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+  "summary": "Gulf energy facilities are under attack, yet crude keeps sliding. Traders seem to be watching something bigger than today's outages, and one energy giant shows why the pain may not hit every investor equally.",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/04/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next/",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
+  "id": "e9083722-ca6a-378c-87ed-cef032aa2ac6",
+  "ts": "2026-12-04T14:05:34+00:00",
+  "title": "USO Doesn\u2019t Hold Oil. Here\u2019s What Investors Actually Own and Whether the ETF Fits Your Portfolio",
+  "summary": "USO has crushed spot oil over the past year, yet the reason has little to do with crude itself. A monthly mechanical quirk drives the gap, and one number in the fund's holdings tells you when it flips against you.",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/etf/2026/12/04/uso-doesnt-hold-oil-heres-what-investors-actually-own-and-whether-the-etf-fits-your-portfolio/",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
   "id": "8c567cc0-2e7a-3a76-abb4-3cd78f6a8f27",
   "ts": "2026-12-03T20:57:44+00:00",
   "title": "Sector Update: Energy Stocks Decline Late Afternoon",

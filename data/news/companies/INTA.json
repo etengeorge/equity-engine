@@ -46,17 +46,5 @@
    "INTA"
   ],
   "source": "yfinance"
- },
- {
-  "id": "ea3ce2dd-2c03-3d2f-831c-684d9243a196",
-  "ts": "2026-08-05T12:30:00+00:00",
-  "title": "Intapp, Inc. Q4 2026 Earnings Call Summary",
-  "summary": "Moby summary of Intapp, Inc.'s Q4 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-intapp-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "INTA"
-  ],
-  "source": "yfinance"
  }
 ]

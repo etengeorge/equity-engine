@@ -1,5 +1,19 @@
 [
  {
+  "id": "4fa32752-2aec-379b-bec9-e7134b282b2a",
+  "ts": "2026-12-04T18:44:58+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",
+  "summary": "Consumer stocks were mixed Friday afternoon, with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-friday-184458242.html",
+  "tickers": [
+   "XLP"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Staples",
+  "via": "XLP"
+ },
+ {
   "id": "d0777b73-62af-388d-8b29-38750a6d9c38",
   "ts": "2026-12-03T20:48:49+00:00",
   "title": "Sector Update: Consumer Stocks Softer Late Afternoon",

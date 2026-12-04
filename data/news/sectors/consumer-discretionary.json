@@ -1,5 +1,47 @@
 [
  {
+  "id": "4fa32752-2aec-379b-bec9-e7134b282b2a",
+  "ts": "2026-12-04T18:44:58+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",
+  "summary": "Consumer stocks were mixed Friday afternoon, with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-friday-184458242.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "f7b68890-8c83-3d6a-9ece-e4726680dcd4",
+  "ts": "2026-12-04T12:12:41+00:00",
+  "title": "3 ETFs That Hold Tesla In Very Different Ways",
+  "summary": "Owning Tesla directly means living with its full swings. Simply Wall St flags risks like weaker than expected deliveries in key markets and lower profit margins compared with last year. A fund that holds Tesla alongside many other businesses spreads those company specific issues across a wider mix of holdings, and spreads any upside too. News around Tesla\u2019s self driving software raises new questions for that balance. Elon Musk says the firm now has 1.7 million paid customers for its Full Self...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-tesla-very-121241820.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "dd4bdffb-fb71-3c95-9261-6269c4c1655b",
+  "ts": "2026-12-04T11:02:35+00:00",
+  "title": "Marriott International Stock: Is MAR Outperforming the Consumer Cyclical Sector?",
+  "summary": "Over the past year, Marriott International has outperformed the Consumer Cyclical sector, and analysts remain somewhat bullish on the stock.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9137092/marriott-international-stock-is-mar-outperforming-the-consumer-cyclical-sector",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
   "id": "d0777b73-62af-388d-8b29-38750a6d9c38",
   "ts": "2026-12-03T20:48:49+00:00",
   "title": "Sector Update: Consumer Stocks Softer Late Afternoon",

@@ -190,29 +190,5 @@
    "MAC"
   ],
   "source": "yfinance"
- },
- {
-  "id": "44fd4724-5744-3d2c-8dd4-9d49dc57ce62",
-  "ts": "2026-08-05T18:47:00+00:00",
-  "title": "Macerich's Q2 FFO & Revenues Beat Estimates on Strong Portfolio NOI",
-  "summary": "MAC's Q2 FFO and revenues top estimates as stronger portfolio NOI, occupancy gains and tenant demand fuel growth.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/real-estate/articles/macerichs-q2-ffo-revenues-beat-184700562.html",
-  "tickers": [
-   "MAC"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "22cf44f0-38e2-368c-8292-5187626fde6f",
-  "ts": "2026-08-05T12:30:00+00:00",
-  "title": "The Macerich Company Q2 2026 Earnings Call Summary",
-  "summary": "Moby summary of The Macerich Company's Q2 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-the-macerich-company-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "MAC"
-  ],
-  "source": "yfinance"
  }
 ]

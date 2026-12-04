@@ -238,17 +238,5 @@
    "SWIM"
   ],
   "source": "yfinance"
- },
- {
-  "id": "77e49285-eebc-3334-9e85-cf27d80e2b2d",
-  "ts": "2026-08-05T12:30:00+00:00",
-  "title": "Latham Group, Inc. Q2 2026 Earnings Call Summary",
-  "summary": "Moby summary of Latham Group, Inc.'s Q2 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-latham-group-inc-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "SWIM"
-  ],
-  "source": "yfinance"
  }
 ]

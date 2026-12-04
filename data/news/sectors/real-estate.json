@@ -1,5 +1,19 @@
 [
  {
+  "id": "ba20ce3a-c92c-356b-b21a-66369f68c695",
+  "ts": "2026-12-04T18:31:42+00:00",
+  "title": "Sector Update: Financial Stocks Decline in Afternoon Trading",
+  "summary": "Financial stocks were lower in Friday afternoon trading, with the NYSE Financial Index shedding 0.2%",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-183142517.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
   "id": "40de3a26-de87-3c18-b892-3d1d72a9c96a",
   "ts": "2026-12-03T21:00:22+00:00",
   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",

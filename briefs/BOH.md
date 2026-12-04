@@ -1,119 +1,104 @@
-# MGEE — MGE ENERGY
-*Utilities · brief generated 2026-12-04 · selected as **rotation***
+# BOH — BANK OF HAWAII
+*Financials · brief generated 2026-12-04 · selected as **rotation***
 
 ## Why this name is on today's list
-- rotation position 363/1956
+- rotation position 370/1956
 
 ## Market
 | | |
 |---|---|
-| price | $79.79 |
-| market cap | $3.0B |
-| 5d / 21d / 63d / 252d | +0.4% / +8.6% / +3.5% / +3.0% |
-| 60d avg daily $ volume | $14.0M |
-| beta (vs IWM) | 0.3 (R²=0.043) |
+| price | $63.81 |
+| market cap | $2.5B |
+| 5d / 21d / 63d / 252d | -4.1% / -8.2% / -15.9% / +1.2% |
+| 60d avg daily $ volume | $30.1M |
+| beta (vs IWM) | 0.79 (R²=0.408) |
 | 5d volume vs 60d average | 0.9x |
 | balance sheet as of | 2026-09-30 (10-Q) |
-| WACC weights | equity 77% / debt 23% |
+| WACC weights | equity 75% / debt 25% |
 
 ## What the market's price already assumes
-Normalized FCFF base **n/a** (mean of CFO−capex over 0y, plus after-tax interest)
-Enterprise value **n/a** · FCFF yield **n/a**
+This is a financial. FCFF is meaningless here (debt is raw material, not financing), so the model is justified price/tangible book from sustainable ROTCE.
 
-**Reverse DCF — the 5y FCFF growth the current price requires:**
-
-| WACC | implied 5y FCFF growth |
+| | |
 |---|---|
-| 6.2% − 1pt | n/a |
-| **6.2% (point)** | **n/a** |
-| 6.2% + 1pt | n/a |
+| sustainable ROTCE | +11.4% |
+| cost of equity | +9.4% |
+| justified P/TBV | 1.28 |
+| actual P/TBV | 1.53 |
+| tangible book / share | $41.82 |
+| implied gap | -16.2% |
 
-
-Naive baseline for comparison: **n/a** (None).
-Gap under that baseline: **n/a** (fair value n/a vs price $79.79).
-
-> The baseline is the company's own revenue history mechanically applied to FCFF. It is NOT a thesis and carries no judgment — it exists only to rank candidates. Your job below is to replace it.
-
-## What the sector cohort pays for this
-*A discounted cash flow cannot value negative cash flow, but 'unmodellable' and 'worthless' are different claims. Below is what this name is worth at the multiples its own sector actually trades at. Read the RANGE — a comparables valuation is a statement about the cohort, not about this company.*
-
-| multiple | its own | cohort p25 / median / p75 | value at p25 / median / p75 |
-|---|---|---|---|
-| ev_sales (n=30) | 5.2x | 3.0x / 4.6x / 5.6x | $35.98 / $67.27 / $86.48 |
-| p_tbv (n=29) | 2.0x | 1.7x / 1.9x / 2.3x | $67.16 / $75.80 / $90.39 |
-
-Blended midpoint **$71.53** vs price $79.79 — gap **-10.3%**.
-
-> This number is NOT in the cohort rank or the selection score, on purpose: those are built from DCF gaps and mixing the two would compare different things. It is here for you to judge, not to defer to.
-
-Cohort: **not ranked** — too few comparable Utilities names to define a distribution honestly, so judge the absolute gap with extra caution.
+Cohort: **59th percentile** of 333 Financials names priced the same way — a HIGH percentile means cheap relative to peers (gap vs cohort median: +8.5%).
 Cohort rank is the honest comparator — absolute gaps shift with the ERP (5.5%) and terminal growth (2.0%) constants, which are choices, not facts.
 
 ## Data-quality flags
-Attack these before you trust any number above.
-- `negative_fcf_year_in_window`
-- `lumpy_fcff_spread_15.3x_of_mean`
-- `nonpositive_normalized_fcff`
+- none raised
 
 ## Recent filings
-- 2026-11-05 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526449172/mgee-20261105.htm
-- 2026-11-04 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526446285/mgee-20261104.htm
-- 2026-11-04 **10-Q** — https://www.sec.gov/Archives/edgar/data/1161728/000119312526446283/mgee-20260930.htm
-- 2026-10-05 **8-K** — items 1.01,2.03,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526414025/mgee-20261001.htm
-- 2026-08-21 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526360327/mgee-20260821.htm
-- 2026-08-05 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526334011/mgee-20260805.htm
-- 2026-08-05 **10-Q** — https://www.sec.gov/Archives/edgar/data/1161728/000119312526333969/mgee-20260630.htm
-- 2026-06-23 **8-K** — items 5.02,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526279300/mgee-20260619.htm
-- 2026-05-22 **8-K** — items 5.07 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526235741/mgee-20260519.htm
-- 2026-05-08 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1161728/000119312526214813/mgee-20260508.htm
+- 2026-10-26 **10-Q** — https://www.sec.gov/Archives/edgar/data/46195/000004619526000065/boh-20260930.htm
+- 2026-10-26 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/46195/000004619526000062/boh-20261026.htm
+- 2026-07-28 **10-Q** — https://www.sec.gov/Archives/edgar/data/46195/000004619526000056/boh-20260630.htm
+- 2026-07-27 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/46195/000004619526000054/boh-20260727.htm
+- 2026-04-28 **8-K** — items 5.07 — https://www.sec.gov/Archives/edgar/data/46195/000004619526000039/boh-20260424.htm
+- 2026-04-27 **10-Q** — https://www.sec.gov/Archives/edgar/data/46195/000004619526000036/boh-20260331.htm
+- 2026-04-20 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/46195/000004619526000032/boh-20260420.htm
+- 2026-03-13 **DEF 14A** — https://www.sec.gov/Archives/edgar/data/46195/000004619526000022/boh-20260313.htm
+- 2026-02-24 **10-K** — https://www.sec.gov/Archives/edgar/data/46195/000004619526000015/boh-20251231.htm
+- 2026-02-24 **8-K** — items 5.02,9.01 — https://www.sec.gov/Archives/edgar/data/46195/000004619526000013/boh-20260219.htm
 
 ## Earnings materials (8-K exhibits)
 *The press release and presentation as filed. EX-99.2 is usually the deck.*
 
-- **2026-11-05** · EX-99.1 · press release — EX-99.1 *(item: Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1161728/000119312526449172/mgee-ex99_1.htm
-- **2026-11-04** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/1161728/000119312526446285/mgee-ex99_1.htm
-- **2026-08-21** · EX-99.1 · press release — EX-99.1 *(item: other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/1161728/000119312526360327/mgee-ex99_1.htm
+- **2026-10-26** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/46195/000004619526000062/ex991earningsrelease093026.htm
+- **2026-10-26** · EX-99.2 · presentation — EX-99.2 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/46195/000004619526000062/ex992-bohearningspresent.htm
 
 ## News on this company — last 90 days
 *No company-specific news in the store for this window.* That is a fact about coverage, not about the company: a name only earns a per-company news pull when it moves, trades abnormal volume, files an 8-K, or is picked. Absence here means the wire was quiet AND the tape was quiet — treat it as a reason to lower confidence in 'nothing happened', not as confirmation of it.
 
-## What is happening in Utilities
-*From the sector ETF feed (XLU), which covers every name in this sector whether or not it got its own pull.*
+## What is happening in Financials
+*From the sector ETF feed (XLF), which covers every name in this sector whether or not it got its own pull.*
 
-- **2026-11-27** · Hubbell Stock: Is Wall Street Bullish or Bearish? — *Barchart* — https://www.barchart.com/story/news/9032300/hubbell-stock-is-wall-street-bullish-or-bearish
-- **2026-11-26** · Why AEP's Plant Fight Could Make ETFs Worth A Look — *Simply Wall St.* — https://finance.yahoo.com/markets/stocks/articles/why-aeps-plant-fight-could-121044955.html
-- **2026-11-25** · State Street Utilities SPDR (XLU) Sells $32.8 Million of NextEra on Nov. 23 — *GuruFocus.com* — https://finance.yahoo.com/markets/stocks/articles/state-street-utilities-spdr-xlu-110516162.html
-- **2026-11-25** · Atmos Energy Stock Outlook: Is Wall Street Bullish or Bearish? — *Barchart* — https://www.barchart.com/story/news/8999280/atmos-energy-stock-outlook-is-wall-street-bullish-or-bearish
-- **2026-11-24** · DTE Energy Stock Outlook: Is Wall Street Bullish or Bearish? — *Barchart* — https://www.barchart.com/story/news/8983564/dte-energy-stock-outlook-is-wall-street-bullish-or-bearish
-- **2026-11-23** · 3 Funds With Electric Utility Exposure As Data Center Power Outruns The Grid — *Simply Wall St.* — https://finance.yahoo.com/energy/articles/3-funds-electric-utility-exposure-120915255.html
-- **2026-11-23** · Pinnacle West Stock: Is Wall Street Bullish or Bearish? — *Barchart* — https://www.barchart.com/story/news/8960810/pinnacle-west-stock-is-wall-street-bullish-or-bearish
-- **2026-11-20** · Utility ETFs to Buy as Data Center Electricity Usage Is Set to Double by 2030 — *Zacks* — https://finance.yahoo.com/energy/articles/utility-etfs-buy-data-center-165800435.html
-- **2026-11-19** · XLU vs VPU: Which Utility ETF Gets More From the AI Power Rush? — *24/7 Wall St.* — https://247wallst.com/investing/etf/2026/11/19/xlu-vs-vpu-which-utility-etf-gets-more-from-the-ai-power-rush/
-- **2026-11-19** · Are Wall Street Analysts Bullish on Edison International Stock? — *Barchart* — https://www.barchart.com/story/news/8917166/are-wall-street-analysts-bullish-on-edison-international-stock
+- **2026-12-04** · Sector Update: Financial Stocks Decline in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-183142517.html
+- **2026-12-04** · Exchange-Traded Funds, US Equities Lower After Midday — *MT Newswires* — https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html
+- **2026-12-03** · Sector Update: Financial Stocks Retreat Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210022298.html
+- **2026-12-03** · Sector Update: Financial Stocks Retreat Thursday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-thursday-184011554.html
+- **2026-12-03** · Exchange-Traded Funds, US Equities Mixed After Midday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html
+- **2026-12-03** · Intercontinental Exchange Stock: Is ICE Outperforming the Financial Services Sector? — *Barchart* — https://www.barchart.com/story/news/9121520/intercontinental-exchange-stock-is-ice-outperforming-the-financial-services-sector
+- **2026-12-03** · Sector Update: Financial Stocks Fall Pre-Bell Thursday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-pre-141855031.html
+- **2026-12-02** · Sector Update: Financial Stocks Advance Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html
+- **2026-12-02** · Sector Update: Financial Stocks Advance in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-183622756.html
+- **2026-12-02** · Beware Financials. Even Goldman Stock, the Best in Class, Requires Caution. — *Barrons.com* — https://www.barrons.com/articles/goldman-sach-stock-banks-technical-analysis-dd73d2b8?siteid=yhoof2&yptr=yahoo
 
 ## Market and macro context
-- **2026-12-04** · OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off — *MT Newswires* — https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html
-- **2026-12-04** · Dow Jones Futures: Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks — *Investor's Business Daily* — https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo
-- **2026-12-04** · Can Apple Turn $10,000 Into $11 Million Again? — *Trefis* — https://www.trefis.com/stock/aapl/articles/631200/can-apple-turn-10-000-into-11-million-again/2026-12-04
-- **2026-12-04** · Why Salesforce Stock Looks Cheap After The Drop — *Trefis* — https://www.trefis.com/stock/crm/articles/631294/why-salesforce-stock-looks-cheap-after-the-drop/2026-12-04
+- **2026-12-04** · Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage) — *Investor's Business Daily* — https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo
+- **2026-12-04** · Perma Bull Market Strategist Tom Lee Expects the S&P 500 Index to Surge Over 20% in 2027 — *Motley Fool* — https://www.fool.com/investing/2026/12/04/perma-bull-market-strategist-tom-lee-sp-500-index-surge-20-percent-2027/
+- **2026-12-04** · Update: US Equity Indexes Drop as OpenAI Sales-Slump Speculation Hits Mega-Cap Technology — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-openai-185754144.html
+- **2026-12-04** · A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/04/a-64-year-old-who-bought-1000-micron-shares-at-234-just-watched-a-report-on-openais-revenue-send-it-down-5-heres-whats-left-of-his-493000-gain/
 
 *Rules, releases and agency actions:*
+- **2026-12-04** · SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications — *sec* — https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications
+- **2026-12-04** · SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud — *sec* — https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud
 - **2026-12-04** · AP1000 Design Certification Renewal; Withdrawal — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal
 - **2026-12-04** · New Source Performance Standards Review for Stationary Combustion Turbines and Stationary Gas Turbines: Final Action — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas
 - **2026-12-04** · Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im
 - **2026-12-04** · Air Quality Plan; California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24691/air-quality-plan-california-mojave-desert-air-quality-management-district-graphic-arts-and-paper
-- **2026-12-04** · Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to
-- **2026-12-04** · Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to
 
 ## What we concluded before
 *No prior research — this is the first pass on this name.*
 
-## Prior verdicts elsewhere in Utilities
-- AWR: no_model · price $81.83
-- BIPC: no_model · price $35.82
-- BKH: no_model · price $74.19
-- ORA: no_model · price $104.19
-- SR: no_model · price $81.36
+## Prior verdicts elsewhere in Financials
+- ABCB: no_edge · price $84.99 · fair value $63.06 · gap -25.8%
+- ABR: no_model · price $5.01
+- ACR: no_model · price $14.00
+- AII: no_edge · price $26.16 · fair value $29.15 · gap +11.4%
+- AMSF: no_edge · price $25.99 · fair value $27.31 · gap +5.1%
+- AOMR: no_edge · price $7.27
+- ASB: no_edge · price $29.76 · fair value $19.75 · gap -33.6%
+- AUB: no_edge · price $40.91 · fair value $30.68 · gap -25.0%
+- AX: no_edge · price $93.72 · fair value $83.09 · gap -11.3%
+- BKU: no_edge · price $44.54 · fair value $41.03 · gap -7.9%
+- BUR: no_model · price $4.35
+- CASH: no_edge · price $76.17 · fair value $76.43 · gap +0.3%
 
 ---
 

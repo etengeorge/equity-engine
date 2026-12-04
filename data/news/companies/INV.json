@@ -1,5 +1,17 @@
 [
  {
+  "id": "7f0b140b-1ece-3e90-8ce4-43f941913676",
+  "ts": "2026-12-04T15:30:25+00:00",
+  "title": "BC-Most Active Stocks",
+  "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Polar Power Inc.",
+  "publisher": "Associated Press",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153025022.html",
+  "tickers": [
+   "INV"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "1bc2da10-fbee-3cc1-b71a-89f202893dac",
   "ts": "2026-12-03T15:30:20+00:00",
   "title": "BC-Most Active Stocks",

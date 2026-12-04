@@ -262,17 +262,5 @@
    "OSPN"
   ],
   "source": "yfinance"
- },
- {
-  "id": "9de965d5-1765-37e6-9b08-92e8f7ba4feb",
-  "ts": "2026-08-05T12:30:00+00:00",
-  "title": "OneSpan Inc. Q2 2026 Earnings Call Summary",
-  "summary": "Moby summary of OneSpan Inc.'s Q2 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-onespan-inc-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "OSPN"
-  ],
-  "source": "yfinance"
  }
 ]
