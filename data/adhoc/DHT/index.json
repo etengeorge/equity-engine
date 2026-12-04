@@ -1,9 +1,11 @@
 {
-  "fetched_utc": "2026-12-04T11:28:15+00:00",
-  "requested": "filings",
-  "filings": {
-    "ticker": "DHT",
-    "cik": 1331284,
-    "documents": []
+  "fetched_utc": "2026-12-04T11:37:07+00:00",
+  "requested": "url",
+  "url": {
+    "url": "https://www.sec.gov/Archives/edgar/data/0001331284/000114036126042813/ef20080524_ex99-1.htm",
+    "content_type": "text/html",
+    "file": "ef20080524_ex99-1.htm.txt",
+    "chars": 80864,
+    "truncated": false
   }
 }
