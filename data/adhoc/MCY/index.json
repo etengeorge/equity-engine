@@ -1,0 +1,136 @@
+{
+  "fetched_utc": "2026-12-04T11:28:10+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "MCY",
+    "cik": 64996,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-03",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000027/mcy-20260930.htm",
+        "file": "2026-11-03-10-Q-mcy-20260930.htm.txt",
+        "chars": 207809,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526445341/d105967d8k.htm",
+        "file": "2026-11-03-8-K-d105967d8k.htm.txt",
+        "chars": 3733,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-26",
+        "items": "7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000024/mcy-20260826.htm",
+        "file": "2026-08-26-8-K-mcy-20260826.htm.txt",
+        "chars": 3781,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-04",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000020/mcy-20260630.htm",
+        "file": "2026-08-04-10-Q-mcy-20260630.htm.txt",
+        "chars": 207461,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526332781/d61051d8k.htm",
+        "file": "2026-08-04-8-K-d61051d8k.htm.txt",
+        "chars": 3722,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-24",
+        "items": "1.01,1.02,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526281118/d811201d8k.htm",
+        "file": "2026-06-24-8-K-d811201d8k.htm.txt",
+        "chars": 6864,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-12",
+        "items": "1.01,2.03,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526269392/d146636d8k.htm",
+        "file": "2026-06-12-8-K-d146636d8k.htm.txt",
+        "chars": 9728,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-09",
+        "items": "8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526263041/d26636d8k.htm",
+        "file": "2026-06-09-8-K-d26636d8k.htm.txt",
+        "chars": 8311,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-03",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526445341/d105967dex991.htm",
+        "file": "2026-11-03-EX-99.1.txt",
+        "chars": 22723,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-26",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000024/mrjosephexhibit991.htm",
+        "file": "2026-08-26-EX-99.1.txt",
+        "chars": 5430,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/64996/000119312526332781/d61051dex991.htm",
+        "file": "2026-08-04-EX-99.1.txt",
+        "chars": 22000,
+        "truncated": false
+      }
+    ]
+  }
+}

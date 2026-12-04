@@ -1,0 +1,118 @@
+{
+  "fetched_utc": "2026-12-04T11:28:15+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "BEAM",
+    "cik": 1745999,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-03",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444455/beam-20260930.htm",
+        "file": "2026-11-03-10-Q-beam-20260930.htm.txt",
+        "chars": 231393,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-20261103.htm",
+        "file": "2026-11-03-8-K-beam-20261103.htm.txt",
+        "chars": 3614,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-04",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526331541/beam-20260630.htm",
+        "file": "2026-08-04-10-Q-beam-20260630.htm.txt",
+        "chars": 224136,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526331522/beam-20260804.htm",
+        "file": "2026-08-04-8-K-beam-20260804.htm.txt",
+        "chars": 3601,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-08",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526261693/beam-20260603.htm",
+        "file": "2026-06-08-8-K-beam-20260603.htm.txt",
+        "chars": 3959,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-07",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526210338/beam-20260331.htm",
+        "file": "2026-05-07-10-Q-beam-20260331.htm.txt",
+        "chars": 210572,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526210299/beam-20260507.htm",
+        "file": "2026-05-07-8-K-beam-20260507.htm.txt",
+        "chars": 3590,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-03-05",
+        "items": "1.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526093914/beam-20260302.htm",
+        "file": "2026-03-05-8-K-beam-20260302.htm.txt",
+        "chars": 5365,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-03",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526444454/beam-ex99_1.htm",
+        "file": "2026-11-03-EX-99.1.txt",
+        "chars": 16145,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745999/000119312526331522/beam-ex99_1.htm",
+        "file": "2026-08-04-EX-99.1.txt",
+        "chars": 13968,
+        "truncated": false
+      }
+    ]
+  }
+}

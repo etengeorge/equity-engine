@@ -1,0 +1,144 @@
+{
+  "fetched_utc": "2026-12-04T11:28:39+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "BLBD",
+    "cik": 1589526,
+    "documents": [
+      {
+        "form": "10-K",
+        "filed": "2026-12-02",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000070/blbd-20261003.htm",
+        "file": "2026-12-02-10-K-blbd-20261003.htm.txt",
+        "chars": 400146,
+        "truncated": true
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-02",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/blbd-20261202.htm",
+        "file": "2026-12-02-8-K-blbd-20261202.htm.txt",
+        "chars": 4729,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000060/blbd-20261124.htm",
+        "file": "2026-12-01-8-K-blbd-20261124.htm.txt",
+        "chars": 3670,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-10",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000057/blbd-20261105.htm",
+        "file": "2026-11-10-8-K-blbd-20261105.htm.txt",
+        "chars": 6843,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-06",
+        "items": "1.01,2.03,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000053/blbd-20260930.htm",
+        "file": "2026-10-06-8-K-blbd-20260930.htm.txt",
+        "chars": 8674,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-01",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000110465926112839/tm2626711d1_8k.htm",
+        "file": "2026-10-01-8-K-tm2626711d1_8k.htm.txt",
+        "chars": 4198,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000049/blbd-20260627.htm",
+        "file": "2026-08-05-10-Q-blbd-20260627.htm.txt",
+        "chars": 188670,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-05",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000046/blbd-20260805.htm",
+        "file": "2026-08-05-8-K-blbd-20260805.htm.txt",
+        "chars": 4714,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-02",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
+        "file": "2026-12-02-EX-99.1.txt",
+        "chars": 32794,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-06",
+        "items": [
+          "1.01",
+          "2.03",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "new debt obligation",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000053/ex991-secondagreementtocre.htm",
+        "file": "2026-10-06-EX-99.1.txt",
+        "chars": 4235,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000046/a2026q3resultsreleaseex991.htm",
+        "file": "2026-08-05-EX-99.1.txt",
+        "chars": 34359,
+        "truncated": false
+      }
+    ]
+  }
+}

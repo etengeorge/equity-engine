@@ -1,0 +1,200 @@
+{
+  "fetched_utc": "2026-12-04T11:28:35+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "CNR",
+    "cik": 1710366,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-01",
+        "items": "7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr-20261201.htm",
+        "file": "2026-12-01-8-K-cnr-20261201.htm.txt",
+        "chars": 3562,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000068/cnr-20260930.htm",
+        "file": "2026-11-05-10-Q-cnr-20260930.htm.txt",
+        "chars": 226880,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-05",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnr-20261105.htm",
+        "file": "2026-11-05-8-K-cnr-20261105.htm.txt",
+        "chars": 4238,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-19",
+        "items": "5.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000119312526356186/d113945d8k.htm",
+        "file": "2026-08-19-8-K-d113945d8k.htm.txt",
+        "chars": 5603,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000054/cnr-20260630.htm",
+        "file": "2026-08-06-10-Q-cnr-20260630.htm.txt",
+        "chars": 220908,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-06",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000053/cnr-20260806.htm",
+        "file": "2026-08-06-8-K-cnr-20260806.htm.txt",
+        "chars": 4229,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-04",
+        "items": "7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000048/cnr-20260604.htm",
+        "file": "2026-06-04-8-K-cnr-20260604.htm.txt",
+        "chars": 3513,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-19",
+        "items": "1.04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000045/cnr-20260513.htm",
+        "file": "2026-05-19-8-K-cnr-20260513.htm.txt",
+        "chars": 3138,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-01",
+        "items": [
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr8-k12012026xexhibit991.htm",
+        "file": "2026-12-01-EX-99.1.txt",
+        "chars": 9070,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnrq32026er-exhibit991.htm",
+        "file": "2026-11-05-EX-99.1.txt",
+        "chars": 31572,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000067/cnrq32026er-exhibit992.htm",
+        "file": "2026-11-05-EX-99.2.txt",
+        "chars": 32678,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-19",
+        "items": [
+          "5.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000119312526356186/d113945dex991.htm",
+        "file": "2026-08-19-EX-99.1.txt",
+        "chars": 10720,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-06",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000053/cnrq22026er-exhibit991.htm",
+        "file": "2026-08-06-EX-99.1.txt",
+        "chars": 31089,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-06",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000053/cnrq22026er-exhibit992.htm",
+        "file": "2026-08-06-EX-99.2.txt",
+        "chars": 33218,
+        "truncated": false
+      }
+    ]
+  }
+}

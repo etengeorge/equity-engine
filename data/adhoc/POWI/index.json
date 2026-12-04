@@ -1,0 +1,118 @@
+{
+  "fetched_utc": "2026-12-04T11:28:23+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "POWI",
+    "cik": 833640,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000156/powi-20260930.htm",
+        "file": "2026-11-05-10-Q-powi-20260930.htm.txt",
+        "chars": 180143,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104.htm",
+        "file": "2026-11-04-8-K-powi-20261104.htm.txt",
+        "chars": 3647,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-14",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000121390026090018/ea0301642-8k_power.htm",
+        "file": "2026-08-14-8-K-ea0301642-8k_power.htm.txt",
+        "chars": 3136,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000145/powi-20260630.htm",
+        "file": "2026-08-06-10-Q-powi-20260630.htm.txt",
+        "chars": 174131,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000141/powi-20260805.htm",
+        "file": "2026-08-05-8-K-powi-20260805.htm.txt",
+        "chars": 3634,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-04",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000121390026065273/ea0293518-8k_power.htm",
+        "file": "2026-06-04-8-K-ea0293518-8k_power.htm.txt",
+        "chars": 7206,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-07",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000078/powi-20260331x10q.htm",
+        "file": "2026-05-07-10-Q-powi-20260331x10q.htm.txt",
+        "chars": 178625,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-07",
+        "items": "2.02,5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000076/powi-20260504x8k.htm",
+        "file": "2026-05-07-8-K-powi-20260504x8k.htm.txt",
+        "chars": 13741,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000152/powi-20261104xexx991.htm",
+        "file": "2026-11-04-EX-99.1.txt",
+        "chars": 26314,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/833640/000083364026000141/powi-20260805xexx991.htm",
+        "file": "2026-08-05-EX-99.1.txt",
+        "chars": 24174,
+        "truncated": false
+      }
+    ]
+  }
+}

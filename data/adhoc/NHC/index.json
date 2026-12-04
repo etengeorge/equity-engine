@@ -1,0 +1,180 @@
+{
+  "fetched_utc": "2026-12-04T11:28:18+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "NHC",
+    "cik": 1047335,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-11-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035417/nhc20261104_8k.htm",
+        "file": "2026-11-06-8-K-nhc20261104_8k.htm.txt",
+        "chars": 3047,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-06",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035415/nhc20261104c_8k.htm",
+        "file": "2026-11-06-8-K-nhc20261104c_8k.htm.txt",
+        "chars": 2958,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035256/nhc20260930_10q.htm",
+        "file": "2026-11-05-10-Q-nhc20260930_10q.htm.txt",
+        "chars": 148935,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-11",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926026960/nhc20260806_8k.htm",
+        "file": "2026-08-11-8-K-nhc20260806_8k.htm.txt",
+        "chars": 2954,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-11",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926026957/nhc20260806c_8k.htm",
+        "file": "2026-08-11-8-K-nhc20260806c_8k.htm.txt",
+        "chars": 3013,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926026199/nhc20260630_10q.htm",
+        "file": "2026-08-06-10-Q-nhc20260630_10q.htm.txt",
+        "chars": 151267,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-07-01",
+        "items": "1.01,1.02,2.01,2.03,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926022306/nhc20260630_8k.htm",
+        "file": "2026-07-01-8-K-nhc20260630_8k.htm.txt",
+        "chars": 11802,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-27",
+        "items": "1.01,1.02,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926018604/nhc20260527_8k.htm",
+        "file": "2026-05-27-8-K-nhc20260527_8k.htm.txt",
+        "chars": 17004,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-06",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035417/ex_1038225.htm",
+        "file": "2026-11-06-EX-99.1.txt",
+        "chars": 8543,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-06",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926035415/ex_1038232.htm",
+        "file": "2026-11-06-EX-99.1.txt",
+        "chars": 2519,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-11",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926026960/ex_1000190.htm",
+        "file": "2026-08-11-EX-99.1.txt",
+        "chars": 2514,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-11",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926026957/ex_1000196.htm",
+        "file": "2026-08-11-EX-99.1.txt",
+        "chars": 16166,
+        "truncated": false
+      },
+      {
+        "filed": "2026-07-01",
+        "items": [
+          "1.01",
+          "1.02",
+          "2.01",
+          "2.03",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "termination of a material agreement",
+          "completion of an acquisition or disposition",
+          "new debt obligation",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1047335/000143774926022306/ex_983367.htm",
+        "file": "2026-07-01-EX-99.1.txt",
+        "chars": 5630,
+        "truncated": false
+      }
+    ]
+  }
+}

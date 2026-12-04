@@ -1,0 +1,118 @@
+{
+  "fetched_utc": "2026-12-04T11:28:26+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "LE",
+    "cik": 799288,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-12-03",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526486951/le-20261030.htm",
+        "file": "2026-12-03-10-Q-le-20261030.htm.txt",
+        "chars": 168904,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-20261203.htm",
+        "file": "2026-12-03-8-K-le-20261203.htm.txt",
+        "chars": 3789,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-25",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526478630/le-20261123.htm",
+        "file": "2026-11-25-8-K-le-20261123.htm.txt",
+        "chars": 4700,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-30",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526441618/le-20261026.htm",
+        "file": "2026-10-30-8-K-le-20261026.htm.txt",
+        "chars": 2796,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-09-03",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526381873/le-20260731.htm",
+        "file": "2026-09-03-10-Q-le-20260731.htm.txt",
+        "chars": 160598,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-03",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526380961/le-20260903.htm",
+        "file": "2026-09-03-8-K-le-20260903.htm.txt",
+        "chars": 3809,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-07-10",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000110465926082707/tm2620186d1_8k.htm",
+        "file": "2026-07-10-8-K-tm2620186d1_8k.htm.txt",
+        "chars": 3008,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-30",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000110465926079340/tm2619425d1_8k.htm",
+        "file": "2026-06-30-8-K-tm2619425d1_8k.htm.txt",
+        "chars": 10410,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-03",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/le-ex99_1.htm",
+        "file": "2026-12-03-EX-99.1.txt",
+        "chars": 37183,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-03",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526380961/le-ex99_1.htm",
+        "file": "2026-09-03-EX-99.1.txt",
+        "chars": 35430,
+        "truncated": false
+      }
+    ]
+  }
+}
