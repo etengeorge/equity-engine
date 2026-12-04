@@ -1,5 +1,173 @@
 [
  {
+  "id": "d0777b73-62af-388d-8b29-38750a6d9c38",
+  "ts": "2026-12-03T20:48:49+00:00",
+  "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
+  "summary": "Consumer stocks were lower late Thursday afternoon, with the State Street Consumer Staples Select Se",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-softer-afternoon-204849624.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "c94bf708-8aea-32ec-a16a-768ade10be45",
+  "ts": "2026-12-03T18:28:03+00:00",
+  "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon",
+  "summary": "Consumer stocks were lower Thursday afternoon, with the State Street Consumer Staples Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-182803589.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "6ee39db1-f5cc-3337-943e-c426989e0bee",
+  "ts": "2026-12-02T20:54:25+00:00",
+  "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+  "summary": "Consumer stocks were higher late Wednesday afternoon, with the State Street Consumer Staples Select",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205425254.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "a31546c9-7fa6-3b4d-8291-d0d858d71c01",
+  "ts": "2026-12-02T19:37:05+00:00",
+  "title": "Macy\u2019s Fell 14% After Raising Its Outlook. Here\u2019s How Much the Selloff Mattered to XRT",
+  "summary": "Macy's lifted its guidance for the third time this year and still got punished by Wall Street. Retail ETF holders face a different question: does one ugly day for a single name even show up in the fund?",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/etf/2026/12/02/macys-fell-14-after-raising-its-outlook-heres-how-much-the-selloff-mattered-to-xrt/",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "86b96576-380b-30d0-bb3d-04e7d2a15122",
+  "ts": "2026-12-02T18:39:44+00:00",
+  "title": "Sector Update: Consumer Stocks Rise in Afternoon Trading",
+  "summary": "Consumer stocks were higher Wednesday afternoon, with the State Street Consumer Staples Select Secto",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-183944770.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "15055bf3-9b95-3faf-90c5-a58e79da2d8a",
+  "ts": "2026-12-01T20:56:58+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+  "summary": "Consumer stocks were mixed late Tuesday afternoon, with the State Street Consumer Staples Select Sec",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-205658962.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "41db2ace-8c82-3000-b202-2d32cc3fd9c1",
+  "ts": "2026-12-01T18:29:03+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Tuesday Afternoon",
+  "summary": "Consumer stocks were mixed Tuesday afternoon, with the State Street Consumer Staples Select Sector S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-tuesday-182903697.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "df3d2ac8-d12b-3d0b-989b-fc228f4e9d7e",
+  "ts": "2026-11-30T20:46:14+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+  "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204614262.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "543357aa-8a31-331b-8221-2bbb088191e0",
+  "ts": "2026-11-30T18:45:42+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
+  "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-184542536.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "59bc3644-7cf9-3b2b-ae60-dadd6616ddeb",
+  "ts": "2026-11-30T18:39:00+00:00",
+  "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
+  "summary": "Consumer discretionary stocks look attractive, and strategists think the sector has room to run.",
+  "publisher": "Barrons.com",
+  "url": "https://www.barrons.com/articles/best-buy-amazon-retail-stocks-consumer-a574b7af?siteid=yhoof2&yptr=yahoo",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "e7e4af8b-e5a6-3b9a-8234-5eafd1e0eaef",
+  "ts": "2026-11-30T09:32:00+00:00",
+  "title": "Stock Market News for Nov 30, 2026",
+  "summary": "Wall Street finished higher on Friday during the Thanksgiving-shortened week, although concerns over AI spending and the Fed's next policy move persisted.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-30-093200303.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "9afe630a-19f5-3969-9b99-d6c57a676a83",
+  "ts": "2026-11-30T08:44:41+00:00",
+  "title": "Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag",
+  "summary": "Strong earnings and improved outlooks boosted some retail stocks, while slowing comparable sales and internal board disputes hurt others.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/consumer-et-fs-wrapped-up-a-green-week-as-anf-kss-dks-lead-gains-urbn-bj-mtn-lag/cNR4etSR9FB",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
   "id": "813c73c9-0a13-3738-a8e9-8362a1f78e12",
   "ts": "2026-11-27T17:12:12+00:00",
   "title": "Sector Update: Consumer Stocks Advance Friday Afternoon",

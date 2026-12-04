@@ -1,5 +1,173 @@
 [
  {
+  "id": "0360b95d-04d9-375d-a887-f6c416badf2c",
+  "ts": "2026-12-03T20:53:46+00:00",
+  "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+  "summary": "Tech stocks were higher late Thursday afternoon, with the State Street Technology Select Sector SPDR",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "558f1c4d-470c-31ac-9fd7-488484184437",
+  "ts": "2026-12-03T19:36:39+00:00",
+  "title": "Waiting On IGV To Catch Chips? History Is Mixed",
+  "summary": "If you own a software fund, or software stocks such as Salesforce, the past year has been hard to watch. The iShares Expanded Tech-Software fund (IGV) lost about 5% over the past year with dividends counted, while the VanEck Semiconductor fund (SMH) gained about 27%. That leaves software about 32 points behind chips. Software has trailed this far before, and the record says a gap like this tells you very little about which side wins the next year.",
+  "publisher": "Trefis",
+  "url": "https://www.trefis.com/stock/igv/articles/630851/waiting-on-igv-to-catch-chips-history-is-mixed/2026-12-03",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "bd7b8745-9e1c-3ec8-b6a8-a8972cead5e7",
+  "ts": "2026-12-03T18:45:31+00:00",
+  "title": "Sector Update: Tech Stocks Rise in Afternoon Trading",
+  "summary": "Tech stocks were higher Thursday afternoon, with the State Street Technology Select Sector SPDR ETF",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-184531455.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "842a9872-add7-37ea-8fc2-25c6946cfe8e",
+  "ts": "2026-12-03T18:14:19+00:00",
+  "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
+  "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were mixed. Actively tr",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "514d4ae9-ca8c-30ed-9fad-13304522a2ed",
+  "ts": "2026-12-03T14:22:01+00:00",
+  "title": "The Technology Sector Did Something Witnessed Only 8 Times in 10 Years -- and History Is Crystal Clear About What Happens Next",
+  "summary": "The numbers behind the latest tech rout look nothing like 2000.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/03/the-technology-sector-did-something-witnessed-only-8-times-in-10-years-and-history-is-crystal-clear-about-what-happens-next/",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "529889e9-be8b-33a2-821a-5c46ea8949af",
+  "ts": "2026-12-03T10:43:04+00:00",
+  "title": "Amphenol Stock: Is APH Outperforming the Technology  Sector?",
+  "summary": "As Amphenol has outperformed the technology sector over the past year, Wall Street analysts maintain a bullish outlook on its prospects.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9115326/amphenol-stock-is-aph-outperforming-the-technology-sector",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "4e907eb8-4e9a-3fb6-9eef-262570872001",
+  "ts": "2026-12-02T21:02:00+00:00",
+  "title": "Tech Stocks Are the Real Bargains Now. They\u2019re Cheaper Than During the Dot-Com Bust.",
+  "summary": "Tech and consumer staples stocks have been moving inversely this fall, and it looks like there\u2019s a reversal on the way. What to watch.",
+  "publisher": "Barrons.com",
+  "url": "https://www.barrons.com/articles/walmart-tech-consumer-staples-ee6933d4?siteid=yhoof2&yptr=yahoo",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "27375536-9270-3d47-a15d-e5f53475e4e5",
+  "ts": "2026-12-02T20:50:09+00:00",
+  "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+  "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205009797.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "8c537451-1c0a-359a-a8dc-94f27e941478",
+  "ts": "2026-12-02T18:24:52+00:00",
+  "title": "Sector Update: Tech Stocks Fall Wednesday Afternoon",
+  "summary": "Tech stocks were lower Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-182452592.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "e0d2cec8-3393-30a5-ade9-25a0d0e35680",
+  "ts": "2026-12-02T18:11:12+00:00",
+  "title": "Exchange-Traded Funds Rise, US Equities Mixed After Midday",
+  "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-rise-us-181112048.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "0b081f4b-1aa7-34d7-8597-4f90ccbcebd3",
+  "ts": "2026-12-02T14:50:00+00:00",
+  "title": "Tech Stocks Took a Beating in November\u2014These 3 Consumer Staples Stocks Thrived",
+  "summary": "Consumer staples outperformed tech in November, as Clorox, Costco, and Dollar Tree posted strong gains on earnings, sales data and dividend news amid broader market declines.",
+  "publisher": "MarketBeat",
+  "url": "https://www.marketbeat.com/articles/tech-stocks-took-a-beating-in-novemberthese-3-consumer-staples-stocks-thrived/?utm_source=yahoofinance&utm_medium=yahoofinance",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "024ce8d2-cd93-3fac-be87-5a632ede5dd4",
+  "ts": "2026-12-01T20:52:22+00:00",
+  "title": "Sector Update: Tech Stocks Gain Late Afternoon",
+  "summary": "Tech stocks were higher late Tuesday afternoon, with the State Street Technology Select Sector SPDR",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-afternoon-205222364.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
   "id": "c6699a00-2e27-3450-9e0e-c6e287d29881",
   "ts": "2026-11-27T17:27:12+00:00",
   "title": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",

@@ -1,5 +1,19 @@
 [
  {
+  "id": "e7e4af8b-e5a6-3b9a-8234-5eafd1e0eaef",
+  "ts": "2026-11-30T09:32:00+00:00",
+  "title": "Stock Market News for Nov 30, 2026",
+  "summary": "Wall Street finished higher on Friday during the Thanksgiving-shortened week, although concerns over AI spending and the Fed's next policy move persisted.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-30-093200303.html",
+  "tickers": [
+   "XLB"
+  ],
+  "source": "yfinance",
+  "sector": "Materials",
+  "via": "XLB"
+ },
+ {
   "id": "aa4ab94c-3603-34bc-aa71-5c652b580698",
   "ts": "2026-11-27T15:03:13+00:00",
   "title": "Stock Market Today: Markets Off to a Strong Black Friday Start",

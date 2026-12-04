@@ -1,5 +1,103 @@
 [
  {
+  "id": "40de3a26-de87-3c18-b892-3d1d72a9c96a",
+  "ts": "2026-12-03T21:00:22+00:00",
+  "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
+  "summary": "Financial stocks were lower in late Thursday afternoon trading, with the NYSE Financial Index and th",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210022298.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "aaecb25e-6ffd-3603-802a-d3663a177612",
+  "ts": "2026-12-03T18:40:11+00:00",
+  "title": "Sector Update: Financial Stocks Retreat Thursday Afternoon",
+  "summary": "Financial stocks were lower in Thursday afternoon trading, with the NYSE Financial Index falling 1.1",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-thursday-184011554.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "3e13dd71-7a00-314f-9367-86aae8484a5f",
+  "ts": "2026-12-02T21:08:01+00:00",
+  "title": "Sector Update: Financial Stocks Advance Late Afternoon",
+  "summary": "Financial stocks were higher in late Wednesday afternoon trading, with the NYSE Financial Index risi",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "7a298c36-b616-3605-9496-bbc0405936d4",
+  "ts": "2026-12-02T18:36:22+00:00",
+  "title": "Sector Update: Financial Stocks Advance in Afternoon Trading",
+  "summary": "Financial stocks were higher in Wednesday afternoon trading, with the NYSE Financial Index rising 0.",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-183622756.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "fceff15d-b8cb-3d60-a34d-72de9b429b2a",
+  "ts": "2026-12-01T21:05:16+00:00",
+  "title": "Sector Update: Financial Stocks Mixed Tuesday",
+  "summary": "Financial stocks were mixed Tuesday with the NYSE Financial Index edging up 0.1% and the State Stree",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "a07e8e34-da12-3be4-af6b-4b265a692de4",
+  "ts": "2026-12-01T18:46:46+00:00",
+  "title": "Sector Update: Financial Stocks Advance Tuesday Afternoon",
+  "summary": "Financial stocks were higher in Tuesday afternoon trading, with the NYSE Financial Index rising 0.1%",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-tuesday-184646796.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
+  "id": "4e849925-6ca4-317d-a292-009a70bb215f",
+  "ts": "2026-11-30T18:55:34+00:00",
+  "title": "Sector Update: Financial Stocks Ease Monday Afternoon",
+  "summary": "Financial stocks edged lower in Monday afternoon trading, with the NYSE Financial Index decreasing 0",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-ease-monday-185534455.html",
+  "tickers": [
+   "XLRE"
+  ],
+  "source": "yfinance",
+  "sector": "Real Estate",
+  "via": "XLRE"
+ },
+ {
   "id": "09ba7308-16c3-3eb9-8283-56f66907e09e",
   "ts": "2026-11-27T17:58:51+00:00",
   "title": "Sector Update: Financial Stocks Higher Friday Afternoon",

@@ -1,5 +1,41 @@
 [
  {
+  "id": "33ccd404-53e3-35f3-ba97-c50460627c00",
+  "ts": "2026-12-03T09:00:00+00:00",
+  "title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
+  "summary": "LONDON, December 03, 2026--Global wearable band shipments returned to growth in the third quarter of 2026, rising 2.9% year-on-year (YoY) to 56.2 million units following flat performance in 1Q26 and a 2% decline in 2Q26, according to Omdia estimates. This recovery was marked by record average selling prices (ASPs), with basic bands at $64 and smartwatches at $434, indicating a market shift toward higher-value devices. All three major wearable band categories recorded growth, with basic watches a",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-global-wearable-band-shipments-090000088.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "966553ea-19a9-3514-b595-6bafabec3d97",
+  "ts": "2026-11-30T13:00:00+00:00",
+  "title": "Omdia: Latin American Smartphone Shipments Fell 26% in 3Q26, With a Further 10% Decline Forecast for 2027",
+  "summary": "LONDON, November 30, 2026--Latin America's smartphone shipments fell 26% year-over-year (YoY) in 3Q 2026 to 26.2 million units, marking the steepest decline since the pandemic-driven drop in 2Q 2020, according to Omdia's latest analysis. The global memory shortage constrained smartphone supply throughout the first three quarters of 2026. In 3Q 2026, the shortage drove the sharpest and most widespread smartphone price increases across the region so far this year, contributing to the decline in sh",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-latin-american-smartphone-shipments-130000591.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "ec9547ff-3aeb-3acf-a6b9-418bdf93327f",
+  "ts": "2026-11-30T10:29:00+00:00",
+  "title": "Omdia: Global TV Shipments Fall 5% in 3Q26 as Mini LED\u2019s Share More Than Doubles to 17%",
+  "summary": "LONDON, November 30, 2026--Global TV shipments fell by 5.0% year-on-year (YoY) to 49.9 million units in 3Q26, according to the latest research from Omdia. TVs with Mini LED backlighting accounted for 17% of shipments, up from 6% a year earlier.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-global-tv-shipments-fall-102900751.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "64438452-7593-33ef-bc91-0830fdbae612",
   "ts": "2026-11-26T10:03:00+00:00",
   "title": "Omdia: OLED Display Shipments Featuring Active Privacy View to Reach 91.7 Million Units by 2033",

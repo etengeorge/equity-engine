@@ -1,5 +1,159 @@
 [
  {
+  "id": "a2c948f7-77eb-3a1a-9c2a-522e8365d4cd",
+  "ts": "2026-12-03T20:56:15+00:00",
+  "title": "Sector Update: Healthcare Stocks Fall Late Afternoon",
+  "summary": "Healthcare stocks declined late Thursday afternoon, with the NYSE Healthcare Index falling 0.5% and",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-afternoon-205615885.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "21adcb38-ed7d-3501-b37a-88eefeef9027",
+  "ts": "2026-12-02T20:51:50+00:00",
+  "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
+  "summary": "Healthcare stocks were higher late Wednesday afternoon, with the NYSE Healthcare Index rising 1.6% a",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "83162d48-9a46-3f19-9acb-a2cf2d67b6cf",
+  "ts": "2026-12-02T18:43:23+00:00",
+  "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
+  "summary": "Healthcare stocks rose Wednesday afternoon, with the NYSE Healthcare Index and the State Street Heal",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "a9079a4f-7696-3bd8-9fa0-21d307c269b9",
+  "ts": "2026-12-02T17:12:29+00:00",
+  "title": "Why ETFs Could Make Sense For Eli Lilly Investors Now",
+  "summary": "If you like Eli Lilly for its treatments in areas like diabetes or cancer, owning the stock directly means all of its company specific quirks affect your portfolio on their own. Simply Wall St flags a high level of non cash earnings for Eli Lilly, which can make headline profit figures harder to interpret. Holding it through an exchange traded fund that also owns other businesses changes how much one company\u2019s movements affect your overall results, and it also dilutes the upside from Eli...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/why-etfs-could-sense-eli-171229561.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "e75d12e7-83c3-3c25-871b-e291717f6686",
+  "ts": "2026-12-02T15:44:13+00:00",
+  "title": "Medtronic Stock: Is MDT Underperforming the Healthcare Sector?",
+  "summary": "Despite Medtronic's underperformance relative to the healthcare sector over the past year, Wall Street analysts remain moderately optimistic about the stock\u2019s prospects.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9103093/medtronic-stock-is-mdt-underperforming-the-healthcare-sector",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "192dc701-e15d-3bc0-9650-504b58c367a2",
+  "ts": "2026-12-01T20:50:51+00:00",
+  "title": "Sector Update: Healthcare Stocks Decline Late Afternoon",
+  "summary": "Healthcare stocks were lower late Tuesday afternoon, with the NYSE Healthcare Index and the State St",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "fc1c236b-7e57-36c5-8f68-820dafbeb31c",
+  "ts": "2026-12-01T18:36:39+00:00",
+  "title": "Sector Update: Healthcare Stocks Decline Tuesday Afternoon",
+  "summary": "Healthcare stocks were lower Tuesday afternoon, with the NYSE Healthcare Index and the State Street",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "9c297e12-8675-3d65-8a29-79ecebd8bac8",
+  "ts": "2026-11-30T20:53:03+00:00",
+  "title": "Sector Update: Healthcare Stocks Edge Higher Late Afternoon",
+  "summary": "Healthcare stocks were edging higher late Monday afternoon, with the NYSE Healthcare Index and the S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-205303792.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "e135f685-c29e-3562-ab08-cb6bf2ae2141",
+  "ts": "2026-11-30T18:50:53+00:00",
+  "title": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+  "summary": "Healthcare stocks fell Monday afternoon with the NYSE Healthcare Index decreasing 0.6% and the State",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "1dc7e9d9-8554-31ba-ad87-f5549be85878",
+  "ts": "2026-11-30T14:15:13+00:00",
+  "title": "Sector Update: Healthcare Stocks Mixed Premarket Monday",
+  "summary": "Healthcare stocks were mixed premarket Monday, with the State Street Health Care Select Sector SPDR",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-premarket-141513312.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "fafbbdad-23b5-3b5a-8a89-c7db7b63ae6b",
+  "ts": "2026-11-30T12:35:01+00:00",
+  "title": "This ETF Has Nearly Quadrupled the S&P 500's Return in 2026. Could Buying It Today Set You Up for Life?",
+  "summary": "A massive market rotation is underway, but it's unclear whether it can last.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/11/30/etf-xlv-nearly-quadrupled-sp-500-return-2026-buying-today-set-you-up-for-life/",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
   "id": "8fd72de2-2b2b-3e63-97ae-b0e617438891",
   "ts": "2026-11-27T17:19:48+00:00",
   "title": "Sector Update: Healthcare Stocks Edge Higher Friday Afternoon",

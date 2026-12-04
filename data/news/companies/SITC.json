@@ -1,5 +1,17 @@
 [
  {
+  "id": "e7e04b68-b07a-35d3-a263-d2a31c744d3e",
+  "ts": "2026-12-02T23:06:00+00:00",
+  "title": "SITE Centers Announces Sale of The Blocks",
+  "summary": "BEACHWOOD, Ohio, December 02, 2026--SITE Centers Announces Sale of The Blocks",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/real-estate/articles/centers-announces-sale-blocks-230600678.html",
+  "tickers": [
+   "SITC"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "e1b575db-c7f3-3d82-8f25-67f126ae5b4e",
   "ts": "2026-11-11T21:05:00+00:00",
   "title": "Retail Value Inc. to Make Final Liquidating Distribution",
@@ -102,18 +114,6 @@
   "summary": "Scotia Global Asset Management announced today the September 2026 cash distributions for the Scotia ETFs listed on the Cboe Canada exchange, which pay on a monthly or quarterly basis, as noted below. Unitholders of record on September 24, 2026, will receive a cash distribution payable on October 2, 2026 as noted below.",
   "publisher": "CNW Group",
   "url": "https://finance.yahoo.com/markets/stocks/articles/scotia-global-asset-management-announces-130000176.html",
-  "tickers": [
-   "SITC"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "de4aeaeb-2714-3bd7-b2c6-0431895fab02",
-  "ts": "2026-08-03T20:05:00+00:00",
-  "title": "SITE Centers Reports Second Quarter 2026 Results",
-  "summary": "BEACHWOOD, Ohio, August 03, 2026--SITE Centers Reports Second Quarter 2026 Results",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/real-estate/articles/centers-reports-second-quarter-2026-200500282.html",
   "tickers": [
    "SITC"
   ],

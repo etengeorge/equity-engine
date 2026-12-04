@@ -1,5 +1,17 @@
 [
  {
+  "id": "cf59f21a-8af3-3ee9-b9ca-b41a036ea5a9",
+  "ts": "2026-11-30T10:08:00+00:00",
+  "title": "Zacks Industry Outlook Highlights Adecco, Barrett, Conduent and TriNet",
+  "summary": "AHEXY, BBSI, CNDT and TNET offer growth opportunities amid outsourcing industry challenges, supported by AI adoption, operational efficiencies, client wins and improving financial performance.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-adecco-100800625.html",
+  "tickers": [
+   "CNDT"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "20efc7f8-108c-3acd-9952-1d1112285502",
   "ts": "2026-11-27T16:05:00+00:00",
   "title": "4 Outsourcing Stocks Worth Watching Despite Industry Setbacks",
@@ -246,30 +258,6 @@
   "summary": "Barrett (BBSI) delivered earnings and revenue surprises of -7.14% and -0.08%, respectively, for the quarter ended June 2026. Do the numbers hold clues to what lies ahead for the stock?",
   "publisher": "Zacks",
   "url": "https://finance.yahoo.com/markets/stocks/articles/barrett-business-services-bbsi-misses-003519009.html",
-  "tickers": [
-   "CNDT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "761c0c5e-3e7f-30c8-893f-62338cf5839c",
-  "ts": "2026-08-03T12:45:00+00:00",
-  "title": "Conduent Appoints Anna Novoseletsky as Executive Vice President, General Counsel and Secretary",
-  "summary": "FLORHAM PARK, N.J., August 03, 2026--Conduent Incorporated (Nasdaq: CNDT), a global technology-driven business solutions and services company, today announced the appointment of Anna Novoseletsky as Executive Vice President, General Counsel and Secretary.",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/technology/articles/conduent-appoints-anna-novoseletsky-executive-124500820.html",
-  "tickers": [
-   "CNDT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "6f0091fd-02e9-3b35-a5e0-e4fbdf57b1e9",
-  "ts": "2026-07-30T12:45:00+00:00",
-  "title": "Conduent Wins UnitedHealthcare and Optum 2026 Global Innovation Challenge for its Personalized Agentic AI Navigator",
-  "summary": "FLORHAM PARK, N.J., July 30, 2026--Conduent Wins UnitedHealthcare and Optum 2026 Global Innovation Challenge for its Personalized Agentic AI Navigator",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/healthcare/articles/conduent-wins-unitedhealthcare-optum-2026-124500049.html",
   "tickers": [
    "CNDT"
   ],

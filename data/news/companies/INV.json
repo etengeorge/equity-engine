@@ -1,5 +1,29 @@
 [
  {
+  "id": "1bc2da10-fbee-3cc1-b71a-89f202893dac",
+  "ts": "2026-12-03T15:30:20+00:00",
+  "title": "BC-Most Active Stocks",
+  "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Innventure Inc.",
+  "publisher": "Associated Press",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html",
+  "tickers": [
+   "INV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "597d55ce-529d-3f5c-8c04-6a9f9589f6e0",
+  "ts": "2026-12-02T19:00:00+00:00",
+  "title": "Innventure, Inc. Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process",
+  "summary": "Company to Pursue Court-Supervised Sale Process for Its Operating Company Interests to Maximize Value for Stakeholders Accelsius to Continue Operations Without Disruption; Refinity and AeroFlexx to Continue Independent Fundraising to Support Operations ORLANDO, Fla., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Innventure, Inc. (NASDAQ: INV) announced today that, in light of liquidity challenges, it and two of its subsidiaries, Innventure LLC and Innventure Management Services, LLC (collectively, \u201cInnventu",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/innventure-inc-commences-voluntary-chapter-190000384.html",
+  "tickers": [
+   "INV"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "bd905bb1-7050-30c5-92be-04a811cd5440",
   "ts": "2026-11-13T17:00:04+00:00",
   "title": "Innventure: 3 Key Takeaways for Long-Term Investors",

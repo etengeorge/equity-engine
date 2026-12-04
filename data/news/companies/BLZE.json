@@ -1,5 +1,101 @@
 [
  {
+  "id": "5912b06a-0f47-371c-af43-50006d909e66",
+  "ts": "2026-12-03T13:55:02+00:00",
+  "title": "Wall Street Analysts See a 151.17% Upside in Backblaze (BLZE): Can the Stock Really Move This High?",
+  "summary": "The average of price targets set by Wall Street analysts indicates a potential upside of 151.2% in Backblaze (BLZE). While the effectiveness of this highly sought-after metric is questionable, the positive trend in earnings estimate revisions might translate into an upside in the stock.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-151-135502398.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "2949f797-9c9f-3269-8478-186503feb218",
+  "ts": "2026-11-27T16:17:00+00:00",
+  "title": "MongoDB Set to Report Q3 Earnings: Is the MDB Stock a Smart Buy?",
+  "summary": "MDB heads into Q3 earnings with strong Atlas demand, expanding AI adoption and potential for an earnings beat, strengthening its investment appeal.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/mongodb-set-report-q3-earnings-161700688.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "a817a13e-c57e-312e-bbf0-5c4f801e0df1",
+  "ts": "2026-11-25T16:30:21+00:00",
+  "title": "Backblaze (BLZE) Stock Is Down 10.5% Today in AI-Driven Tech Selloff",
+  "summary": "On Wednesday, Nov. 25, Backblaze shares fell 10.5% as a tech selloff hit cloud and software stocks, without company-specific news.",
+  "publisher": "GuruFocus.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-stock-down-10-163021577.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "477e6757-caad-3d60-931e-10c2606bace3",
+  "ts": "2026-11-23T17:03:34+00:00",
+  "title": "Backblaze Jumps 16% With No Company News Behind Move on Nov. 23",
+  "summary": "Backblaze shares rose 16.0% without company-specific news as the broader market rallied.",
+  "publisher": "GuruFocus.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-jumps-16-no-company-170334683.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "c37a0736-3a2a-3e25-90a6-67bc697d0e32",
+  "ts": "2026-11-23T14:00:00+00:00",
+  "title": "Nine in 10 Enterprises Say AI Data Growth is Changing Their Storage Management Strategy",
+  "summary": "SAN FRANCISCO, November 23, 2026--Backblaze, Inc. (Nasdaq: BLZE), the high-performance capacity tier for AI, today released The Storage Impact of AI, a survey conducted by Dimensional Research of more than 400 cloud storage decision makers with more than 250 TB of data in the public cloud. Among companies whose data is growing because of AI, 87% have changed or expect to change how they manage data, including continuity and disaster recovery.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/nine-10-enterprises-ai-data-140000442.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "27e388f4-864f-3db9-97c7-6d42e5805e86",
+  "ts": "2026-11-16T11:51:00+00:00",
+  "title": "Is the Options Market Predicting a Spike in Backblaze Stock?",
+  "summary": "Investors need to pay close attention to BLZE stock based on the movements in the options market lately.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-backblaze-115100510.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "87046d13-2a1c-3f72-b8f1-8206c78f4f35",
+  "ts": "2026-11-16T05:01:00+00:00",
+  "title": "BLZE- A Cloud Storage Play to Scoop Up on the Cheap",
+  "summary": "Backblaze Inc. (BLZE) sells cloud storage to more than 500,000 customers. Its growth business, B2 Cloud Storage, is \u201cobject storage,\u201d or files kept with descriptive metadata and accessed by applications over the Internet, explains George Gilder, chief analyst at Gilder\u2019s Technology Report.",
+  "publisher": "MoneyShow",
+  "url": "https://finance.yahoo.com/technology/articles/blze-cloud-storage-play-scoop-050100509.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "730d032f-6ccc-377f-98dc-a790c4a3a53c",
+  "ts": "2026-11-13T13:40:02+00:00",
+  "title": "Is Backblaze (BLZE) Stock Outpacing Its Computer and Technology Peers This Year?",
+  "summary": "Here is how Backblaze, Inc. (BLZE) and Arista Networks (ANET) have performed compared to their sector so far this year.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-stock-outpacing-computer-134002604.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "b5ea3c50-c9af-3108-926b-cd3326433dc7",
   "ts": "2026-11-05T03:28:00+00:00",
   "title": "Backblaze Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
@@ -234,42 +330,6 @@
   "summary": "Backblaze (BLZE) is back in focus after its second quarter 2026 earnings on 3 August, which combined higher sales, a narrower net loss, raised full year revenue guidance, and a new CoreWeave partnership. See our latest analysis for Backblaze. Backblaze shares have been volatile around the Q2 2026 report and CoreWeave agreement, with the 7 day share price return of 47.43% and year to date share price return of 292.83% pointing to strong recent momentum after a 1 year total shareholder return...",
   "publisher": "Simply Wall St.",
   "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-expensive-q2-earnings-141736932.html",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "c012f195-6ee2-3b4b-81cd-9dd0b433a552",
-  "ts": "2026-08-05T03:18:01+00:00",
-  "title": "Backblaze (BLZE) Is Up 64.0% After Narrower Q2 Loss And New Shelf Registration Filing \u2013 Has The Bull Case Changed?",
-  "summary": "Backblaze, Inc. recently reported past second-quarter 2026 results showing sales of US$42.71 million and a net loss of US$5.09 million, while also filing a US$65.40 million shelf registration for up to 4,194,876 Class A common shares. The combination of stronger revenue with a smaller loss and a new shelf registration highlights Backblaze\u2019s effort to fund growth while gradually improving its financial profile. We\u2019ll now examine how this narrower quarterly net loss shapes Backblaze\u2019s existing...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-64-0-narrower-031801602.html",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "505b03f3-3633-3c9f-af65-2f5c150e8327",
-  "ts": "2026-08-05T02:24:34+00:00",
-  "title": "Why Backblaze Stock Jumped Today",
-  "summary": "The data management specialist is partnering with an artificial intelligence (AI) leader.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/investing/2026/08/04/why-backblaze-stock-is-up-today/",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "74fab62c-9abc-3361-8cf7-405728822e7f",
-  "ts": "2026-08-04T14:05:12+00:00",
-  "title": "BLZE Stock Hits A 55-Month High \u2014 CEO Says Backblaze Had An 'Amazing Quarter', CRWV Deal Impresses Wall Street",
-  "summary": "Oppenheimer analyst Ittai Kidron raised his price target on Backblaze to $25 from $15 while maintaining an \u2018Outperform\u2019 rating, saying B2 cloud storage revenue came in well ahead of expectations.",
-  "publisher": "Stocktwits",
-  "url": "https://stocktwits.com/news-articles/markets/equity/blze-stock-55-month-high-ceo-backblaze-amazing-quarter-crwv-deal-wall-street/cZo5ZDXRJEq",
   "tickers": [
    "BLZE"
   ],

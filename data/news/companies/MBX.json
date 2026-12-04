@@ -130,17 +130,5 @@
    "MBX"
   ],
   "source": "yfinance"
- },
- {
-  "id": "f1005bc3-18ef-3573-8f58-301c75744a8d",
-  "ts": "2026-07-31T15:09:28+00:00",
-  "title": "Stock Market Checklist Helps Uncover Winners In Hot Biotechs",
-  "summary": "Use the IBD Stock Checklist to separate the wheat from the chaff in the stock market, specifically in the red-hot biotech sector.",
-  "publisher": "Investor's Business Daily",
-  "url": "https://www.investors.com/how-to-invest/investors-corner/stock-market-checklist-uncovers-biotech-winners/?src=A00220&yptr=yahoo",
-  "tickers": [
-   "MBX"
-  ],
-  "source": "yfinance"
  }
 ]
