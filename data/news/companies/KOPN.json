@@ -1,5 +1,29 @@
 [
  {
+  "id": "6407377a-213b-3c5b-a2bc-0a5f00c276f7",
+  "ts": "2026-12-07T03:12:05+00:00",
+  "title": "3 AI Stocks With Revenue Growth Over 12%",
+  "summary": "India\u2019s US$10b push to build its own chipmaking industry shows how seriously governments now treat AI hardware and data as long term priorities. That kind of commitment tends to trickle down into contracts, software tools, and automation partners, not just mega caps. If you want exposure beyond the usual giants, this article looks at three smaller US AI focused stocks from our screener that could merit closer examination. The three tickers highlighted below are only a small sample, and the...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-031205471.html",
+  "tickers": [
+   "KOPN"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "03b90974-9e48-3afc-8ce3-adfe25ef9c1e",
+  "ts": "2026-11-28T11:10:24+00:00",
+  "title": "3 AI Penny Stocks To Watch With Up To 92% Earnings Growth",
+  "summary": "Rising expectations for higher interest rates through 2031 are forcing investors to think harder about where future returns might come from. When money is no longer cheap, early-stage AI players that can do more with less capital start to look especially interesting. This article focuses on smaller, AI-focused penny stocks that could benefit from this shift and will highlight three of the most notable examples from this specialist screener. The stocks covered below are just a small sample of...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-penny-stocks-watch-111024174.html",
+  "tickers": [
+   "KOPN"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "f24e029c-39df-359d-b2e1-835d0493a90b",
   "ts": "2026-11-24T13:31:00+00:00",
   "title": "Kopin to Showcase Advanced Soldier Vision and Training Solutions at I/ITSEC 2026",
@@ -282,78 +306,6 @@
   "summary": "NDAs include several with NVIDIA NVLink partnersNEW YORK, NY, Aug. 12, 2026 (GLOBE NEWSWIRE) -- Fabric.AI (Nasdaq: FABC) (\u201cFabric.AI\u201d or the \u201cCompany\u201d), an AI infrastructure company developing a suite of fabless semiconductor technologies for next-generation AI factories, today announced expanded industry engagement around its Neural I/o\u2122 MicroLED-based optical interconnect platform, including the signing of several new non-disclosure agreements (NDAs) with prospective industry participants. The",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/technology/ai/articles/fabric-ai-kopin-expand-neural-131500571.html",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "6e9b200f-5b45-31c2-9a8c-d9160502ed02",
-  "ts": "2026-08-12T02:31:45+00:00",
-  "title": "Kopin Corporation Q2 2026 Earnings Call Summary",
-  "summary": "Moby summary of Kopin Corporation's Q2 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-kopin-corporation-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "95d33a1e-4367-3eec-af0c-1a7c9a7ab1b0",
-  "ts": "2026-08-11T23:20:01+00:00",
-  "title": "Kopin (KOPN) Reports Break-Even Earnings for Q2",
-  "summary": "Kopin (KOPN) delivered earnings and revenue surprises of +100.00% and -7.32%, respectively, for the quarter ended June 2026. Do the numbers hold clues to what lies ahead for the stock?",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/kopin-kopn-reports-break-even-232001192.html",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "12ce562e-b5b8-34bd-87b6-0ac11ad6dc3b",
-  "ts": "2026-08-11T17:40:06+00:00",
-  "title": "Kopin Soars Tuesday Following MicroLED Development Award",
-  "summary": "Kopin is posting one of its sharpest single-session surges of the year after pairing a revenue beat with a partnership that could push its MicroLED technology into a market most investors never expected it to enter.",
-  "publisher": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/08/11/kopin-soars-tuesday-following-microled-development-award/",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "1def4b98-be78-3622-b19f-1bb87a56fe3e",
-  "ts": "2026-08-11T15:06:18+00:00",
-  "title": "Fabric.AI Targets CES 2027 for First Neural I/o MicroLED Optical Interconnect Demonstration",
-  "summary": "Fabric. AI and Kopin say development remains on schedule for a working CES demonstration, providing the first public test of their MicroLED-based approach to AI infrastructure connectivity.",
-  "publisher": "InvestorsHub",
-  "url": "https://investorshub.advfn.com/market-news/article/34039/fabric-ai-targets-ces-2027-for-first-neural-i-o-microled-optical-interconnect-demonstration",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "fcf7f20c-e7eb-38b6-b4f2-4682fa13614e",
-  "ts": "2026-08-11T13:15:00+00:00",
-  "title": "Fabric.AI and Kopin Confirm Plans to Give First Public Demonstration of Neural I/o\u2122 MicroLED Optical Interconnect at CES 2027",
-  "summary": "Massively parallel, MicroLED-based optical fabric aims to relieve the interconnect bottleneck constraining next-generation AI infrastructureNEW YORK, NY, Aug. 11, 2026 (GLOBE NEWSWIRE) -- Fabric.AI (Nasdaq: FABC) (\u201cFabric.AI\u201d or the \u201cCompany\u201d), an AI infrastructure company developing a suite of fabless semiconductor technologies for next-generation AI factories, along with its development partner Kopin Corporation (Nasdaq: KOPN), a leading provider of application-specific optical systems and hig",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/fabric-ai-kopin-confirm-plans-131500278.html",
-  "tickers": [
-   "KOPN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "10336115-3e1e-3284-a593-30d6047292e5",
-  "ts": "2026-08-11T05:02:35+00:00",
-  "title": "Kopin Corp (KOPN) (Q2 2026) Earnings Call Highlights: Revenue Surges 51% as AI and Defense ...",
-  "summary": "Kopin Corp (KOPN) posts strong Q2 2026 results with a 51% revenue jump, narrowing losses and positioning for GAAP profitability by Q4 2026 amid surging demand in defense and AI interconnect markets.",
-  "publisher": "GuruFocus.com",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/kopin-corp-kopn-q2-2026-050235621.html",
   "tickers": [
    "KOPN"
   ],

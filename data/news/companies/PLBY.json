@@ -1,5 +1,17 @@
 [
  {
+  "id": "a0a7e99b-4c0d-3e17-9568-1dace2d61050",
+  "ts": "2026-12-10T15:32:56+00:00",
+  "title": "Playboy stock drops 30% on $16M share offering to fund buyback",
+  "summary": "Investing.com -- Playboy Inc (NASDAQ:PLBY) stock fell 30% on Thursday after the company announced a $16 million share offering, the proceeds of which will be used to fund a share repurchase from Fortress Investment Group.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/playboy-stock-drops-30-16m-153256664.html",
+  "tickers": [
+   "PLBY"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "eec316e4-f594-34ee-ba27-483dac45b0d7",
   "ts": "2026-11-16T18:48:45+00:00",
   "title": "Playboy buys Miami Beach hotel, plans to open private club",
@@ -30,30 +42,6 @@
   "summary": "Pool Corp. (POOL) delivered earnings and revenue surprises of +1.19% and +2.11%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?",
   "publisher": "Zacks",
   "url": "https://finance.yahoo.com/markets/stocks/articles/pool-corp-pool-surpasses-q3-113003886.html",
-  "tickers": [
-   "PLBY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "8ebf6c52-b670-3836-91eb-dca6d8d898fe",
-  "ts": "2026-08-11T00:04:10+00:00",
-  "title": "PLBY Group Q2 Earnings Call Highlights",
-  "summary": "PLBY Group (NASDAQ:PLBY) reported second-quarter revenue growth, a return to operating profitability and positive operating cash flow, as the company cited continued momentum at Honey Birdette, growth in licensing and early progress in its media and experiences strategy. Revenue for the quarter tot",
-  "publisher": "MarketBeat",
-  "url": "https://www.marketbeat.com/instant-alerts/plby-group-q2-earnings-call-highlights-2026-08-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-  "tickers": [
-   "PLBY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "05332782-4018-3b58-a268-321e2e4b44bd",
-  "ts": "2026-08-10T20:05:00+00:00",
-  "title": "Playboy Reports Second Quarter 2026 Financial Results",
-  "summary": "Second Quarter Revenue of $31.2 Million, an Increase of 11%; Net Income of $0.2 Million, an Improvement of $7.9 Million; and Adjusted EBITDA of $7.0 Million, an Increase of 100% and Inclusive of $0.7 Million of Litigation Expenses in the Quarter LOS ANGELES, Aug. 10, 2026 (GLOBE NEWSWIRE) -- Playboy, Inc. (NASDAQ: PLBY) (the \u201cCompany\u201d or \u201cPlayboy\u201d), a global pleasure and leisure company connecting consumers with products, content, and experiences that help them lead happier, more fulfilling live",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/playboy-reports-second-quarter-2026-200500429.html",
   "tickers": [
    "PLBY"
   ],

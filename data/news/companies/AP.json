@@ -1,5 +1,17 @@
 [
  {
+  "id": "2fc7f730-8eac-30c8-b3f6-dba99f66fc1a",
+  "ts": "2026-12-02T16:35:00+00:00",
+  "title": "Friedman Stock Surges More Than 95% in a Year: What's Behind the Rally?",
+  "summary": "FRD is benefiting from record sales and earnings, strategic acquisitions and expanding margins, but steel price volatility and procurement risks remain.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/friedman-stock-surges-more-95-163500530.html",
+  "tickers": [
+   "AP"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "43c53afb-d429-3387-8a3b-ea3c01b53356",
   "ts": "2026-11-16T16:01:00+00:00",
   "title": "Ampco-Pittsburgh Stock Up Post Q3 Earnings, Revenues and Backlog Rise",
@@ -222,66 +234,6 @@
   "summary": "AP's second-quarter 2026 results show stronger profitability, improving orders and a growing backlog despite lower sales and negative free cash flow.",
   "publisher": "Zacks",
   "url": "https://finance.yahoo.com/markets/stocks/articles/ampco-pittsburgh-stock-post-q2-154100574.html",
-  "tickers": [
-   "AP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "739b9ac6-adc9-305c-b319-389042f31810",
-  "ts": "2026-08-11T21:02:46+00:00",
-  "title": "Ampco-Pittsburgh Corp (AP) (Q2 2026) Earnings Call Highlights: Net Income Turns Positive as ...",
-  "summary": "Adjusted EBITDA jumps 22% with record Air & Liquid segment performance, despite sales dip from UK facility closure.",
-  "publisher": "GuruFocus.com",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/ampco-pittsburgh-corp-ap-q2-210246944.html",
-  "tickers": [
-   "AP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "819fb4e4-8cbb-32a8-b9d2-32e5c56db679",
-  "ts": "2026-08-11T20:51:34+00:00",
-  "title": "Ampco-Pittsburgh Corporation Q2 2026 Earnings Call Summary",
-  "summary": "Moby summary of Ampco-Pittsburgh Corporation's Q2 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ampco-pittsburgh-corporation-q2-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "AP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "3708fb23-2f48-3ffe-81ca-cf0e178c85fb",
-  "ts": "2026-08-11T13:04:37+00:00",
-  "title": "Ampco-Pittsburgh Q2 Earnings Call Highlights",
-  "summary": "Ampco-Pittsburgh (NYSE:AP) reported second-quarter 2026 net income of $1.5 million, or $0.07 per share, compared with a net loss of $7.3 million, or $0.36 per share, in the prior-year period, as restructuring actions and improved operating performance supported profitability. Chief Executive Office",
-  "publisher": "MarketBeat",
-  "url": "https://www.marketbeat.com/instant-alerts/ampco-pittsburgh-q2-earnings-call-highlights-2026-08-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
-  "tickers": [
-   "AP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "374753f5-6dfe-38ce-92c2-ce99a8c5c267",
-  "ts": "2026-08-11T10:42:30+00:00",
-  "title": "Ampco-Pittsburgh shares rise 7% as profitability returns and backlog grows",
-  "summary": "Ampco-Pittsburgh Corporation (NYSE:AP) shares climbed 7. 61% in pre-market trading on Tuesday after the company returned to profitability in the second quarter and reported a substantial increase in customer orders and backlog.",
-  "publisher": "InvestorsHub",
-  "url": "https://investorshub.advfn.com/market-news/article/33964/ampco-pittsburgh-shares-rise-7-as-profitability-returns-and-backlog-grows",
-  "tickers": [
-   "AP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "affb27e9-6b46-3dca-bee4-34571bfe45b2",
-  "ts": "2026-08-11T10:00:00+00:00",
-  "title": "Ampco-Pittsburgh Corporation Announces Second Quarter 2026 Results",
-  "summary": "CARNEGIE, Pa., August 11, 2026--Ampco-Pittsburgh Corporation (the \"Company\" or \"Ampco\") (NYSE: AP) announced financial results for its second quarter ended June 30, 2026 (\"Second Quarter 2026\").",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/ampco-pittsburgh-corporation-announces-second-100000338.html",
   "tickers": [
    "AP"
   ],

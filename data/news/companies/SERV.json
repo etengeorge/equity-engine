@@ -1,5 +1,125 @@
 [
  {
+  "id": "c4dd54c7-ff9a-38ec-8eda-51300a164bf1",
+  "ts": "2026-12-09T18:01:14+00:00",
+  "title": "Cartwheel Announces Integration with Serve Robotics",
+  "summary": "Cartwheel, the AI-powered delivery orchestration platform serving more than 350 restaurant brands, is bringing autonomous delivery to restaurants through an integration with Serve Robotics (Nasdaq: SERV). As one of the first businesses to connect through Serve\u2019s AV Delivery Developer Portal, Cartwheel will let restaurants add robots from Serve\u2019s 2,000-robot fleet to the in-house drivers and [\u2026]",
+  "publisher": "QSR",
+  "url": "https://www.qsrmagazine.com/news/cartwheel-announces-integration-with-serve-robotics/",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "5c938810-c3eb-3c01-bea1-5f01565ed668",
+  "ts": "2026-12-05T10:45:02+00:00",
+  "title": "This Once-Popular Robotics Stock Has Plunged by 90%. Should You Buy the Dip or Run for the Hills?",
+  "summary": "This company has partnered with tech giants like Nvidia and Uber.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/05/this-once-popular-robotics-stock-plunged-90-buy-dip-run-hills/",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "590010cd-9501-3b48-99aa-c0b4aaeadfff",
+  "ts": "2026-12-03T21:30:00+00:00",
+  "title": "BD and Serve Robotics Explore the Future of Robotics in Pharmacy",
+  "summary": "BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, and Diligent Robotics, a subsidiary of Serve Robotics (NASDAQ: SERV), today announced they are reimagining what's possible when advanced robotics are applied to medication management, exploring how technology could automate routine tasks and give pharmacy teams more time to focus on higher-value patient care.",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/healthcare/articles/bd-serve-robotics-explore-future-213000823.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "914dbe41-9fab-3683-bea5-e241e2f05992",
+  "ts": "2026-12-03T13:13:08+00:00",
+  "title": "How Is T Mobile US (TMUS) Turning 5G Into Live AI Experiences?",
+  "summary": "T-Mobile US (NasdaqGS:TMUS) worked with Nokia, NVIDIA, and Serve Robotics to run a live 5G AI-RAN trial in a sports venue. The partners used T-Mobile's 5G network to support real-time AI processing and autonomous robotics during an active stadium event. The trial focused on low latency applications such as on-site operational intelligence and interactive fan experiences powered at the network edge. The live sports venue 5G AI-RAN collaboration shows only one side of T-Mobile US and its...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/technology/ai/articles/t-mobile-us-tmus-turning-131308154.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "83f23ad1-29e5-3cf8-b0f9-ae0b7877662e",
+  "ts": "2026-12-02T12:51:00+00:00",
+  "title": "Can Serve Robotics' Chicago Expansion Broaden Its Delivery Reach?",
+  "summary": "SERV expands into Chicago's 6th Ward, reaching more than 48,000 residents and securing approval for six more wards, extending its autonomous delivery footprint.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-chicago-expansion-broaden-125100190.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "55663e26-89ac-318e-9ea2-d76ba3e59ae7",
+  "ts": "2026-12-02T12:30:00+00:00",
+  "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks",
+  "summary": "Built for places shared with pedestrians, the model is making robots faster, with remote supervisor interventions down more than a third in crowded environmentsSAN FRANCISCO, Dec. 02, 2026 (GLOBE NEWSWIRE) -- Serve Robotics Inc. (Nasdaq: SERV), a leading physical AI company, today introduced the Serve Shared-Space Foundation Model, an end-to-end AI model built to help robots navigate the places shared with people. The Shared-Space Foundation Model powers a new end-to-end autonomy system that wil",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/serve-robotics-launches-shared-space-123000311.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "00d1261c-2e08-3970-a68a-546facec0bc9",
+  "ts": "2026-12-02T12:30:00+00:00",
+  "title": "Seyond and Serve Robotics Collaborate to Advance Scalable Autonomous Delivery",
+  "summary": "SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Seyond (HKSE: 2665), a global leader in high-performance LiDAR solutions, today highlighted its collaboration with Serve Robotics (Nasdaq:SERV), a leading physical AI company, as both companies continue advancing safe, reliable, and scalable autonomous delivery services in urban environments. As autonomous delivery moves from pilot programs to large-scale commercial deployment, robotics platforms face increasingly complex operating environment",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/seyond-serve-robotics-collaborate-advance-123000337.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "f6cd6585-b335-3652-acfc-03e369512686",
+  "ts": "2026-12-02T04:34:49+00:00",
+  "title": "NOK Stock Kicks Off December With A Pop \u2014 Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
+  "summary": "Nokia's stadium trial shows how shared networks can power AI cameras and interactive robots to support real-world Physical AI applications.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "50172911-9d5d-3ccf-828a-66547872b1bf",
+  "ts": "2026-12-01T21:30:00+00:00",
+  "title": "Serve Robotics Expands Operations to Chicago\u2019s South Side",
+  "summary": "6th Ward becomes the first on the South Side to offer autonomous sidewalk delivery, connecting over 35 neighborhood restaurants with thousands of customers Serve now approved to enter six additional wards across Chicago\u2019s South and West Sides: the 4th, 8th, 15th, 20th, 21st, and 24th, spanning more than 30 square miles CHICAGO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- Serve Robotics Inc. (Nasdaq: SERV) today announced the expansion of its autonomous sidewalk delivery service into Chicago\u2019s 6th Ward \u2013 h",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/small-business/articles/serve-robotics-expands-operations-chicago-213000839.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "9d0e1a5d-b88b-3400-93fd-611b6cd504d2",
+  "ts": "2026-12-01T14:00:00+00:00",
+  "title": "Will NVIDIA DRIVE Integration Boost Serve Robotics' Autonomy Push?",
+  "summary": "SERV's NVIDIA DRIVE integration expands its commercialization opportunities and advances autonomy development, but execution remains critical.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-drive-integration-boost-serve-140000954.html",
+  "tickers": [
+   "SERV"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "eed0ea8f-991a-37a8-a02b-2355522b7269",
   "ts": "2026-11-20T13:22:13+00:00",
   "title": "Why Serve Robotics Inc. (SERV) Could Be a Long-Term Play on Autonomous Robotics",

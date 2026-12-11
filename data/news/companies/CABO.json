@@ -1,5 +1,17 @@
 [
  {
+  "id": "1d549004-25a6-3e3d-adf9-cb0c38b90902",
+  "ts": "2026-12-08T01:37:00+00:00",
+  "title": "Two more cable companies face Chapter 11 bankruptcy",
+  "summary": "First, it was Dish, but cord cutting puts every cable customer on notice.",
+  "publisher": "TheStreet",
+  "url": "https://www.thestreet.com/retail/cable-one-optimum-cable-companies-prepare-chapter-11-bankruptcy-filings",
+  "tickers": [
+   "CABO"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "cbcde7dc-6fc7-38eb-94b7-47f466475e8f",
   "ts": "2026-11-17T14:40:50+00:00",
   "title": "Is Charter Stock Worth The Wait?",
@@ -402,54 +414,6 @@
   "summary": "PHOENIX, Ariz., August 14, 2026--Cable One, Inc. (NYSE: CABO) (the \"Company\" or \"Cable One\"), a leading broadband communications provider serving residential and business customers across 24 states, today announced the appointment of Heather McCallion as Chief Operating Officer, with an expected start date of August 24, 2026.",
   "publisher": "Business Wire",
   "url": "https://finance.yahoo.com/technology/articles/cable-one-strengthens-leadership-team-104500412.html",
-  "tickers": [
-   "CABO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "0ebdb7a0-c356-3b6a-9b86-38c0262e9efa",
-  "ts": "2026-08-11T02:53:22+00:00",
-  "title": "Cable One (CABO) Stock Trades Down, Here Is Why",
-  "summary": "Shares of internet, cable TV, and phone provider Cable One (NYSE:CABO) fell 13.3% in the afternoon session after second-quarter results showed declining revenue, an Adjusted EBITDA miss, continued broadband subscriber losses, and a very large GAAP loss driven by non-cash impairments. The operating story is shrinking scale\u2014revenue fell 8.4% to $348.9 million and residential broadband customers declined again\u2014while impairments produced a GAAP loss of $204.35 per share versus expectations for a pro",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/cable-one-cabo-stock-trades-025322146.html",
-  "tickers": [
-   "CABO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b0d8d7ef-2206-362b-b412-49e011e547e7",
-  "ts": "2026-08-10T09:33:22+00:00",
-  "title": "CABO Q2 Deep Dive: Revenue Declines and Operating Challenges Amid Shifting Subscriber Trends",
-  "summary": "Internet, cable TV, and phone provider Cable One (NYSE:CABO) met Wall Street\u2019s revenue expectations in Q2 CY2026, but sales fell by 8.4% year on year to $348.9 million. Its GAAP loss of $204.35 per share was significantly below analysts\u2019 consensus estimates.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/cabo-q2-deep-dive-revenue-093322951.html",
-  "tickers": [
-   "CABO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "1509391c-c418-3bf0-a591-70e76cca8508",
-  "ts": "2026-08-10T08:22:00+00:00",
-  "title": "New Strong Sell Stocks for August 10th",
-  "summary": "APTV, BBSI and CABO have been added to the Zacks Rank #5 (Strong Sell) List on August 10, 2026.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-august-10th-082200888.html",
-  "tickers": [
-   "CABO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "10edd7d6-9208-3680-b5b9-2ab156fd420d",
-  "ts": "2026-08-08T01:03:47+00:00",
-  "title": "Cable One Q2 Earnings Call Highlights",
-  "summary": "Cable One (NYSE:CABO) reported second-quarter 2026 revenue and adjusted EBITDA declines as elevated residential broadband churn continued to pressure subscriber results, while management pointed to improving customer acquisition activity and ongoing investments in retention, network capabilities and",
-  "publisher": "MarketBeat",
-  "url": "https://www.marketbeat.com/instant-alerts/cable-one-q2-earnings-call-highlights-2026-08-07/?utm_source=yahoofinance&utm_medium=yahoofinance",
   "tickers": [
    "CABO"
   ],

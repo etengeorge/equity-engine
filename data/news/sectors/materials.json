@@ -1,5 +1,19 @@
 [
  {
+  "id": "4f84c45b-68e2-3487-aad8-d5e4d7637409",
+  "ts": "2026-12-10T13:23:00+00:00",
+  "title": "Stock Market News for Dec 10, 2026",
+  "summary": "Wall Street closed virtually flat on Wednesday, driven by industrial and materials stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html",
+  "tickers": [
+   "XLB"
+  ],
+  "source": "yfinance",
+  "sector": "Materials",
+  "via": "XLB"
+ },
+ {
   "id": "ccd1b446-3784-3248-bb3a-41bdb7708f99",
   "ts": "2026-12-04T17:10:32+00:00",
   "title": "3 ETFs That Hold Newmont Very Differently After Its Record Quarter",

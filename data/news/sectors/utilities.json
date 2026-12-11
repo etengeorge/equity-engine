@@ -1,11 +1,53 @@
 [
  {
+  "id": "0429f59b-2037-3187-a31d-103efe591325",
+  "ts": "2026-12-07T23:03:16+00:00",
+  "title": "3 Water ETFs Gained Up to 38.42% Over Five Years. Here\u2019s How They Differ",
+  "summary": "Three water ETFs chase the same theme but own startlingly different portfolios, from a U.S. industrial tilt to a global utility mix. One beat utilities and lagged the S&P 500, so which design held up best?",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/etf/2026/12/07/3-water-etfs-gained-up-to-38-42-over-five-years-heres-how-they-differ/",
+  "tickers": [
+   "XLU"
+  ],
+  "source": "yfinance",
+  "sector": "Utilities",
+  "via": "XLU"
+ },
+ {
+  "id": "143bc673-5618-3724-a837-f8a57b7aabc6",
+  "ts": "2026-12-07T21:12:25+00:00",
+  "title": "3 Funds With Electric Utilities Exposure After Data Center Tariff Doubts",
+  "summary": "Electric utility funds can look interchangeable from the ticker list. Pick one without checking what sits inside and you might end up with a very different wager on the grid than you thought. That matters more now that data centers are being pushed to pay upfront for the power capacity they reserve, which directly affects how utilities recover the cost of new wires and generation. If you want to explore that angle, XLU, JXI and IGF each offer a different way to reach the same...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/energy/articles/3-funds-electric-utilities-exposure-211225038.html",
+  "tickers": [
+   "XLU"
+  ],
+  "source": "yfinance",
+  "sector": "Utilities",
+  "via": "XLU"
+ },
+ {
   "id": "f402df60-eda6-369e-9756-4c5f14754555",
   "ts": "2026-12-04T19:04:49+00:00",
   "title": "Jif Peanut Butter, Norton Antivirus Maker Among Stocks At New Highs",
   "summary": "Gen Digital, which provides cybersecurity software, including Norton and LifeLock consumer products, is trading above a buy point. It's among the new highs.",
   "publisher": "Investor's Business Daily",
   "url": "https://www.investors.com/stock-lists/new-highs/new-highs-smucker-progyny-wec-energy-norton/?src=A00220&yptr=yahoo",
+  "tickers": [
+   "XLU"
+  ],
+  "source": "yfinance",
+  "sector": "Utilities",
+  "via": "XLU"
+ },
+ {
+  "id": "089ee2b2-0e81-38b5-b30c-85e22020f6fa",
+  "ts": "2026-12-04T13:49:53+00:00",
+  "title": "Constellation Energy Stock: Is CEG Underperforming the Utility Sector?",
+  "summary": "Although Constellation Energy has lagged behind the utility sector over the past year, Wall Street analysts remain bullish about the stock\u2019s prospects.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9140500/constellation-energy-stock-is-ceg-underperforming-the-utility-sector",
   "tickers": [
    "XLU"
   ],

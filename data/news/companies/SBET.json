@@ -1,5 +1,53 @@
 [
  {
+  "id": "3a9a4fb1-74df-3197-9797-fefa8d638803",
+  "ts": "2026-12-03T16:04:00+00:00",
+  "title": "Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges",
+  "summary": "Crypto-related stocks suffered steep losses on Thursday as Bitcoin (CRYPTO: $BTC) and",
+  "publisher": "CryptoProwl",
+  "url": "https://www.cryptoprowl.com/releases/strategy-coinbase-shares-plunge-amid-quantum-security-fears-gold-surges-8198",
+  "tickers": [
+   "SBET"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "770a2577-a216-30c2-8703-9e1bb3086e04",
+  "ts": "2026-12-02T13:11:59+00:00",
+  "title": "Sharplink (SBET) Stock Still Looks Expensive After A 98% Slide",
+  "summary": "Sharplink has seen its share price move around sharply in recent years, and that volatility puts a spotlight on a basic question for investors who follow the stock: how much sales alone can justify where the valuation sits today. Over the past 5 years the share price has fallen 98.4%, which puts a lot of weight on whether the current market value still lines up with the revenue the business is producing. The business model, and how efficiently those sales convert into cash and cover funding...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sharplink-sbet-stock-still-looks-131159980.html",
+  "tickers": [
+   "SBET"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "08b48796-65e6-3da2-a873-4e9d32f8a703",
+  "ts": "2026-12-02T07:05:51+00:00",
+  "title": "Bitcoin treasury stocks: bargains and risks after MSCI removal",
+  "summary": "Investing.com -- Bitcoin treasury stocks have lost roughly 18% to 30% since the MSCI said it will remove them from its indexes on Nov 11, with losses in Bitcoin adding to pressure on the sector.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-stocks-bargains-risks-070551003.html",
+  "tickers": [
+   "SBET"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "eebe6e71-9fa0-3faf-9715-cd54aef4fa95",
+  "ts": "2026-11-29T11:10:56+00:00",
+  "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+  "summary": "SharpLink CEO called institutions building on crypto networks \"very bullish for Ethereum and other blockchains.\"",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/sharp-link-ceo-expects-ethereum-bitcoin-rally-after-anthropic-ipo-points-to-40-eth-jump-that-followed-space-x-listing/cNR5dmAR9nk",
+  "tickers": [
+   "SBET"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "eef37f35-ca4a-3e29-8be8-550c1ce4c504",
   "ts": "2026-11-24T22:56:12+00:00",
   "title": "Stock Market Today, Nov. 24: Bitmine Shares Sink 8.6% as Confidence Wanes",
@@ -402,42 +450,6 @@
   "summary": "One of the world's largest corporate holders of ETH adds wstETHto its treasury to enhance DeFi yield Miami, FL, Aug. 13, 2026 (GLOBE NEWSWIRE) -- Sharplink, Inc. (Nasdaq: SBET), one of the world's largest corporate holders of Ether (\"ETH\") and a prominent advocate of Ethereum adoption, today announced that it will stake $200M of ETH through Lido, the largest liquid staking protocol on Ethereum. Sharplink will receive wrapped staked ETH (\u201cwstETH\u201d), a token representing staked ETH and its associat",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-deploy-200m-eth-staking-120000039.html",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "2333c77d-41e8-3cc2-b54c-66a6ca44da69",
-  "ts": "2026-08-11T14:55:00+00:00",
-  "title": "Sharplink Posts $394M Loss as Ether Treasury Weighs on Q2 Results",
-  "summary": "SharpLink (NASDAQ: $SBET) reported a $394.3 million net loss for the second quarter as losses tied to its large Eth...",
-  "publisher": "CryptoProwl",
-  "url": "https://www.cryptoprowl.com/releases/sharplink-posts-394m-loss-as-ether-treasury-weighs-on-q2-results-6388",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "523d87e6-75bb-3a7b-8ea4-f5dd5a06984d",
-  "ts": "2026-08-10T21:00:58+00:00",
-  "title": "Sharplink Inc (SBET) (Q2 2026) Earnings Call Highlights: Ethereum Treasury Strategy Drives ...",
-  "summary": "Sharplink Inc (SBET) reports record revenue growth from staking and yield strategies, while navigating significant unrealized losses and impairments in its expanding ETH treasury.",
-  "publisher": "GuruFocus.com",
-  "url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-inc-sbet-q2-2026-210058805.html",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "7237b400-29de-3474-be4f-278ebf7cf311",
-  "ts": "2026-08-10T16:04:18+00:00",
-  "title": "Sharplink Gaming Q2 Earnings Call Highlights",
-  "summary": "SharpLink Gaming (NASDAQ:SBET) reported a wider second-quarter net loss as unrealized losses and impairment charges tied to its Ethereum holdings outweighed growing revenue from staking and yield-generating strategies. The company, which has positioned its corporate treasury around Ethereum, report",
-  "publisher": "MarketBeat",
-  "url": "https://www.marketbeat.com/instant-alerts/sharplink-gaming-q2-earnings-call-highlights-2026-08-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
   "tickers": [
    "SBET"
   ],

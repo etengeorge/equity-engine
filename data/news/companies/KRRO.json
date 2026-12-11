@@ -1,5 +1,29 @@
 [
  {
+  "id": "388831ce-02ac-30ab-845c-397989c9d1f9",
+  "ts": "2026-11-24T20:59:50+00:00",
+  "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
+  "summary": "Healthcare stocks rose late Tuesday afternoon with the NYSE Healthcare Index adding 2.6% and the Sta",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205950473.html",
+  "tickers": [
+   "KRRO"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "ea88ad34-afce-360a-a112-ca4aff7f103b",
+  "ts": "2026-11-24T12:00:00+00:00",
+  "title": "Korro Receives Orphan Drug Designation for KRRO-121 From U.S. FDA for the Treatment of Urea Cycle Disorders",
+  "summary": "CAMBRIDGE, Mass., Nov. 24, 2026 (GLOBE NEWSWIRE) -- Korro Bio, Inc. (Korro) (Nasdaq: KRRO), a clinical-stage biopharmaceutical company leveraging its oligonucleotide promoted editing of RNA (OPERA\u00ae) platform to develop a new class of genetic medicines for rare and highly prevalent diseases, announced today that the U.S. Food and Drug Administration (FDA) has granted orphan drug designation for KRRO-121, the Company\u2019s GalNAc-conjugated RNA-editing oligonucleotide (REO) in development for the trea",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/healthcare/articles/korro-receives-orphan-drug-designation-120000347.html",
+  "tickers": [
+   "KRRO"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "8b5a39ab-0824-3cfb-8e62-fca39f45a9b0",
   "ts": "2026-11-19T12:00:00+00:00",
   "title": "Korro to Participate in Upcoming Investor Conferences",
@@ -150,30 +174,6 @@
   "summary": "CAMBRIDGE, Mass., Aug. 14, 2026 (GLOBE NEWSWIRE) -- Korro Bio, Inc. (Korro) (Nasdaq: KRRO), a biopharmaceutical company leveraging a novel Oligonucleotide Promoted Editing of RNA (OPERA\u00ae) platform to develop a new class of genetic medicines for rare and highly prevalent diseases, today announced the grant of a non-statutory stock option to one newly hired employee. Korro granted the new employee a nonstatutory stock option to purchase 600 shares of Korro\u2019s common stock at an exercise price of $1",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/healthcare/articles/korro-bio-reports-inducement-grant-200500028.html",
-  "tickers": [
-   "KRRO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "3407dadd-96d5-3e62-9ae6-ce87dc17d00c",
-  "ts": "2026-08-10T16:00:05+00:00",
-  "title": "All You Need to Know About Korro Bio, Inc. (KRRO) Rating Upgrade to Buy",
-  "summary": "Korro Bio, Inc. (KRRO) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/know-korro-bio-inc-krro-160005724.html",
-  "tickers": [
-   "KRRO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "cc5ed476-8dc4-3a59-b28e-132cfae5c001",
-  "ts": "2026-08-06T11:00:00+00:00",
-  "title": "Korro Reports Second Quarter 2026 Financial Results and Provides Corporate Update",
-  "summary": "KRRO-121, a potential first-in-class transformational treatment for hyperammonemia, remains on track to commence first-in-human clinical trial in second half of 2026 Received Orphan Drug Designation from the European Medicines Agency (EMA) for KRRO-121 for patients with urea cycle disorders (UCDs) Nominated KRRO-111 as development candidate for the treatment of Alpha-1 Antitrypsin Deficiency (AATD); potential best-in-class therapeutic delivered subcutaneously (GalNAc-conjugated oligonucleotide)",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/healthcare/articles/korro-reports-second-quarter-2026-110000577.html",
   "tickers": [
    "KRRO"
   ],

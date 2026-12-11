@@ -1,5 +1,159 @@
 [
  {
+  "id": "75e26c5d-31bf-3a35-ab4d-0347f30e378c",
+  "ts": "2026-12-10T18:39:58+00:00",
+  "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
+  "summary": "Consumer stocks fell Thursday afternoon with the State Street Consumer Staples Select Sector SPDR ET",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "e01ae04d-523b-3f93-9580-ea6aede47b9d",
+  "ts": "2026-12-09T21:03:00+00:00",
+  "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
+  "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn\u2019t absorbed.",
+  "publisher": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "5cc9b7d3-1af5-3928-8366-11b5e7e584a8",
+  "ts": "2026-12-09T14:11:00+00:00",
+  "title": "Stock Market News for Dec 9, 2026",
+  "summary": "Wall Street closed higher on Tuesday, driven by tech stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "0f294e7e-35cd-378f-8abf-04012b8bf30d",
+  "ts": "2026-12-08T20:44:57+00:00",
+  "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+  "summary": "Consumer stocks were lower late Tuesday afternoon, with the State Street Consumer Staples Select Sec",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204457453.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "945df1cf-30bd-39ec-b5a9-0ee7d9d0d8e7",
+  "ts": "2026-12-08T13:27:00+00:00",
+  "title": "Stock Market News for Dec 8, 2026",
+  "summary": "Wall Street closed sharply lower on Monday, pulled down by tech and discretionary stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "33a24b25-7e0a-311a-b017-38b510c9f9cf",
+  "ts": "2026-12-07T20:42:09+00:00",
+  "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+  "summary": "Consumer stocks were lower late Monday afternoon, with the State Street Consumer Staples Select Sect",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204209495.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "9f35e3de-5e01-3d31-81eb-6c5ca5c62b90",
+  "ts": "2026-12-07T18:35:48+00:00",
+  "title": "Sector Update: Consumer Stocks Lower Monday Afternoon",
+  "summary": "Consumer stocks were lower Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-monday-183548840.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "7a429f9b-a773-34da-b449-87ffd36f2fae",
+  "ts": "2026-12-07T17:03:56+00:00",
+  "title": "Tesla and SpaceX Called Off Merger Talks. The Two Stocks Make Up 22% of Cathie Wood\u2019s ARKK",
+  "summary": "One Monday headline hit two Musk companies very differently, and your ETF may be carrying more of the damage than you think. Check how the same stock can sit in three of your accounts at once.",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/etf/2026/12/07/tesla-and-spacex-called-off-merger-talks-the-two-stocks-make-up-22-of-cathie-woods-arkk/",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "3ed231f7-ca83-3f47-b583-91a21f9827d3",
+  "ts": "2026-12-07T13:21:00+00:00",
+  "title": "Stock Market News for Dec 7, 2026",
+  "summary": "Wall Street closed sharply lower on Friday, pulled down by tech stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "d9c3cab8-8277-3420-a5e3-32e48063b6ed",
+  "ts": "2026-12-07T09:18:05+00:00",
+  "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend \u2014 M, STLA, DKS Stocks Drag",
+  "summary": "Deal news and buybacks lifted some consumer names, while outlook worries, cash flow doubts and a post-earnings pullback hit others.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-slip-but-jmia-sg-celh-buck-the-trend-m-stla-dks-stocks-drag/cN5WfUrR9ty",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "c3ca4990-c675-3985-aea6-0d5a7f409595",
+  "ts": "2026-12-04T20:39:10+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+  "summary": "Consumer stocks were mixed late Friday afternoon with the State Street Consumer Staples Select Secto",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-203910061.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
   "id": "4fa32752-2aec-379b-bec9-e7134b282b2a",
   "ts": "2026-12-04T18:44:58+00:00",
   "title": "Sector Update: Consumer Stocks Mixed Friday Afternoon",

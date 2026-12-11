@@ -1,5 +1,77 @@
 [
  {
+  "id": "3b19d9d2-974e-379c-aa4d-0ad6739a8920",
+  "ts": "2026-12-10T20:57:42+00:00",
+  "title": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
+  "summary": "Healthcare stocks declined late Thursday afternoon, with the NYSE Healthcare Index falling 2.2% and",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-retreat-afternoon-205742200.html",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "0760a57a-cbcb-3494-9cec-a6efa6c3e8c0",
+  "ts": "2026-12-10T16:58:00+00:00",
+  "title": "Voyager shelves tau-targeting Alzheimer\u2019s drug following disappointing results",
+  "summary": "Voyager\u2019s \u201cVY7523,\u201d a tau-directed antibody, didn\u2019t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that\u2019s just entered human testing.",
+  "publisher": "BioPharma Dive",
+  "url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "3db61a1d-5475-38f3-80c4-d9fe9de2d505",
+  "ts": "2026-12-10T14:18:24+00:00",
+  "title": "Voyager Therapeutics stock falls after Alzheimer\u2019s drug trial fails",
+  "summary": "Investing.com -- Voyager Therapeutics Inc (NASDAQ:VYGR) stock fell 18% in premarket trading Thursday after the company announced it would discontinue development of VY7523, an investigational anti-tau antibody for Alzheimer\u2019s disease, following a clinical trial that missed a key secondary endpoint.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/healthcare/articles/voyager-therapeutics-stock-falls-alzheimer-141824269.html",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "5793e07c-4d2a-3aae-9203-5e7153e32e73",
+  "ts": "2026-12-10T13:01:00+00:00",
+  "title": "Voyager Reports Topline Data from VY7523 Multiple Ascending Dose Trial in Alzheimer\u2019s Disease",
+  "summary": "- VY7523 demonstrated favorable safety and tolerability; no ARIA observed in trial - - Data demonstrated target engagement by robustly lowering CSF MTBR-tau levels (>70%) but did not slow pathological tau accumulation as measured by tau PET imaging - - Voyager has decided to discontinue further development of VY7523; Company to present study results at future medical meeting - - Voyager remains focused on lowering the production of tau via VY1706, with dosing expected in the next few months pend",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/healthcare/articles/voyager-reports-topline-data-vy7523-130100235.html",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "910f2ca5-6311-3d5c-b7d9-9fb7bcb56d09",
+  "ts": "2026-12-02T21:01:00+00:00",
+  "title": "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors",
+  "summary": "\u2013 Experienced biopharmaceutical leader brings extensive expertise in drug discovery and clinical development \u2013NEW HAVEN, Conn., Dec. 02, 2026 (GLOBE NEWSWIRE) -- Arvinas, Inc. (Nasdaq: ARVN), a clinical-stage biotechnology company creating a new class of drugs based on targeted protein degradation, today announced that Alfred Sandrock, M.D., Ph.D., has joined its Board of Directors, effective today. Dr. Sandrock is currently Chief Executive Officer of Voyager Therapeutics. \u201cAl\u2019s career as an acc",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/healthcare/articles/arvinas-appoints-alfred-sandrock-m-210100497.html",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "a11251a8-4acf-30f5-9e42-fafd3f7ebe17",
+  "ts": "2026-11-16T06:12:08+00:00",
+  "title": "Voyager Therapeutics Eyes Tau Antibody Data and Alzheimer\u2019s Gene Therapy Dosing",
+  "summary": "Voyager Therapeutics (NASDAQ:VYGR) expects a readout from its tau antibody study in the current quarter and plans to begin dosing patients in its Alzheimer\u2019s gene therapy program in the coming months, CEO Al Sandrock said during a fireside chat. The two programs are part of what Sandrock described",
+  "publisher": "MarketBeat",
+  "url": "https://www.marketbeat.com/instant-alerts/event-voyager-therapeutics-eyes-tau-antibody-data-and-alzheimers-gene-therapy-dosing-2026-11-16/?utm_source=yahoofinance&utm_medium=yahoofinance",
+  "tickers": [
+   "VYGR"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "b26342e8-aa5d-3da0-bee0-bba07fa00fc0",
   "ts": "2026-11-05T21:45:04+00:00",
   "title": "Voyager Therapeutics (VYGR) Reports Q3 Loss, Lags Revenue Estimates",
@@ -66,30 +138,6 @@
   "summary": "LEXINGTON, Mass., Sept. 01, 2026 (GLOBE NEWSWIRE) -- Voyager Therapeutics, Inc. (Nasdaq: VYGR), a biotechnology company dedicated to leveraging genetics to treat neurological diseases, today announced that the company will participate in the following upcoming investor conferences: Wells Fargo 21st Annual Healthcare Conference: Fireside chat at 3:45 p.m. ET on Tuesday, September 8, 2026, in Boston, MA.2026 Cantor Global Healthcare Conference: Fireside chat at 8:35 a.m. ET on Friday, September 11",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/healthcare/articles/voyager-present-upcoming-investor-conferences-120000083.html",
-  "tickers": [
-   "VYGR"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "3314b34d-8193-3758-9e4f-760cfca72a7a",
-  "ts": "2026-08-06T23:10:27+00:00",
-  "title": "Voyager Therapeutics (VYGR) Reports Q2 Loss, Misses Revenue Estimates",
-  "summary": "Voyager Therapeutics (VYGR) delivered earnings and revenue surprises of +27.27% and -9.13%, respectively, for the quarter ended June 2026. Do the numbers hold clues to what lies ahead for the stock?",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/healthcare/articles/voyager-therapeutics-vygr-reports-q2-231027266.html",
-  "tickers": [
-   "VYGR"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "5c75ee75-ed01-3a80-9d8c-6215fa6636b0",
-  "ts": "2026-08-06T20:01:00+00:00",
-  "title": "Voyager Reports Second Quarter 2026 Financial and Operating Results",
-  "summary": "- VY7523 clinical data and VY1706 clinical entry, both in Alzheimer\u2019s, expected Q4 2026 - - Ended Q2 2026 with cash position of $149 million, runway into 2028 - LEXINGTON, Mass., Aug. 06, 2026 (GLOBE NEWSWIRE) -- Voyager Therapeutics, Inc. (Nasdaq: VYGR), a biotechnology company dedicated to leveraging genetics to treat neurological diseases, today reported second quarter 2026 financial and operating results. \u201cWe view tau as a critical disease-modifying target in Alzheimer\u2019s disease, and we beli",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/healthcare/articles/voyager-reports-second-quarter-2026-200100736.html",
   "tickers": [
    "VYGR"
   ],

@@ -1,5 +1,29 @@
 [
  {
+  "id": "ca054688-5110-3a5e-b428-4d2929aed371",
+  "ts": "2026-12-10T14:00:00+00:00",
+  "title": "Synopsys Announces Next-Generation TCAD Platform to Advance Semiconductor R&D and Manufacturing",
+  "summary": "Synopsys, Inc. (Nasdaq: SNPS) today announced Sentaurus II, the company's next-generation technology computer-aided design (TCAD) platform including new multiphysics analysis and agentic capabilities that enables unified high-fidelity simulation from device to package. Built on an extendable Python-based framework, Sentaurus II integrates Synopsys TCAD tools, industry-leading Ansys multiphysics analysis, agentic workflows, physics-AI surrogate modeling, and GPU acceleration into a single platfor",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/technology/articles/synopsys-announces-next-generation-tcad-140000129.html",
+  "tickers": [
+   "ATOM"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "d235c803-b77b-3751-b2a5-0bf894e65d2c",
+  "ts": "2026-12-05T20:31:28+00:00",
+  "title": "Atomera: 3 Key Takeaways for Long-Term Investors",
+  "summary": "Memory engagements now span DRAM and NAND flash, broadening the range of potential applications.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/earnings/takeaways/2026/12/05/atomera-3-key-takeaways-for-long-term-investors/",
+  "tickers": [
+   "ATOM"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "e976c70b-e200-3eff-9187-daa2d50697eb",
   "ts": "2026-11-16T11:30:00+00:00",
   "title": "Atomera to Participate in the 17th Annual Craig-Hallum Alpha Select Conference",
@@ -90,18 +114,6 @@
   "summary": "September 22, 2026--Atomera will present a paper and a poster at SISPAD 2026, applying its Mears Silicon Technology\u2122 (MST\u00ae) Quantum Engineered Epitaxial Silicon platform to two distinct semiconductor device challenges, including a paper presentation on enabling next-generation 4F\u00b2 DRAM transistors and a poster on reducing leakage in gallium nitride (GaN) on Silicon power devices.",
   "publisher": "Business Wire",
   "url": "https://finance.yahoo.com/technology/articles/media-alert-atomera-highlight-advances-200500743.html",
-  "tickers": [
-   "ATOM"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "2300aa19-11ef-39fa-9705-069f7e79cabe",
-  "ts": "2026-08-12T00:46:14+00:00",
-  "title": "Atomera (ATOM) Q2 2026 Earnings Call Transcript",
-  "summary": "Atomera clears manufacturing milestone with gate-all-around customer amid AI demand surge.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/atomera-atom-q2-2026-earnings-call-transcript/",
   "tickers": [
    "ATOM"
   ],

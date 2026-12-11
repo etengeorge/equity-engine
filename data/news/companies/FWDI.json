@@ -1,5 +1,29 @@
 [
  {
+  "id": "72bd246f-46f7-3be8-a63b-79f7bdea2a9e",
+  "ts": "2026-12-07T19:00:00+00:00",
+  "title": "DeFi Development Adds 4,918 SOL as Shares Trade Below Treasury Value",
+  "summary": "Solana (CRYPTO: $SOL) treasury company DeFi Development Corp. (NASDAQ: $DFDV) said Monday it added approximately 4,...",
+  "publisher": "CryptoProwl",
+  "url": "https://www.cryptoprowl.com/releases/defi-development-adds-4918-sol-as-shares-trade-below-treasury-value-8266",
+  "tickers": [
+   "FWDI"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "9b66938b-b0ca-39e2-8736-69c78b50ae28",
+  "ts": "2026-12-07T04:19:06+00:00",
+  "title": "Forward Industries Chairman's \u201cMega Long\u201d Solana Stance Meets a $53M Wallet Trail",
+  "summary": "Wallets linked to Forward Industries chairman Kyle Samani sent about $53 million in SOL to trading firms as Solana price slid to a 3-year low.",
+  "publisher": "BeInCrypto",
+  "url": "https://beincrypto.com/kyle-samani-wallets-move-solana-trading-desks/",
+  "tickers": [
+   "FWDI"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "7a9ceb7f-247c-37d5-9b2c-5976943d6120",
   "ts": "2026-11-23T16:49:00+00:00",
   "title": "DeFi Dev Corp Adds 5,180 SOL, Extends Treasury Streak to 11 Weeks",
@@ -258,30 +282,6 @@
   "summary": "Forward Industries posted a $69 million fiscal Q3 loss as Solana writedowns hit, though SOL per share rose 9%.",
   "publisher": "BeInCrypto",
   "url": "https://beincrypto.com/forward-industries-q3-loss-solana-writedowns/",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "71390720-0e5e-3009-a745-7c067cabb2e0",
-  "ts": "2026-08-09T11:14:38+00:00",
-  "title": "3 Crypto Earnings to Watch This Week After Q1 Losses",
-  "summary": "Bitdeer, Forward, and Bit Digital report this week after sharp Q1 losses. Bitdeer stock jumped 83% in Q2. Here's what to watch.",
-  "publisher": "BeInCrypto",
-  "url": "https://beincrypto.com/crypto-earnings-to-watch-in-august/",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b6608fe1-ae51-3628-b6b0-1cedfe838aa0",
-  "ts": "2026-08-06T21:40:08+00:00",
-  "title": "Omada Health, Inc. (OMDA) Q2 Earnings and Revenues Top Estimates",
-  "summary": "Omada Health, Inc. (OMDA) delivered earnings and revenue surprises of +200.00% and +8.53%, respectively, for the quarter ended June 2026. Do the numbers hold clues to what lies ahead for the stock?",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/omada-health-inc-omda-q2-214008416.html",
   "tickers": [
    "FWDI"
   ],

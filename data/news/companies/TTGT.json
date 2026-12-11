@@ -1,5 +1,65 @@
 [
  {
+  "id": "a46cd181-fd4d-3b24-add0-66043a4b927c",
+  "ts": "2026-12-10T10:20:00+00:00",
+  "title": "Omdia: Global Smartphone Shipments to Fall Below 1 Billion Units as Average Price to Hit a Record $636 in 2027",
+  "summary": "LONDON, December 10, 2026--Global smartphone shipments are forecast to decline 8.4% year-over-year (YoY) to 982.5 million units in 2027, falling below 1 billion units for the first time since surpassing that threshold in 2013, according to new research from Omdia. The global average selling price (ASP) of smartphones is projected to rise 6.7% to an all-time high of $636.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-global-smartphone-shipments-fall-102000420.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "38b2bbd3-5bf2-3f8c-90a8-6fba1c756f68",
+  "ts": "2026-12-09T17:00:00+00:00",
+  "title": "Omdia: US PC Shipments Forecast to Fall Below 60 Million Units in 2027 Following a 13.6% Decline in 3Q26",
+  "summary": "LONDON, December 09, 2026--US PC shipments, excluding tablets, fell 13.6% year-over-year (YoY) to 15.3 million units in the third quarter of 2026, according to new research from Omdia. Despite the decline in shipments, revenue rose 17.0% to $19.0 billion as rising memory costs pushed prices higher.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-us-pc-shipments-forecast-170000472.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "5738f7f1-f373-3829-ac78-bd006b6ac0a3",
+  "ts": "2026-12-09T10:38:00+00:00",
+  "title": "Omdia: Global Smart Personal Audio Shipments Fall in 3Q26 as Wireless Headphones Surge 17.1%",
+  "summary": "LONDON, December 09, 2026--Global smart personal audio shipments fell 3.5% year over year to 118.0 million units in 3Q26, according to the latest research from Omdia, as weakness in entry-level true wireless stereo (TWS) earbuds offset strong growth in wireless headphones. Wireless headphone shipments rose 17.1% to 18.8 million units, highlighting a shift in demand towards products offering greater differentiation and addressing specific consumer needs.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-global-smart-personal-audio-103800115.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "954a2cc8-9384-340d-8cb4-56a5c27f773a",
+  "ts": "2026-12-09T10:36:00+00:00",
+  "title": "Omdia: Eastern Europe Leads Global Microdrama Boom With 220% Revenue Growth in 2026",
+  "summary": "LONDON, December 09, 2026--Eastern Europe is set to become the world\u2019s fastest-growing microdrama region by the end of 2026, with revenues forecast to more than triple, rising 220% year-on-year to $87 million, according to new research from Omdia. The research also reveals that FreeReels users in Poland are already spending more time per day on the microdrama platform\u2019s mobile app than Netflix users are on theirs.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/media-advertising/articles/omdia-eastern-europe-leads-global-103600690.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "e5dede0f-93ed-3143-823a-2c3345f0f1da",
+  "ts": "2026-12-08T07:55:00+00:00",
+  "title": "Omdia: Global Public Display Shipments Rise 6.8% QoQ in 3Q26 Led by China and Middle East",
+  "summary": "LONDON, December 08, 2026--Strong shipment growth in China and the Middle East & Africa helped drive a 6.8% quarter-on-quarter (QoQ) increase in global public display and signage TV shipments in 3Q26, according to Omdia\u2019s latest Public Displays Market Tracker. Global shipments surpassed 1.85 million units, despite a 2.3% year-on-year (YoY) decline.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/omdia-global-public-display-shipments-075500554.html",
+  "tickers": [
+   "TTGT"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "33ccd404-53e3-35f3-ba97-c50460627c00",
   "ts": "2026-12-03T09:00:00+00:00",
   "title": "Omdia: Global wearable band shipments rebound in 3Q26 as ASPs hit record highs",
