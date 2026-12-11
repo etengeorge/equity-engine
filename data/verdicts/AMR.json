@@ -1,192 +1,59 @@
 {
   "ticker": "AMR",
-  "date": "2026-09-08",
+  "date": "2026-12-11",
   "sector": "Materials",
   "name": "ALPHA METALLURGICAL RESOURCE",
   "method": "fcff",
-  "verdict": "no_edge",
-  "conviction": "low",
-  "final_growth": 0.02,
-  "bear_growth": -0.15,
-  "bull_growth": 0.2,
+  "verdict": "no_model",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
   "rotce_override": null,
-  "horizon_months": 24,
-  "price_at_verdict": 225.41000366210938,
-  "market_implied_growth": -0.07466284635792536,
-  "cohort_pct": 97.6,
+  "horizon_months": 18,
+  "price_at_verdict": 129.5500030517578,
+  "market_implied_growth": -0.19976123779991545,
+  "cohort_pct": 97.5,
   "priced": {
-    "ok": true,
-    "method": "fcff",
-    "analyst_growth": 0.02,
-    "market_implied_growth": -0.07466284635792536,
-    "growth_delta": 0.09466284635792536,
-    "fair_value": 157.90078294101298,
-    "price": 225.41000366210938,
-    "gap": -0.29949522924587246,
-    "fair_value_band": {
-      "low": 144.98945092916782,
-      "point": 157.90078294101298,
-      "high": 173.96873378125633
-    },
-    "fcff_base_used": 150000000,
-    "base_overridden": true,
-    "scenarios": {
-      "ok": true,
-      "wacc_point": 0.11180482163820095,
-      "wacc_steps": [
-        -0.02,
-        -0.01,
-        0.0,
-        0.01,
-        0.02
-      ],
-      "fcff_base_used": 150000000,
-      "price": 225.41000366210938,
-      "grid": [
-        {
-          "case": "bear",
-          "growth": -0.15,
-          "cells": [
-            {
-              "wacc": 0.09180482163820095,
-              "fair_value": 104.21439901075102,
-              "gap": -0.537667373596387
-            },
-            {
-              "wacc": 0.10180482163820095,
-              "fair_value": 95.78863351898367,
-              "gap": -0.5750471054400439
-            },
-            {
-              "wacc": 0.11180482163820095,
-              "fair_value": 89.16648849591833,
-              "gap": -0.6044253269718264
-            },
-            {
-              "wacc": 0.12180482163820094,
-              "fair_value": 83.8177484609627,
-              "gap": -0.6281542651203453
-            },
-            {
-              "wacc": 0.13180482163820095,
-              "fair_value": 79.40182798310279,
-              "gap": -0.6477448795833991
-            }
-          ],
-          "fair_value_at_point_wacc": 89.16648849591833,
-          "gap_at_point_wacc": -0.6044253269718264
-        },
-        {
-          "case": "base",
-          "growth": 0.02,
-          "cells": [
-            {
-              "wacc": 0.09180482163820095,
-              "fair_value": 194.51213640138275,
-              "gap": -0.13707407283947637
-            },
-            {
-              "wacc": 0.10180482163820095,
-              "fair_value": 173.96873378125633,
-              "gap": -0.2282120094277792
-            },
-            {
-              "wacc": 0.11180482163820095,
-              "fair_value": 157.90078294101298,
-              "gap": -0.29949522924587246
-            },
-            {
-              "wacc": 0.12180482163820094,
-              "fair_value": 144.98945092916782,
-              "gap": -0.3567745504919664
-            },
-            {
-              "wacc": 0.13180482163820095,
-              "fair_value": 134.38773881075207,
-              "gap": -0.403807565647353
-            }
-          ],
-          "fair_value_at_point_wacc": 157.90078294101298,
-          "gap_at_point_wacc": -0.29949522924587246
-        },
-        {
-          "case": "bull",
-          "growth": 0.2,
-          "cells": [
-            {
-              "wacc": 0.09180482163820095,
-              "fair_value": 375.2445757115342,
-              "gap": 0.6647201526779953
-            },
-            {
-              "wacc": 0.10180482163820095,
-              "fair_value": 329.48713923413317,
-              "gap": 0.4617236763282073
-            },
-            {
-              "wacc": 0.11180482163820095,
-              "fair_value": 293.79929623451045,
-              "gap": 0.30339954510145395
-            },
-            {
-              "wacc": 0.12180482163820094,
-              "fair_value": 265.2094480219685,
-              "gap": 0.17656467642633422
-            },
-            {
-              "wacc": 0.13180482163820095,
-              "fair_value": 241.80935321451912,
-              "gap": 0.072753423920761
-            }
-          ],
-          "fair_value_at_point_wacc": 293.79929623451045,
-          "gap_at_point_wacc": 0.30339954510145395
-        }
-      ],
-      "summary": {
-        "bear": -0.6044253269718264,
-        "base": -0.29949522924587246,
-        "bull": 0.30339954510145395
-      },
-      "downside": -0.6477448795833991,
-      "upside": 0.6647201526779953
-    },
-    "fundamentals_source": "store",
-    "flags": []
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
   },
-  "parse_notes": [],
+  "parse_notes": [
+    "no usable final_growth"
+  ],
   "devils_advocate": {
-    "strongest_counter": "That a mid-cycle DCF is the wrong tool and I am using it to talk myself out of the best asymmetry on today's list. This is a debt-free company with $447.8M of liquidity, 14 million tons of premium met capacity, and 12.7 million shares outstanding after retiring roughly a third of the equity. Coal assets do not get built any more, so supply is structurally capped; demand from India is structurally growing. At the bottom of a commodity cycle the earnings-based valuation is always at its worst and that is exactly when the option is cheapest. A director with the best available information just spent $7.2 million of his own money over four days. My $150M mid-cycle base is a judgement about a coal price I have already admitted I cannot forecast, and by choosing the middle I am mechanically producing a middling answer.",
-    "what_would_prove_it": "The realised price per ton over the next two to three quarters against the $103-107 cost guidance, and the uncommitted 30% of 2026 volume plus 2027 contracting \u2014 that is where a cycle turn would show up first and unambiguously.",
-    "already_visible": "Partly, and it cuts both ways, which is why this is no_edge rather than a call. Against the bull case: 70% of 2026 is already committed and priced at $128.17 per ton, so most of this year is locked at a spread of roughly $23 per ton over guided cost \u2014 an upcycle cannot rescue 2026 even if it starts tomorrow. Also against: the June DTA storm damage is a real, dated operational impairment with no clarity yet on the stacker reclaimer replacement, and management cut shipment guidance because of it. For the bull case: the cost line is genuinely improving, $103.07 down from $107.98, and Kingston Wildcat came on in Q2. Critically, I could NOT identify a dated fundamental event behind the 48.2% twenty-one-day move that won this name its opportunistic slot. Q2 on 2026-08-07 was a miss with a guidance cut, and the stock rose 10.8% on it; the only other identifiable catalysts are the insider purchases and a price-target CUT. A 48% move on a guidance cut plus insider buying is a positioning and sentiment move, not new information about cash flows \u2014 and I am not willing to build a thesis on a re-rating I cannot explain.",
-    "unresolved": "I cannot forecast metallurgical coal prices, and on this name that is not a caveat, it is the entire valuation \u2014 my own scenario arithmetic swings the FCFF base from roughly $40M to over $400M across a $27 per ton range of realisations. I also could not determine what drove the 48.2% twenty-one-day move, and I did not read the August investor presentation or the earnings call transcript, either of which might contain a 2027 contracting or demand comment that would narrow the range."
+    "strongest_counter": "The strongest case against refusing is that refusing to value a trough cyclical is exactly how an analyst misses the only moment a cyclical is worth buying. Alpha is debt-free ($7.4M of long-term debt), holds $334.1M of cash and $443.4M of total liquidity, has retired 36% of its own shares, and controls roughly 15Mt a year of met capacity priced at about $87 of enterprise value per annual ton. At a mid-cycle margin that is 2-3x EV/EBITDA. Negative free cash flow at the bottom of a commodity cycle is the normal state of such a business and is not evidence of impairment; the model's `possible_trough_cycle_base` flag says as much. The honest reply is that this is a commodity-price forecast wearing a valuation, and I have no edge on coking coal. But three facts make me unwilling to call it cheap even directionally. Cost per ton is RISING while realization is flat, so the margin is compressing from both sides rather than simply waiting on price. Capex equals depreciation, so there is no deferrable spend to flex at the trough. And management has already spent $1.2bn buying this stock at an average of $166.31 a share \u2014 28% above today's price \u2014 which is evidence that its own read of mid-cycle value has been wrong, not a reason to defer to it.",
+    "what_would_prove_it": "The 2027 committed-and-priced book as it fills: Alpha is only 31% committed on the met segment at $121.18/ton, so the quarterly updates through 2027 will reveal the realization directly. A realization settling above roughly $135/ton against the guided $104-110 cost would restore a $25-30/ton margin and roughly $250-300M of free cash flow, at which point the name is modellable and probably cheap. Separately, free cash flow after affiliate contributions turning positive for two consecutive quarters would be the first evidence the trough is behind. And the DTA insurance recovery, which is unsized, could offset the affiliate contribution load.",
+    "already_visible": "Yes, and it runs against the bull. The margin compression is visible inside the year, not forecast: cost of coal sales per ton went $103.07 to $106.93 quarter on quarter while realization moved $118.71 to $121.09, so the gross margin per ton narrowed from $15.64 to $14.16 in a quarter the company itself describes as having 'more normalized' volumes. Nine-month operating cash flow of $115.8M is DOWN from $125.96M a year earlier, which the 10-Q attributes to 'the decline in non-GAAP coal margin, combined with an increase in selling, general and administrative costs'. And the 2027 domestic committed price of $135.48 is flat against 2026's $135.98, so the one part of the book that is priced shows no recovery at all.",
+    "unresolved": "I could not size the DTA insurance recovery, which management says is 'progressing positively' but does not quantify anywhere; it sits against 2027 affiliate contributions of $28-37M and could be material to the one line that turns 2027 free cash flow negative. I also could not form an independent view of the seaborne coking-coal forward curve from free sources, which is the variable that decides the name \u2014 69% of the 2027 met book is unpriced. And I could not establish whether the $11.5M of 2026 capex 'carryover from 2025' and the Kingston Wildcat development spend mean 2027 maintenance capex is genuinely lower than the $137M disclosed for 2026; management guides total capex but splits it only for 2026."
   },
-  "what_changed": "Q2 2026 (2026-08-07): net loss $12.3M ($0.96/share) against $11.0M in Q1; adjusted EBITDA $25.6M against $30.0M in Q1 and $46.1M a year earlier; revenue $492.9M against $550.3M; 3.5 million tons sold against 3.9 million. Met segment realisation fell to $118.71 per ton from $124.39; cost of coal sales improved to $103.07 from $107.98. Operating cash flow $39.9M, capital expenditures $45.1M. Management CUT full-year shipment guidance after high-wind storm damage in June destroyed a stacker reclaimer at the Dominion Terminal Associates export facility, and RAISED cost-of-coal-sales guidance on lower volumes and higher supply costs. FY2026 guidance: met segment shipments 14.2-15.4Mt, cost $103-107/ton, SG&A $53-59M, idle operations $24-32M, DD&A $160-174M, capital expenditures $148-168M, capital contributions to equity affiliates $35-45M (including DTA facility upgrades). As of 2026-07-30, 70% of 2026 met coal is committed and priced at an average of $128.17 per ton; thermal is fully committed at $75.94. Kingston Wildcat underground mine started production in Q2. Director Courtis bought roughly $2.9M, $3.2M and $1.1M of stock in open-market purchases on 2026-08-22 and 2026-08-25, taking his direct holding above 1.0 million shares. B. Riley cut its price target to $185 from $189 on 2026-08-20.",
-  "consensus_case": "Alpha is the highest-quality pure-play US metallurgical coal asset and it is being priced as a call option on the met cycle, held by an owner who has already shrunk the equity dramatically. The share count is down to 12,679,045 after roughly $1.2 billion of buybacks at an average of $166.29, with $300M still authorised under a $1.5B programme \u2014 so every dollar of a future upcycle lands on a very small number of shares. The balance sheet is effectively unlevered: $11.4M of total long-term debt, $307.6M of cash, $30.9M of short-term investments and $447.8M of total liquidity, with the company guiding to net cash interest INCOME of $2-6M. 97% of sales are metallurgical, mostly exported, into a market where India's import-dependent steel build-out is the structural demand story. Q2 is a trough \u2014 adjusted EBITDA of $25.6M on a realisation of $118.71 per ton \u2014 and a director bought roughly $7.2 million of stock across three open-market purchases in August. If met coal reverts anywhere near mid-cycle, 12.7 million shares against 14 million tons of annual capacity is enormous operating and share-count leverage, and that is what the 48.2% twenty-one-day move is buying.",
-  "base_case_rationale": "The FCFF base has to be replaced before any growth rate means anything. The engine uses $340.1M, the mean of $17.8M, $381.1M and $605.8M \u2014 a series that spans the 2022-23 met coal super-cycle and the collapse out of it, and whose mean corresponds to no state this business will plausibly occupy. The current reality is the opposite of what the model's trough flag implies: first-half 2026 operating cash flow was $68.9M against capital expenditures of $85.8M, so first-half free cash flow was NEGATIVE $16.9M, and full-year guidance is $148-168M of capex plus $35-45M of contributions to equity affiliates against first-half adjusted EBITDA of $55.6M. Alpha will burn cash in 2026. I have overridden the base to $150M, which is a deliberately mid-cycle figure: roughly 14 million tons at a realised margin near $30 per ton \u2014 between today's $15 (a $118.71 realisation against a $103.07 cost) and the $50+ of a genuine upcycle \u2014 less $56M of SG&A, $28M of idle expense, $158M of capex and $40M of affiliate contributions. Growth of 2% on top of that is just inflation; there is no volume growth story here, only a price story. I want the arithmetic of this on the record because it is the whole name: at the currently committed $128.17 per ton the mid-cycle figure is roughly $40M, at $135 it is roughly $138M, and at $155 it is over $400M. A $27 per ton move in realisation swings the base by an order of magnitude.",
+  "what_changed": "Q3 2026 results (preliminary 2026-10-23, definitive 2026-11-06) and, more importantly, the first issuance of 2027 operational guidance. Q3: net loss $9.3M, adjusted EBITDA $29.4M against $41.7M a year earlier, operating cash flow $46.9M, capex $33.8M, 3.9Mt sold. Met segment realization $121.09/ton against a cost of $106.93/ton, with cost per ton RISING from $103.07 in Q2. 2027 guidance: met shipments 13.1-14.1Mt plus 1.2-1.6Mt thermal; cost of coal sales $104.00-110.00/ton; SG&A $53-59M; idle operations expense $25-33M; DD&A $148-162M; CAPEX $145-165M; contributions to equity affiliates $28-37M including Alpha's share of the DTA upgrade programme; net cash interest INCOME $2-4M; cash tax rate 0-5%. Only 31% of the 2027 met segment is committed and priced, at $121.18/ton, with domestic at $135.48 against 2026's $135.98 \u2014 flat. A June storm damaged a stacker reclaimer at Dominion Terminal Associates; management expects a lengthy replacement timeline but 'no significant capital outlays', with insurance discussions progressing. Buyback: $1.2bn of the $1.5bn authorisation spent on 7.1 million shares at an average of $166.31, against today's $129.55; 12,662,046 shares remain outstanding. Long-term debt is $7.4M and the ABL is undrawn with $184.3M available; total liquidity $443.4M.",
+  "consensus_case": "The market is paying $1.31bn of enterprise value \u2014 $1.64bn of equity less $331M of net cash \u2014 for roughly 15 million tons a year of Central Appalachian metallurgical coal capacity that is currently generating no free cash flow at all. Alpha's realized price was $121.09 a ton in Q3 2026 against a cost of coal sales of $106.93, a $14 margin that is compressing from both ends: cost per ton ROSE from $103.07 in Q2 while realization moved only $2.38. Nine-month 2026 operating cash flow of $115.8M against $119.6M of capital expenditure is free cash flow of NEGATIVE $3.8M, and negative $40.2M once the $36.4M of capital contributions to equity affiliates is charged. The company's own 2027 guidance makes the arithmetic explicit: at the current realization and the guided $104-110 cost, adjusted EBITDA is roughly $125M against $145-165M of capex and $28-37M of affiliate contributions \u2014 negative free cash flow. A price that implies -20% five-year FCFF decline off a base drawn from the 2022-23 super-cycle is therefore not pessimism; the market is pricing a trough cyclical at roughly $87 of enterprise value per ton of annual capacity and waiting for the coking-coal price, which is the only variable that matters.",
+  "base_case_rationale": "I decline to supply a growth rate because there is no positive base to grow. The engine's $340.1M is the mean of cfo-less-capex for fiscal 2023, 2024 and 2025 ($605.8M, $381.1M, $17.8M oldest to newest) and the two large years are the 2022-23 met coal super-cycle. Three independent cross-checks all say the base is void by an order of magnitude. First, the HOG/JBI test: the base is roughly three times Alpha's own annualised 2026 adjusted EBITDA of about $113M (nine months $85.0M), which is arithmetically impossible for a business also paying capex and affiliate contributions. Second, the nine-month actual is negative $3.8M of free cash flow before affiliate contributions. Third, built from the company's own 2027 guidance at the current realization, free cash flow is about negative $59M. The AROC growth-capex rescue is not available here and the company's disclosure is what closes it: the 10-Q states that of the $148-168M of 2026 capex, approximately $137.0M at the midpoint is SUSTAINING MAINTENANCE capital, and 2027 guided capex of $145-165M sits almost exactly on guided DD&A of $148-162M. A company not out-spending its own depreciation has no material growth-capex add-back, so the full capex charge is an owner cost. With a nonpositive normalised base the forward DCF cannot be run in either direction and the correct output is no_model.",
   "key_risks": [
-    "The valuation is a metallurgical coal price forecast wearing a DCF, and the base swings by an order of magnitude across a plausible price range",
-    "Free cash flow is currently negative: first-half operating cash flow $68.9M against $85.8M of capex, with FY26 capex guided to $148-168M plus $35-45M of affiliate contributions",
-    "70% of 2026 volume is already committed at $128.17 per ton, so a cycle turn cannot rescue this year",
-    "The DTA stacker reclaimer destroyed by June storm damage has no disclosed replacement timeline and is already reducing shipments",
-    "The 48.2% twenty-one-day move that won this name a slot has no fundamental explanation I could find"
+    "Margin compressing from both sides: cost per ton rose $103.07 to $106.93 quarter on quarter while realization moved only $118.71 to $121.09",
+    "Capex ($145-165M guided for 2027) sits on top of DD&A ($148-162M) with approximately $137M of the 2026 figure disclosed as sustaining maintenance, so there is no deferrable growth spend to flex at the trough",
+    "Capital contributions to equity affiliates of $28-37M in 2027 sit outside capex and outside the engine's FCFF convention entirely, and were $36.4M over nine months of 2026",
+    "69% of the 2027 metallurgical book is uncommitted or unpriced, so the year's cash flow is a coking-coal price forecast rather than an operating outcome",
+    "Management has repurchased $1.2bn of stock at an average of $166.31 a share against a $129.55 price, so $1.2bn of the shareholders' cash has been spent above today's value"
   ],
   "watch_for": [
-    "Realised price per ton in Q3 and the 2027 committed-and-priced disclosure \u2014 the first place a genuine cycle turn appears",
-    "Clarity on the DTA stacker reclaimer replacement and the insurance claim",
-    "Whether operating cash flow covers capex in any quarter of the next four",
-    "Continued open-market insider purchases, and continued buyback execution against the remaining $300M authorisation"
+    "The 2027 committed-and-priced met realization as the book fills from 31% \u2014 above roughly $135/ton against the guided cost restores a modellable base",
+    "Free cash flow after capital contributions to equity affiliates turning positive for two consecutive quarters",
+    "Cost of coal sales per ton against the guided $104-110 range: a print above $110 would mean the cost side is deteriorating faster than guidance",
+    "Quantification of the DTA stacker-reclaimer insurance recovery and its effect on 2027 affiliate contributions",
+    "Any resumption of the buyback at scale against the $300M remaining on the $1.5bn authorisation \u2014 at $129.55 that would be the first repurchase well below the $166.31 average"
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000030/pressrelease6302026.htm",
-    "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000031/amr-20260630.htm",
-    "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000032/amrinvestorpresentation8.htm",
-    "https://finance.yahoo.com/markets/stocks/articles/alpha-metallurgical-resources-amr-10-091323743.html",
-    "https://www.fool.com/coverage/filings/2026/08/25/alpha-metallurgical-resources-director-courtis-buys-again-this-time-usd3-2-million-in-shares-is-it-time-for-investors-to-buy-too/",
-    "https://www.fool.com/earnings/call-transcripts/2026/08/14/alpha-metallurgical-resources-amr-q2-2026-earnings-call-transcript/"
+    "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000071/pressrelease9302026.htm (EX-99.1 to the 2026-11-06 8-K: Q3 2026 results and 2027 operational guidance) \u2014 read in full via adhoc-fetch",
+    "https://www.sec.gov/Archives/edgar/data/1704715/000170471526000073/amr-20260930.htm (10-Q for the quarter ended 2026-09-30: nine-month cash flow statement, capex split, liquidity)",
+    "EX-99.1 to the 2026-10-23 8-K \u2014 preliminary Q3 2026 results (data/adhoc/AMR/2026-10-23-EX-99.1.txt)",
+    "EX-99.1 to the 2026-08-07 8-K \u2014 Q2 2026 results (data/adhoc/AMR/2026-08-07-EX-99.1.txt)",
+    "research/Materials/AMR.md \u2014 this engine's prior pass on the name (2026-09-08)",
+    "Company news feed in the brief: 4 items in the five days to 2026-12-11, and the Materials sector feed (median -7.8%)"
   ],
   "flags": [
-    "interest_expense_implies_228%_on_reported_debt_debt_likely_understated",
+    "interest_expense_implies_255%_on_reported_debt_debt_likely_understated",
     "speculative_cost_of_debt_but_only_0%_debt_weight",
     "lumpy_fcff_spread_1.8x_of_mean",
     "possible_trough_cycle_base_newest_fcf_0.03x_oldest_growth_applied_to_a_trough_understates_value"

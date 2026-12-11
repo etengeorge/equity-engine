@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>UNFI — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Consumer Staples / UNFI</p><h1>UNFI <span style='color:var(--faint);font-weight:400'>UNITED NATURAL FOODS INC</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$56.28</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-11</b></div></div><div class='prose'><h1>UNFI — UNITED NATURAL FOODS INC</h1><p><em>Consumer Staples · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-11 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $56.28</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $56.28 the market is paying $4.89bn of enterprise value for a $31bn-revenue natural and conventional grocery distributor earning a 2.4% adjusted EBITDA margin, and — once the cash-flow base is corrected — asking it for roughly zero to +4% real cash-flow growth. That is close to exactly what the company guides. The reason the market will not pay more is the business model: a 13.6% gross margin and a 12.6% operating-expense ratio leave about 100bp of operating margin, so a 50bp swing in either line moves cash flow by a third, and two of three segments are shrinking (Conventional -6.6%, Retail -6.3%, against Natural +4.1%). Fiscal 2027 capital and cloud expenditure is guided at about $300M against $217M last year, a 38% step-up that the free-cash-flow guidance of $275-325M already absorbs. The stock is up 63% over twelve months and 27% over three, so the re-rating that the margin programme earns has substantially happened. Paying 6.3x guided adjusted EBITDA for a distributor executing well but growing its top line by nothing is a defensible position, not a mistake.</p><p><strong>What changed.</strong> Q1 fiscal 2027 (thirteen weeks ended 2026-10-31) reported 2026-12-08, three days before the screen and the cause of the +14.9% five-day move. Net sales DOWN 0.8% to $7,777M, but with about 300bp of adverse impact from deliberate optimisation actions (150bp) and the unwind of short-term project work in Natural (150bp), so underlying sales were up low single digits. Net income $52M against a $(4)M loss; adjusted EBITDA $180M, up 7.8%; adjusted EPS $0.81, up 44.6%. Gross profit rate 13.6% against 13.4%, helped by network optimisation and customer mix and offset by lower procurement gains; operating expenses down 1.4% in dollars and about 10bp in rate despite higher fuel. Interest expense, net fell to $27M from $34M. Net leverage reduced to 2.1x. 276,539 shares repurchased for about $12.5M. Operating cash flow was NEGATIVE $20M with capex of $38M (against $16M), so free cash flow was an outflow of $58M against $54M a year earlier. Fiscal 2027 outlook REAFFIRMED in full: net sales $31.2-31.8bn, net income $105-145M, adjusted EPS $3.00-3.50, adjusted EBITDA $730-780M, capital and cloud implementation expenditure about $300M, and free cash flow $275-325M. Management expects a return to positive sales growth in Q2. Operationally: Lean 2.0 launched at Sarasota, automation completed at Joliet, cloud warehouse management now at eleven sites.</p><p><strong>Base case.</strong> The engine&#x27;s $264.7M base is roughly 30% too LOW and this is the rarer direction of the standing guidance test. It is built as mean(CFO less capex) of $156.7M — a three-year window containing fiscal 2024&#x27;s NEGATIVE $92M, a year with $345M of capex — plus $108M of after-tax interest. Against that, the company&#x27;s own reaffirmed fiscal 2027 free cash flow guidance is $275-325M, and I can validate the seasonal shape rather than taking it on trust: Q1 free cash flow was an outflow of $58M this year against an outflow of $54M last year, and fiscal 2026 still delivered $323M of CFO less capex, so a back-loaded $300M is consistent with the prior year&#x27;s actual pattern. The interest add-back needs correcting the other way: the extract carries $144M, an implied 9.3% on $1,548M of debt, while Q1 interest expense net was $27M — about $108M annualised, or roughly 7.0%, which is the rate a 2.1x-levered distributor should pay. So the honest engine-convention base is $300M plus about $81M of after-tax interest, or $381M. I then apply the stock-compensation test on BASIC shares as the standing rule requires: 60.2M against 60.7M, down only 0.8%, against roughly $61M of annual stock compensation and about $50M a year of repurchases — so the compensation is only partly paid for, and the cash cost of holding the count flat is about $25M. That gives $356M, which is the base I use. On growth I take +2%: net sales guided $31.2-31.8bn against $31.15bn is +0.2% to +2.1%, the margin programme is real and measurable (gross rate +20bp, opex rate -10bp, adjusted EBITDA +7.8% on falling sales), but a distributor at a 2.4% EBITDA margin with two of three segments shrinking does not compound much above inflation. I differ from the naive +2.9% revenue-CAGR baseline only slightly, and for a different reason: revenue DECLINED in the newest year ($31,152M against $31,784M), so the CAGR is already flattered by the older observations.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The correction here runs toward CHEAP — the base is 30% too low, which takes the market&#x27;s requirement from +6.7% down to roughly zero — so the devil&#x27;s advocate has to argue that my corrected base is too generous, and it has two good arguments. First, the fiscal 2027 free-cash-flow guidance of $275-325M is heavily back-loaded and Q1 was an OUTFLOW of $58M, slightly worse than last year&#x27;s $54M despite adjusted EBITDA being 7.8% higher, because capex more than doubled to $38M. Fiscal 2027 capital and cloud expenditure is guided at about $300M against $217M actual last year, and if that step-up persists beyond the guided year while EBITDA does not follow, the $300M of free cash flow is a one-year figure rather than a run rate. Second, and more fundamental, this is a 2.4% EBITDA-margin business, which is why the mechanical noise test bites: at plus or minus 15% on my $356M base the fair value runs from $44.66 to $69.27 against a $56.28 price, i.e. the sign flips comfortably inside the band, and a 15% error on the cash flow of a distributor earning a hundred basis points of operating margin is not a stretch — it is one bad quarter of procurement gains. Per the standing prior, a gap that flips sign inside the plus-or-minus-15% band is noise and conviction is capped. Against that, I should say plainly what makes this name better than most on this engine: the two discount-rate errors genuinely OFFSET rather than compounding. Beta of 0.520 at R-squared 0.043 is barely above the gate and understates the cost of equity, while the synthetic after-tax cost of debt of about 10.8% (roughly 14.4% pre-tax) is double the ~7.0% UNFI actually pays. Rebuilding with a defensible 1.0-1.3 beta AND the actual cost of debt gives 8.80% to 9.94% against the engine&#x27;s 8.74% — so for once the WACC is usable, and the answer does not hinge on it.</li><li>What would prove it: Fiscal 2027 free cash flow against the $275-325M guide, and specifically whether the H2 recovery arrives — one more quarter of outflow at the Q1 rate would make the full-year figure unreachable and void my base. The cheaper intermediate test is Q2: management has committed to &#x27;a return to positive sales growth in the second quarter of fiscal 2027&#x27;, which is a dated, checkable claim. And the capex line in fiscal 2028 guidance: if capital and cloud expenditure stays near $300M rather than reverting toward the $217M of fiscal 2026, then the sustainable free cash flow is $80M lower than I have assumed and the name is modestly expensive.</li><li>Already visible today: Mixed, which is what puts this at no_edge. For the company: the margin programme is showing up in the numbers rather than in the commentary — gross rate up 20bp, operating expense rate down 10bp, operating expenses down 1.4% in absolute dollars, adjusted EBITDA up 7.8% on sales DOWN 0.8%, and net leverage down to 2.1x. That is operating improvement on a shrinking top line, which is the harder way to do it. Against the company: two of three segments are contracting at 6%-plus, procurement gains are explicitly lower, Q1 free cash flow deteriorated year on year despite the EBITDA gain, and the stock has already risen 63% in twelve months. One trap avoided: the DILUTED share count rose from 60.7M to 63.4M, which looks like heavy dilution and is mostly the prior-year quarter having been a loss, so no dilutive securities counted in it — the standing rule to run the stock-compensation test on BASIC shares is what keeps that from being misread, and on basic shares the count is roughly flat.</li><li>Left unresolved: I could not establish fiscal 2026 actual adjusted EBITDA from the documents I read, so I could not state the fiscal 2027 guided growth rate precisely — only that Q1 grew 7.8%. I could not split the ~$300M of &#x27;capital and cloud implementation expenditures&#x27; between maintenance and the automation and systems programme, which is the difference between a $356M and a $420M sustainable base and therefore between fair and cheap. And I could not determine how much of the 2.4% EBITDA margin depends on procurement gains, a line the company names as a swing factor in both directions without sizing it.</li></ul><p><strong>Key risks.</strong> A 2.4% adjusted EBITDA margin on $31bn of revenue means a 30bp gross-margin give-back removes roughly a third of free cash flow — the reason the valuation is noise rather than signal at this precision; Two of three segments are contracting: Conventional -6.6% and Retail -6.3% against Natural +4.1%; Procurement gains were explicitly LOWER in the quarter and the company does not size them, so a material swing factor in the gross margin is unobservable; Fiscal 2027 capital and cloud expenditure guided at about $300M against $217M actual, a 38% step-up; if it persists the sustainable base is roughly $80M lower than I assume; Q1 free cash flow was an outflow of $58M, worse than last year&#x27;s $54M despite adjusted EBITDA up 7.8%, so the $275-325M full-year guide is entirely back-loaded; The stock is up 63.3% over twelve months and 26.6% over three; the margin programme is substantially in the price <strong>Watch for.</strong> Q2 fiscal 2027 net sales against management&#x27;s explicit commitment to &#x27;a return to positive sales growth in the second quarter&#x27;; H2 free cash flow against the $275-325M full-year guide — a second quarter of outflow makes it unreachable; Fiscal 2028 capital and cloud expenditure guidance: a reversion toward $217M would add roughly $80M to the sustainable base and make the name cheap; Conventional and Retail segment sales: continued 6%-plus declines would turn the deliberate optimisation shrinkage into a genuine one; Any disclosure sizing procurement gains, and the gross margin rate against the 13.6% achieved this quarter</p><p><strong>Data quality.</strong> Four flags were raised and the two that matter run in OPPOSITE directions, which is why the answer is the range. (1) <code>negative_fcf_year_in_window</code> and <code>lumpy_fcff_spread_2.6x_of_mean</code> are both correct and both point at the same thing: fiscal 2024&#x27;s NEGATIVE $92M of CFO less capex, a year with $345M of capex, which drags the three-year mean to $156.7M against a reaffirmed fiscal 2027 guide of $275-325M. That understates the base by roughly 30% and is the largest single error on this brief — the standing guidance cross-check firing in its rarer direction, where the engine&#x27;s base is BELOW the company&#x27;s own number. (2) Running the other way, <code>interest_expense</code> of $144M is an implied 9.3% on $1,548M of debt against Q1 interest expense net of $27M, about $108M annualised or 7.0%; the extract is carrying the fiscal 2026 figure on a balance that has since been reduced to 2.1x net leverage, so the add-back is overstated by about $27M. Only the HP rule catches this — comparing to the rate the filing states rather than to a band — because 9.3% sits below the usual &gt;12% threshold. (3) <code>stock_comp_is_30%_of_fcff</code> is real and I settled it on BASIC weighted-average shares per the standing rule: 60.2M against 60.7M, down 0.8%, against about $61M of annual stock compensation and $50M a year of repurchases, so the compensation is only partly paid for and I charged about $25M as the cash cost of holding the count flat. Note the trap that would have inverted this: the DILUTED count ROSE from 60.7M to 63.4M, which is not dilution but the prior-year quarter having been a loss with no dilutive securities counted. (4) <code>operating_leases_26%_of_EV</code> is a genuine caution — $1,291M of lease liability on a distribution network — though the treatment (rent in operating expenses, liability out of enterprise value) is internally consistent. Two further unflagged items, which cancel: <code>ebit</code> of $211M is 0.68% of revenue, below the 1% missing-concept threshold, but on a grocery distributor that is roughly real rather than a tagging failure; it nonetheless drives an interest-coverage ratio of 1.47x, a distressed synthetic rating, and an after-tax cost of debt near 10.8% against about 7.0% actually paid — while the beta of 0.520 at R-squared 0.043 understates the cost of equity by a similar amount. Rebuilt with a defensible 1.0-1.3 beta and the actual cost of debt, the WACC is 8.80-9.94% against the engine&#x27;s 8.74%, so unusually the discount rate here is usable. Share count 60,053,923 from the <code>dei</code> cover page dated 2026-12-03, current; balance sheet 2026-10-31 10-Q; capex all positive with a D&amp;A-to-capex ratio of 1.40x; no acquisition, issuance, split or merger in the window. NO NUMBER IS RECORDED: at my corrected $356M base and +2% growth the fair value is $56.97 against a $56.28 price at a defensible 9.37%, but the same inputs through the engine&#x27;s 8.74% would print about $64.63 and a +14.8% gap, which disagrees with the no_edge verdict I hold — and at plus or minus 15% on the base the fair value runs $44.66 to $69.27, so the gap is noise by this engine&#x27;s own mechanical test.</p><p><em>Horizon: 18 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1020859/000102085926000104/unfi1q27-earningsrelease.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1020859/000102085926000104/unfi1q27-earningsrelease.htm</a> (EX-99.1 to the 2026-12-08 8-K: Q1 fiscal 2027 results and reaffirmed fiscal 2027 outlook) — read in full via adhoc-fetch</li><li><a href="https://www.sec.gov/Archives/edgar/data/1020859/000102085926000106/unfi-20261031.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1020859/000102085926000106/unfi-20261031.htm</a> (10-Q filed 2026-12-08: EPS share table, interest expense, segment detail)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1020859/000102085926000080/unfi-20260801.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1020859/000102085926000080/unfi-20260801.htm</a> (10-K for fiscal 2026, filed 2026-09-14, for the prior-year cash-flow and capex comparison)</li><li>EX-99.1 to the 2026-09-08 8-K — fiscal 2026 results and the original fiscal 2027 outlook (data/adhoc/UNFI/2026-09-08-EX-99.1.txt)</li><li>Company news feed and the Consumer Staples sector feed in the brief</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Consumer%20Staples/UNFI.md'>research/Consumer Staples/UNFI.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

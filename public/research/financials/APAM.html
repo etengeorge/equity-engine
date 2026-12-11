@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>APAM — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Financials / APAM</p><h1>APAM <span style='color:var(--faint);font-weight:400'>ARTISAN PARTNERS ASSET MANAGEMENT</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_model'>no_model</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$33.06</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-11</b></div></div><div class='prose'><h1>APAM — ARTISAN PARTNERS ASSET MANAGEMENT</h1><p><em>Financials · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-11 — NO_MODEL (conviction: medium)</h2><ul><li><strong>Verdict:</strong> no_model · price $33.06</li></ul><p><strong>The case for the price.</strong> The market is paying $2.68bn for an active equity manager whose clients are withdrawing money at roughly 26% of assets a year. Net client cash flows were NEGATIVE $10,558M in Q3 2026 and NEGATIVE $10,499M in Q2, taking nine-month net outflows to $24,174M against $7,032M in the same period of 2025 — a 3.4x acceleration, and about 15% of assets under management in nine months. Reported revenue is still UP (nine months $923.4M against $861.2M) only because market appreciation had been masking the flows, and that mask has now come off: AUM fell from $183.5bn at 31 August to $168.7bn at 30 September, $167.8bn at 31 October and $164.2bn at 30 November, a 10.5% decline in three months, with separate accounts and other AUM down $14.5bn or 16.3% against funds down only 5.1% — institutional mandate loss, not market movement. At $33.06 the stock yields about 10.6% on the $0.88 variable quarterly dividend and trades near nine times fully-exchanged earnings. That is not a discount; it is the multiple a melting fee stream earns, and the variable dividend falls with the assets. The market is right to price decline here, and the engine&#x27;s reading of this name as the cheapest 18% of Financials is wrong twice over.</p><p><strong>What changed.</strong> Q3 2026 reported 2026-10-27, and the monthly AUM releases since are the more informative disclosure. Total revenues $312.5M against $301.3M a year earlier; operating margin 35.1% against 33.8% (adjusted 35.5% against 36.2%, i.e. DOWN); variable quarterly dividend declared at $0.88. The flow data is the story: net client cash flows of NEGATIVE $10,558M in the quarter, NEGATIVE $10,499M in Q2, and NEGATIVE $24,174M for nine months against NEGATIVE $7,032M a year earlier. The four monthly AUM releases trace the consequence — $183.5bn (31 Aug), $168.7bn (30 Sep), $167.8bn (31 Oct), $164.2bn (30 Nov). Within the 30 November figure, Artisan Funds and Global Funds are $89.7bn and separate accounts and other $74.5bn, against $94.5bn and $89.0bn at 31 August: the institutional book has fallen 16.3% in three months against 5.1% for the funds. Strategy concentration is extreme — International Value alone is $56.9bn, about 35% of firm AUM. On 2026-09-23 Artisan Partners Holdings entered a new $150M five-year revolving credit facility (undrawn) replacing a $100M one, with covenants at 3.00x leverage and 4.00x interest coverage; that is a routine refinancing, not a capital event. The stock is down 8.3% in five days and 15.9% in twenty-one.</p><p><strong>Base case.</strong> No sustainable ROTCE is supplied because price to tangible book is the wrong model for this business, and this is the category error rather than a calibration problem. Artisan Partners is an active investment manager whose productive asset is a set of autonomous investment teams, compensated through a roughly 62%-of-revenue cost structure and carrying no balance-sheet value at all. Its $5.41 a share of tangible book is a working-capital balance, not capital that constrains how much money it can manage — the standing separator is whether tangible equity is a CONSTRAINT on writing more business (a bank or an insurer, which should be priced this way) or a residual (a processor, an adviser, an asset manager, which should not), and Artisan is firmly the latter. The engine&#x27;s own <code>rotce_61%_suggests_asset_light_financial_p_tbv_may_be_the_wrong_model_here</code> flag fires and is correct. The actual price-to-tangible-book of 6.11x is also well above the roughly 4x threshold that marks this population. Supplying a ROTCE here would launder a category error into a fair value, so none is given. The honest frame is fee earnings against assets, and on that frame the name is not cheap: about nine times fully-exchanged earnings and a 10.6% variable dividend yield for a manager losing roughly a quarter of its assets a year on an annualised basis is a melting-ice-cube multiple, and I would not underwrite it as a discount.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The strongest counter to refusing is that this engine&#x27;s own cohort rank puts APAM at the 82nd percentile of 331 Financials and the cost of equity here is a GENUINE measurement — beta 0.934 at an R-squared of 0.403, one of the two soundest regressions in today&#x27;s ten — so unlike most book-method names on this screen the discount rate is not the defect, and a reader could reasonably say that if the inputs are sound the output deserves weight. The reply is that the soundness of the discount rate is irrelevant when the denominator is the wrong quantity. A justified price-to-tangible-book of 7.36x is not a valuation of Artisan Partners; it is an arithmetic consequence of dividing a 61.4% return by a $439M equity balance that has no causal relationship to the $164.2bn the firm manages. The second and more useful counter is that I should not stop at refusing — and here the business evidence points the opposite way from the brief. The engine reads this name as cheap. The flow data says the fee stream is shrinking at roughly a quarter a year, and the one thing that had been concealing it, market appreciation, reversed in September. Per the standing discipline, refusing is not a judgment that a name is cheap, and on this one the honest directional statement is that about nine times earnings and a 10.6% variable yield are what a declining active manager is worth, not evidence of a discount. I also want to record a check that PASSED against my prior: <code>shares_source</code> is <code>us-gaap:CommonStockSharesOutstanding (10-Q)</code> rather than the <code>dei</code> cover-page concept, which the standing provenance gate would flag — and the number is nevertheless CORRECT. The 10-Q cover page reads 71,019,106 Class A, 1,137,160 Class B and 8,917,476 Class C as of 2026-10-26, summing to exactly the 81,073,742 the engine used, which is also the right fully-exchanged economic count for this Up-C. A prior lesson is a hypothesis to test against the filing, and this one would have produced a false positive.</li><li>What would prove it: Net client cash flows in Q4 2026 and Q1 2027. Two consecutive quarters below roughly $5bn of outflow would mean the $10.5bn quarters were a specific event rather than a trend, and the 10.6% yield would then be a genuine return rather than a liquidation. The monthly AUM releases are the free running check and they come every month: AUM stabilising above $160bn would say the same thing. Conversely another $10bn quarter takes annualised outflows through 25% of assets and the variable dividend has to fall. The International Value strategy&#x27;s AUM specifically, at $56.9bn and 35% of the firm, is where the concentration risk sits.</li><li>Already visible today: Yes, and it is unambiguous. The outflows are not a forecast: $10,558M, $10,499M and $24,174M for nine months are reported figures, against $7,032M a year earlier. The AUM decline is reported monthly and is 10.5% over three months. The composition is visible too — separate accounts down 16.3% against funds down 5.1% — which rules out market movement as the explanation and points at institutional redemptions. And the adjusted operating margin has already fallen (35.5% against 36.2%) despite revenue growth, which is what happens when a fixed-percentage compensation structure meets a falling asset base.</li><li>Left unresolved: I could not read the full Q3 earnings release or investor presentation: the EX-99.1 filed with the 8-K is only a conference-call announcement that directs readers to the company website, which this runtime cannot reach, so I worked from the EX-99.2 supplement and the monthly AUM releases. That means I could not obtain management&#x27;s commentary on what drove $21bn of outflows in two quarters, whether a single large mandate is responsible, or any flow guidance. I could not identify the strategies the outflows came from, because the monthly releases give strategy AUM but not strategy flows, and my attempt to extract strategy-level figures across the four monthly releases did not produce a comparable series. And I could not establish the blended fee rate on the separate-account book that is shrinking fastest, which determines how much of the 16.3% institutional decline reaches revenue.</li></ul><p><strong>Key risks.</strong> Net client outflows of $24,174M over nine months against $7,032M a year earlier — roughly 15% of assets in nine months, and the last two quarters were $10.5bn each, an annualised rate near 26% of 30 November AUM; AUM fell 10.5% from $183.5bn to $164.2bn between 31 August and 30 November, so the market appreciation that had been masking the flows has reversed and the revenue decline starts now; Separate accounts and other AUM down 16.3% in three months against funds down 5.1% — the institutional book is leaving, and that is mandate loss rather than market movement; International Value alone is $56.9bn, about 35% of firm AUM, so the concentration risk is extreme; The dividend is explicitly VARIABLE ($0.88 declared for the quarter) and falls with earnings, so the apparent 10.6% yield is not a fixed claim; A roughly 62%-of-revenue compensation structure means the equity absorbs the full operating leverage of a falling asset base; adjusted operating margin has already slipped to 35.5% from 36.2% despite revenue growth <strong>Watch for.</strong> Net client cash flows in Q4 2026 and Q1 2027: two consecutive quarters below roughly $5bn of outflow would make the yield a return rather than a liquidation; The monthly AUM releases — stabilisation above $160bn, or a further leg down; International Value strategy AUM against the $56.9bn at 30 November, given it is 35% of the firm; The variable quarterly dividend against the $0.88 just declared — a cut is the mechanical consequence of the AUM decline; Any disclosure of what drove the $21bn of outflows across Q2 and Q3, and whether a single large mandate is responsible; Adjusted operating margin against the 35.5% reported, as the fixed compensation ratio meets falling revenue</p><p><strong>Data quality.</strong> Refused on the MODEL rather than on the data: this is the PIPR category error, in which <code>method</code> is assigned per GICS sector and &#x27;Financials&#x27; is treated as a sector of banks. Artisan Partners is an active investment manager whose capital is not its balance sheet, so a justified price-to-tangible-book of 7.36x against an actual 6.11x on $5.41 a share of tangible book is an arithmetic artifact rather than a valuation, and the actual P/TBV above the roughly 4x threshold is the standing signature of this population. The engine&#x27;s own <code>rotce_61%_suggests_asset_light_financial_p_tbv_may_be_the_wrong_model_here</code> flag fires and is correct; no <code>rotce_override</code> is supplied, because supplying one would launder the category error into a fair value. Worth recording that the usual refutations do NOT apply here, which is why the frame had to be the reason: the cost of equity is a genuine measurement (beta 0.934 at R-squared 0.403, among the soundest regressions in today&#x27;s ten, so not the failed-beta bias); <code>equity_now</code> of $443.4M against <code>equity_series[0]</code> of $438.8M is 1.01x, so no stale-tangible-book defect; and the AX numerator check passes with a legitimate explanation — <code>net_income_common_series</code> of [$265.9M, $237.4M, $202.4M] sits below <code>net_income_series</code> of [$290.3M, $259.7M, $222.3M] by roughly the non-controlling interest in Artisan Partners Holdings LP, which is the correct treatment for an Up-C rather than the sub-annual-duration corruption. ONE PROVENANCE GATE WOULD HAVE MISFIRED AND I TESTED IT RATHER THAN APPLYING IT: <code>shares_source</code> is <code>us-gaap:CommonStockSharesOutstanding (10-Q)</code>, not the <code>dei</code> cover-page fact, which the standing concept gate treats as inadmissible — but the 10-Q cover page reads 71,019,106 Class A plus 1,137,160 Class B plus 8,917,476 Class C as of 2026-10-26, which sums to exactly the 81,073,742 used, and that is also the correct fully-exchanged economic count for this Up-C rather than a single class. So the figure is right and a mechanical application of the gate would have produced a false positive, as the standing correction on prior lessons requires me to check. Finally, the 2026-09-25 8-K carrying items 1.01, 1.02 and 2.03 is a routine undrawn revolver refinancing ($150M replacing $100M) — the kind of rolling credit-facility renewal that should not count as a filing event — and APAM was selected on rotation position rather than urgency, so it cost nothing here.</p><p><em>Horizon: 12 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li>EX-99.2 to the 2026-10-27 8-K — Q3 2026 supplemental financial information, containing the net client cash flow series, revenues and operating margins (data/adhoc/APAM/2026-10-27-EX-99.2.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1517302/000151730226000129/apam-20261027.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1517302/000151730226000129/apam-20261027.htm</a> (8-K 2026-10-27, items 2.02/9.01) and its EX-99.1</li><li><a href="https://www.sec.gov/Archives/edgar/data/1517302/000151730226000133/apam-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1517302/000151730226000133/apam-20260930.htm</a> (10-Q filed 2026-10-29: cover-page share counts for all three classes)</li><li>Monthly AUM releases, read in full: EX-99.1 to the 8-Ks of 2026-09-10 (August, $183.5bn), 2026-10-09 (September, $168.7bn), 2026-11-10 (October, $167.8bn) and 2026-12-09 (November, $164.2bn, with strategy detail)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1517302/000151730226000124/apam-20260923.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1517302/000151730226000124/apam-20260923.htm</a> (8-K 2026-09-25, items 1.01/1.02/2.03 — the $150M revolving credit facility)</li><li>NOTE: the full Q3 2026 earnings release and investor presentation are published only on www.apam.com, which this runtime cannot reach; management&#x27;s commentary on the outflows was therefore not available to me.</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Financials/APAM.md'>research/Financials/APAM.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

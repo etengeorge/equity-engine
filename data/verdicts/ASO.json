@@ -1,188 +1,59 @@
 {
   "ticker": "ASO",
-  "date": "2026-09-15",
+  "date": "2026-12-11",
   "sector": "Consumer Discretionary",
   "name": "ACADEMY SPORTS AND OUTDOORS",
   "method": "fcff",
   "verdict": "no_edge",
   "conviction": "medium",
-  "final_growth": 0.01,
-  "bear_growth": -0.03,
-  "bull_growth": 0.05,
+  "final_growth": null,
+  "bear_growth": 0.0,
+  "bull_growth": 0.06,
   "rotce_override": null,
-  "horizon_months": 24,
-  "price_at_verdict": 54.25,
-  "market_implied_growth": 0.007150350443462128,
-  "cohort_pct": 50.0,
+  "horizon_months": 18,
+  "price_at_verdict": 59.400001525878906,
+  "market_implied_growth": 0.021495533854683502,
+  "cohort_pct": 44.2,
   "priced": {
-    "ok": true,
-    "method": "fcff",
-    "analyst_growth": 0.01,
-    "market_implied_growth": 0.007150350443462128,
-    "growth_delta": 0.0028496495565378723,
-    "fair_value": 54.951089381855866,
-    "price": 54.25,
-    "gap": 0.012923306577988347,
-    "fair_value_band": {
-      "low": 48.08944970098928,
-      "point": 54.951089381855866,
-      "high": 63.98720012476606
-    },
-    "fcff_base_used": 265716833.3333333,
-    "base_overridden": false,
-    "scenarios": {
-      "ok": true,
-      "wacc_point": 0.09305972172060736,
-      "wacc_steps": [
-        -0.02,
-        -0.01,
-        0.0,
-        0.01,
-        0.02
-      ],
-      "fcff_base_used": 265716833.3333333,
-      "price": 54.25,
-      "grid": [
-        {
-          "case": "bear",
-          "growth": -0.03,
-          "cells": [
-            {
-              "wacc": 0.07305972172060736,
-              "fair_value": 63.35277372018782,
-              "gap": 0.16779306396659566
-            },
-            {
-              "wacc": 0.08305972172060737,
-              "fair_value": 53.1651031234093,
-              "gap": -0.019998099107662592
-            },
-            {
-              "wacc": 0.09305972172060736,
-              "fair_value": 45.75926970480394,
-              "gap": -0.15651115751513478
-            },
-            {
-              "wacc": 0.10305972172060736,
-              "fair_value": 40.13079904099349,
-              "gap": -0.26026176882961316
-            },
-            {
-              "wacc": 0.11305972172060737,
-              "fair_value": 35.706957121129605,
-              "gap": -0.34180724200682755
-            }
-          ],
-          "fair_value_at_point_wacc": 45.75926970480394,
-          "gap_at_point_wacc": -0.15651115751513478
-        },
-        {
-          "case": "base",
-          "growth": 0.01,
-          "cells": [
-            {
-              "wacc": 0.07305972172060736,
-              "fair_value": 76.42712679349108,
-              "gap": 0.40879496393531944
-            },
-            {
-              "wacc": 0.08305972172060737,
-              "fair_value": 63.98720012476606,
-              "gap": 0.17948755990352194
-            },
-            {
-              "wacc": 0.09305972172060736,
-              "fair_value": 54.951089381855866,
-              "gap": 0.012923306577988347
-            },
-            {
-              "wacc": 0.10305972172060736,
-              "fair_value": 48.08944970098928,
-              "gap": -0.11355853085734047
-            },
-            {
-              "wacc": 0.11305972172060737,
-              "fair_value": 42.7013440723374,
-              "gap": -0.21287845027949492
-            }
-          ],
-          "fair_value_at_point_wacc": 54.951089381855866,
-          "gap_at_point_wacc": 0.012923306577988347
-        },
-        {
-          "case": "bull",
-          "growth": 0.05,
-          "cells": [
-            {
-              "wacc": 0.07305972172060736,
-              "fair_value": 91.61983864647401,
-              "gap": 0.6888449520087374
-            },
-            {
-              "wacc": 0.08305972172060737,
-              "fair_value": 76.54395106760586,
-              "gap": 0.41094840677614486
-            },
-            {
-              "wacc": 0.09305972172060736,
-              "fair_value": 65.60049495690339,
-              "gap": 0.2092257134913067
-            },
-            {
-              "wacc": 0.10305972172060736,
-              "fair_value": 57.296670628809615,
-              "gap": 0.056159827259163464
-            },
-            {
-              "wacc": 0.11305972172060737,
-              "fair_value": 50.7813420421578,
-              "gap": -0.06393839553626168
-            }
-          ],
-          "fair_value_at_point_wacc": 65.60049495690339,
-          "gap_at_point_wacc": 0.2092257134913067
-        }
-      ],
-      "summary": {
-        "bear": -0.15651115751513478,
-        "base": 0.012923306577988347,
-        "bull": 0.2092257134913067
-      },
-      "downside": -0.34180724200682755,
-      "upside": 0.6888449520087374
-    },
-    "fundamentals_source": "store",
-    "flags": []
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
   },
-  "parse_notes": [],
+  "parse_notes": [
+    "no usable final_growth"
+  ],
   "devils_advocate": {
-    "strongest_counter": "The stock is up 20.7% in five days on 2.3x volume, and my own reading says the quarter contained no incremental profit. That is an argument for RICH, not no_edge: the EPS guidance raise is arithmetic on the denominator, fiscal 2027 laps a quantified margin benefit, and comps are negative. If the market has re-rated a retailer for a buyback, the re-rating should unwind.",
-    "what_would_prove_it": "Q3 and Q4 gross margin ex-refund against the 34.8% fiscal 2025 base, and whether the unchanged $390-415M net income guide is met at the low or high end. A Q3 gross margin below ~34.5% ex-refund with comps still negative would confirm that the margin structure is deteriorating underneath.",
-    "already_visible": "The guidance table settles the profit question and it is unambiguous. Sales guidance unchanged, GAAP net income guidance unchanged at both ends, adjusted net income guidance unchanged at both ends \u2014 and the EPS raise reconciles EXACTLY to the share count: $390-415M over 64.5M diluted shares is $6.05-6.43 against the new $6.05-6.45 guide, where 66.0M gave $5.91-6.29 against the old $5.95-6.35. Not one incremental dollar of profit was guided. What I could NOT establish is that this makes the stock rich, because the reverse DCF only asks for +0.7% growth, and a retailer retiring 5% of its shares a year clears that bar on buybacks alone.",
-    "unresolved": "I could not size the gross tariff benefit. Academy discloses the NET EPS impact ($0.06, 'including reinvestments') and the $61.8M monetisation loss, but not the gross refund, so I cannot compute an ex-refund gross margin the way AEO, SIG and JILL permitted. The 100bp gross-margin guidance raise against an unchanged net income guide is the best available proxy and it is indirect."
+    "strongest_counter": "The devil's advocate won here and changed my answer, so this section is a record of being wrong rather than a formality. My first corrected pass found the sign-inverted interest expense, lifted the base from $265.7M to $320M, applied the AROC pairing rule to a company that discloses its capex split (fiscal 2026: 55% new stores, 25% corporate and IT, 20% existing stores and distribution centres), and arrived at a sustaining base near $430-460M paired with zero growth and a fair value of $69-97 \u2014 i.e. CHEAP by 16-64%. Two findings killed that. First, the $72,238 thousand tariff-claim remittance is in FINANCING activities, so Academy's own 'adjusted free cash flow' definition of operating-less-investing cash flow does not charge it; $72M of the guided $370-390M is money passing through to the claim buyer. That is the AEO pattern in a new location \u2014 the refund flatters a headline measure while the offsetting cost sits in a line most readers never reach. Second, the thirty-nine-week cash-flow strength is an accounts-payable build of $99.6M year on year against $21.8M of incremental net income, so it is supplier credit rather than earnings. Correct both and the sustaining construction collapses to roughly the same $300-330M the other two routes give, at which point the market's requirement (-1.4% to +4.5% across the WACC band) and my own +3.5% are the same number. The remaining case for cheap is the discount rate: at the engine's 8.99% the name is worth about $74 and is cheap by a quarter. I do not believe 8.99% \u2014 the beta is 0.857 on an R-squared of 0.133, and a value-exposed retailer carrying $1,387M of operating-lease liability equal to 36% of its stated enterprise value should carry something nearer 1.1-1.3, which is a 10-11% WACC and a fair value of $54-61.",
+    "what_would_prove_it": "Fiscal 2026 Q4 gross margin and income before income tax: another quarter of pre-tax profit falling on rising sales would settle that the Q3 print is structural and not a freight or mix quarter. Then the accounts-payable line in the fiscal 2026 10-K cash flow statement \u2014 if the full-year payables build is no larger than fiscal 2025's, the stretch has already reversed and my base is right; if it holds, the terms improvement is permanent and the base is $50M higher. Decisively, fiscal 2027 guidance given with the Q4 release in roughly March 2027: adjusted free cash flow guidance of $300M or better, stated without a tariff contribution, would confirm the $310M base and make the name cheap at anything under a 10% discount rate.",
+    "already_visible": "Yes, on both sides, which is why this lands at no_edge rather than a call. Against the company: income before income tax fell 6.5% in Q3 on sales up 4.4%, profit guidance was left unchanged at both ends while sales guidance rose $68M, the gross-margin guidance midpoint was trimmed, and inventory per store is up 1.5% in dollars while down 4.4% in units \u2014 cost inflation being carried into a promotional quarter. For the company: comps have genuinely inflected positive after two negative years, new stores comp positive mid-single digits, Q3 gross margin of 35.3% is above the 34.8% fiscal 2025 rate with no refund in the quarter, and the balance sheet funded a $900M debt refinancing, $252.8M of buybacks and a dividend increase out of internal cash flow. The prior pass on this name (2026-09-15) nominated 'a Q3 gross margin below ~34.5% ex-refund with comps still negative' as its bear test; that test FAILED \u2014 the margin came in at 35.3% and comps were positive \u2014 so I am recording the refutation of my own predecessor's thesis rather than carrying it forward. Its other prediction was right: it argued the +20.7% five-day re-rating should unwind, and the stock is down 15.6% over twenty-one days.",
+    "unresolved": "I could not size the gross IEEPA tariff benefit to the income statement, which is the same gap the prior pass recorded. Academy discloses the $61.8M monetisation loss and the $72.2M remittance but never the gross refund, so I cannot compute an ex-refund gross margin the way J.Jill, AEO and Signet permit, and I therefore cannot quantify exactly how much of the 85bp of guided fiscal 2026 gross-margin expansion laps in fiscal 2027. I also could not split the 25% of capex allocated to 'corporate, e-commerce and information technology programs' between maintenance and growth, which is the difference between a $280M and a $340M sustaining base. And I have no fiscal 2027 guidance at all \u2014 the company gives none until March."
   },
-  "what_changed": "Q2 fiscal 2026 (8-K/EX-99.1 and 10-Q, both 2026-09-09; quarter ended 2026-08-01), which the screen's extract does not yet contain \u2014 its balance sheet is dated 2026-05-02, a quarter stale. Net sales +3.0% to $1,647.3M, comparable sales NEGATIVE 0.4%, eCommerce +12.8%, GAAP diluted EPS $2.17 (+17.3%). Gross margin 40.4% against 36.0%, up 440bp. The company discloses the net tariff refund impact to EPS as $0.06 including reinvestments, and books a 'Loss on tariff refund monetization' of $61,759 thousand with a 'Remittance of tariff refund claims' of $(72,224) thousand \u2014 i.e. Academy SOLD its IEEPA refund claims to a third party at a discount, and that loss is already inside the GAAP result. Guidance: full-year net sales UNCHANGED at $6,230-6,355M, GAAP net income UNCHANGED at $390-415M, adjusted net income UNCHANGED at $420-445M, gross margin rate RAISED 100bp to 35.5-36.0%, adjusted free cash flow raised to $300-350M from $250-300M. The CEO flags pressure on lower-income households.",
-  "consensus_case": "At $54.25 the price requires only +0.7% FCFF growth for five years, which is a low bar and a defensible one. Academy earns $265-330M of free cash flow a year on a $3.5B enterprise value, opened 24 stores in fiscal 2025 and plans more than a dozen in the back half of 2026, and is retiring roughly 5% of its shares a year \u2014 $182.1M of buybacks in the first half alone, up 82%. Diluted share count guidance fell from 66.0M to 64.5M in one quarter. A buyer at $54 does not need comps to grow; they need Academy to hold roughly flat cash flow while the share count shrinks. Given 327 stores, a 4.4% inventory build against 4.7% sales growth, and $298M of cash against $494M of long-term debt, that is a reasonable thing to underwrite.",
-  "base_case_rationale": "Academy is a low-single-digit-growth retailer whose unit economics are flat and whose per-share compounding comes from buybacks rather than the business. Comps were -0.4% in the quarter and +1.1% year to date against a 7% larger store base, so sales per store are falling; inventory per store is down 5.6% in units and 2.3% in dollars, which is disciplined but not expansionary. The engine's $265.7M base is the mean of [$222.1M, $328.5M, $328.0M] and is slightly understated because the extract tags interest as NEGATIVE $36.2M (net interest income) and subtracts the after-tax figure rather than adding it \u2014 worth about $27M, under one point of implied growth. Against the company's own $300-350M adjusted free cash flow guide, which includes the refund cash, an ex-refund $250-300M is the honest forward number, so the engine's base is about right. I take +1% real FCFF growth: new stores roughly offsetting negative comps, with no credit for a consumer recovery.",
+  "what_changed": "Q3 fiscal 2026 (quarter ended 2026-10-31) reported 2026-12-08, three days before the screen, with the 10-Q the same day \u2014 so the extract's cash-flow window predates it. Net sales +4.4% to $1,444.7M, comparable sales +0.5%, eCommerce +12.6%, fifteen new stores opened (345 total including three since quarter end). Gross margin 35.3% against 35.7%. Income before income tax DOWN 6.5% to $87.9M; net income +3.8% to $74.3M; GAAP EPS +12.4% to $1.18. Guidance was revised: net sales raised from $6,230-6,355M to $6,330-6,390M and comps from 0-2.0% to 1.0-2.0%, but GAAP net income held at $390-415M and adjusted net income held at $420-445M \u2014 both ends unchanged \u2014 while gross margin rate was narrowed from 35.5-36.0% to 35.5-35.8% and diluted weighted-average shares cut from 64.5M to 63.9M. The $0.05 EPS raise reconciles to the share count exactly ($390-415M over 63.9M is $6.10-6.49 against the new $6.10-6.50 guide; over 64.5M it was $6.05-6.43 against the old $6.05-6.45). Capex guidance cut to $200-220M from $200-240M and adjusted free cash flow RAISED to $370-390M from $300-350M. A new $1bn four-year repurchase authorisation was approved 2026-12-03, replacing one with $186M left; 39-week repurchases were $252.8M against $99.9M. Dividend raised to $0.15. Debt was refinanced in the period ($500M of new senior notes, $400M repaid, $85.75M of term loan repaid, $9.1M of fees).",
+  "consensus_case": "At $59.40 the market is paying $3.90bn of enterprise value for a 345-store sporting-goods retailer that generates roughly $300-330M of genuine owner cash flow, i.e. about 8.5% \u2014 and asking it to grow that by between -1% and +5% a year depending on the discount rate you think a lease-heavy, high-operating-leverage value retailer deserves. The bull case the market is NOT paying for is visible: comparable sales have turned positive (+0.5% in Q3, +0.9% year to date, against -0.9% and -1.4% a year earlier), new stores are comping positive mid-single-digits, the store count went 322 to 345 in a year, and the share count is falling 6% a year with a fresh $1bn authorisation on a $3.6bn market capitalisation. The bear case the market IS paying for is equally visible and sits under the headline: Q3 income before income tax FELL 6.5% to $87.9M on sales up 4.4%, so the 12.4% EPS growth is entirely the buyback and the tax rate; sales guidance was raised $68M at the midpoint while GAAP and adjusted net income guidance were left UNCHANGED at both ends, meaning the incremental sales carry no incremental profit; and the gross-margin guidance midpoint was trimmed. A price asking for roughly zero real growth from a retailer whose pre-tax profit is going backwards on positive comps is a coherent position.",
+  "base_case_rationale": "Three independent routes converge on an owner-earnings base of roughly $280-340M, not the engine's $265.7M and not the company's $370-390M. (1) The trailing three-year mean of CFO less capex is $292.9M; the engine prints $265.7M only because `interest_expense` is recorded as NEGATIVE $36.214M, so the after-tax add-back is subtracted rather than added \u2014 the 10-Q income statement reads 'INTEREST EXPENSE, NET 8,211 / 25,254' for the quarter and thirty-nine weeks, a real expense of about $34M annualised, so the sign-corrected base is $320M. (2) The company's own guided adjusted free cash flow of $370-390M must be reduced by the $72,238 thousand 'Remittance of tariff refund claims' which sits in FINANCING activities and is therefore excluded from a measure defined as operating less investing cash flow \u2014 that is government refund money passing through Academy to the third party that bought the claims, and it is not the shareholders'. Net of it and plus the interest add-back: about $333M. (3) An earnings build \u2014 guided net income $402.5M plus D&A, equity compensation, non-cash lease expense and the $61.8M non-cash monetisation loss, less $210M of capex, less the $72.2M remittance, less a normal working-capital drag, plus the interest add-back \u2014 gives about $304M. I take $310M. I also discount the thirty-nine-week cash-flow strength: of the $122.6M year-on-year increase in operating cash flow, $99.6M is an accounts-payable build (+$271.1M against +$171.6M) and $61.8M is the non-cash monetisation add-back, against only $21.8M of incremental net income, so the cash-flow improvement is a stretch in supplier terms rather than earnings. On growth I take +3.5%: a 7% store-count increase and positive mid-single-digit new-store comps against roughly flat comparable sales and a margin that is not expanding. I differ from the naive +1.2% revenue-CAGR baseline because that measures a six-year window containing the 2021 peak of $6,773M, from which revenue is still down 10.6%, and ignores the store-opening programme now running.",
   "key_risks": [
-    "Fiscal 2027 laps roughly 100bp of tariff-driven gross margin with no offset \u2014 a dated, mechanical headwind",
-    "Comparable sales are negative against a 7% larger store base, so sales per store are declining",
-    "Management explicitly flags pressure on lower-income households, which is Academy's core customer",
-    "The five-day +20.7% move discounts an EPS raise that contains no incremental profit dollar"
+    "Q3 income before income tax fell 6.5% on sales up 4.4% \u2014 the EPS growth is the buyback and the tax rate, not the business",
+    "Sales guidance raised $68M at the midpoint while GAAP and adjusted net income guidance were left unchanged at both ends: the incremental revenue carries no incremental profit, the third consecutive quarter this pattern has appeared on this name",
+    "Fiscal 2027 laps an unquantified IEEPA tariff benefit with no offset, and management has already monetised the claims at a $61.8M loss so there is no further refund to come",
+    "$1,387M of operating-lease liability equals 36% of the stated enterprise value and sits outside it; on a levered read the required growth is 4-10% rather than roughly zero",
+    "The thirty-nine-week cash-flow strength is a $99.6M accounts-payable stretch against $21.8M of incremental net income, and supplier terms do not improve twice",
+    "Beta of 0.857 at R-squared 0.133 gives an 8.99% WACC for a value-exposed, lease-heavy retailer; the verdict is fair at 10-11% and cheap at 9%, and the schema cannot carry the correction"
   ],
   "watch_for": [
-    "Q3 gross margin ex-refund against the 34.8% fiscal 2025 rate",
-    "Whether GAAP net income lands at the low or high end of the unchanged $390-415M guide",
-    "Comp trend turning positive, or the buyback pace slowing below ~5% of shares a year",
-    "Disclosure of the gross IEEPA refund amount in the 10-K"
+    "Q4 fiscal 2026 income before income tax against sales growth \u2014 a second quarter of pre-tax profit falling on rising sales confirms the margin structure is deteriorating",
+    "The full-year accounts-payable movement in the fiscal 2026 10-K cash flow statement against fiscal 2025's: if the build does not repeat, the $310M base is right",
+    "Fiscal 2027 adjusted free cash flow guidance stated without a tariff contribution \u2014 $300M or better confirms the base and makes the name cheap below a 10% discount rate",
+    "Whether GAAP net income lands at the low or high end of the unchanged $390-415M guide (nine months is $264.9M, so Q4 is $125-150M against $133.9M last year)",
+    "Execution pace on the new $1bn authorisation against $252.8M bought over thirty-nine weeks, and whether the 6%-a-year share-count reduction holds"
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000102/aso-20260801.htm",
-    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000100/aso-20260909.htm",
-    "https://www.fool.com/earnings/call-transcripts/2026/09/10/academy-sports-aso-q2-2027-earnings-call-transcript/",
-    "https://finance.yahoo.com/markets/stocks/articles/academy-sports-aso-turns-tariff-105619595.html"
+    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm (EX-99.1 to the 2026-12-08 8-K: Q3 FY2026 results and revised fiscal 2026 guidance) \u2014 read in full via adhoc-fetch",
+    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000162/aso-20261031.htm (10-Q filed 2026-12-08: cash flow statement, capex split table, interest expense, non-GAAP reconciliations)",
+    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/q32026earningspresentati.htm (EX-99.2, Q3 2026 earnings presentation)",
+    "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000149/aso-20260801.htm (10-Q for the quarter ended 2026-08-01, for the Q2 tariff-monetisation detail)",
+    "research/Consumer Discretionary/ASO.md \u2014 this engine's prior pass on the name (2026-09-15) and its two nominated tests",
+    "Company news feed in the brief: 12 items to 2026-12-10 including the Q3 earnings call coverage"
   ],
   "flags": [
-    "operating_leases_37%_of_EV_kept_as_opex_not_debt_capitalizing_them_would_materially_change_this"
+    "operating_leases_36%_of_EV_kept_as_opex_not_debt_capitalizing_them_would_materially_change_this"
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "ticker": "UNFI",
+  "date": "2026-12-11",
+  "sector": "Consumer Staples",
+  "name": "UNITED NATURAL FOODS INC",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "low",
+  "final_growth": null,
+  "bear_growth": -0.04,
+  "bull_growth": 0.06,
+  "rotce_override": null,
+  "horizon_months": 18,
+  "price_at_verdict": 56.279998779296875,
+  "market_implied_growth": 0.06669773798505696,
+  "cohort_pct": 39.4,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The correction here runs toward CHEAP \u2014 the base is 30% too low, which takes the market's requirement from +6.7% down to roughly zero \u2014 so the devil's advocate has to argue that my corrected base is too generous, and it has two good arguments. First, the fiscal 2027 free-cash-flow guidance of $275-325M is heavily back-loaded and Q1 was an OUTFLOW of $58M, slightly worse than last year's $54M despite adjusted EBITDA being 7.8% higher, because capex more than doubled to $38M. Fiscal 2027 capital and cloud expenditure is guided at about $300M against $217M actual last year, and if that step-up persists beyond the guided year while EBITDA does not follow, the $300M of free cash flow is a one-year figure rather than a run rate. Second, and more fundamental, this is a 2.4% EBITDA-margin business, which is why the mechanical noise test bites: at plus or minus 15% on my $356M base the fair value runs from $44.66 to $69.27 against a $56.28 price, i.e. the sign flips comfortably inside the band, and a 15% error on the cash flow of a distributor earning a hundred basis points of operating margin is not a stretch \u2014 it is one bad quarter of procurement gains. Per the standing prior, a gap that flips sign inside the plus-or-minus-15% band is noise and conviction is capped. Against that, I should say plainly what makes this name better than most on this engine: the two discount-rate errors genuinely OFFSET rather than compounding. Beta of 0.520 at R-squared 0.043 is barely above the gate and understates the cost of equity, while the synthetic after-tax cost of debt of about 10.8% (roughly 14.4% pre-tax) is double the ~7.0% UNFI actually pays. Rebuilding with a defensible 1.0-1.3 beta AND the actual cost of debt gives 8.80% to 9.94% against the engine's 8.74% \u2014 so for once the WACC is usable, and the answer does not hinge on it.",
+    "what_would_prove_it": "Fiscal 2027 free cash flow against the $275-325M guide, and specifically whether the H2 recovery arrives \u2014 one more quarter of outflow at the Q1 rate would make the full-year figure unreachable and void my base. The cheaper intermediate test is Q2: management has committed to 'a return to positive sales growth in the second quarter of fiscal 2027', which is a dated, checkable claim. And the capex line in fiscal 2028 guidance: if capital and cloud expenditure stays near $300M rather than reverting toward the $217M of fiscal 2026, then the sustainable free cash flow is $80M lower than I have assumed and the name is modestly expensive.",
+    "already_visible": "Mixed, which is what puts this at no_edge. For the company: the margin programme is showing up in the numbers rather than in the commentary \u2014 gross rate up 20bp, operating expense rate down 10bp, operating expenses down 1.4% in absolute dollars, adjusted EBITDA up 7.8% on sales DOWN 0.8%, and net leverage down to 2.1x. That is operating improvement on a shrinking top line, which is the harder way to do it. Against the company: two of three segments are contracting at 6%-plus, procurement gains are explicitly lower, Q1 free cash flow deteriorated year on year despite the EBITDA gain, and the stock has already risen 63% in twelve months. One trap avoided: the DILUTED share count rose from 60.7M to 63.4M, which looks like heavy dilution and is mostly the prior-year quarter having been a loss, so no dilutive securities counted in it \u2014 the standing rule to run the stock-compensation test on BASIC shares is what keeps that from being misread, and on basic shares the count is roughly flat.",
+    "unresolved": "I could not establish fiscal 2026 actual adjusted EBITDA from the documents I read, so I could not state the fiscal 2027 guided growth rate precisely \u2014 only that Q1 grew 7.8%. I could not split the ~$300M of 'capital and cloud implementation expenditures' between maintenance and the automation and systems programme, which is the difference between a $356M and a $420M sustainable base and therefore between fair and cheap. And I could not determine how much of the 2.4% EBITDA margin depends on procurement gains, a line the company names as a swing factor in both directions without sizing it."
+  },
+  "what_changed": "Q1 fiscal 2027 (thirteen weeks ended 2026-10-31) reported 2026-12-08, three days before the screen and the cause of the +14.9% five-day move. Net sales DOWN 0.8% to $7,777M, but with about 300bp of adverse impact from deliberate optimisation actions (150bp) and the unwind of short-term project work in Natural (150bp), so underlying sales were up low single digits. Net income $52M against a $(4)M loss; adjusted EBITDA $180M, up 7.8%; adjusted EPS $0.81, up 44.6%. Gross profit rate 13.6% against 13.4%, helped by network optimisation and customer mix and offset by lower procurement gains; operating expenses down 1.4% in dollars and about 10bp in rate despite higher fuel. Interest expense, net fell to $27M from $34M. Net leverage reduced to 2.1x. 276,539 shares repurchased for about $12.5M. Operating cash flow was NEGATIVE $20M with capex of $38M (against $16M), so free cash flow was an outflow of $58M against $54M a year earlier. Fiscal 2027 outlook REAFFIRMED in full: net sales $31.2-31.8bn, net income $105-145M, adjusted EPS $3.00-3.50, adjusted EBITDA $730-780M, capital and cloud implementation expenditure about $300M, and free cash flow $275-325M. Management expects a return to positive sales growth in Q2. Operationally: Lean 2.0 launched at Sarasota, automation completed at Joliet, cloud warehouse management now at eleven sites.",
+  "consensus_case": "At $56.28 the market is paying $4.89bn of enterprise value for a $31bn-revenue natural and conventional grocery distributor earning a 2.4% adjusted EBITDA margin, and \u2014 once the cash-flow base is corrected \u2014 asking it for roughly zero to +4% real cash-flow growth. That is close to exactly what the company guides. The reason the market will not pay more is the business model: a 13.6% gross margin and a 12.6% operating-expense ratio leave about 100bp of operating margin, so a 50bp swing in either line moves cash flow by a third, and two of three segments are shrinking (Conventional -6.6%, Retail -6.3%, against Natural +4.1%). Fiscal 2027 capital and cloud expenditure is guided at about $300M against $217M last year, a 38% step-up that the free-cash-flow guidance of $275-325M already absorbs. The stock is up 63% over twelve months and 27% over three, so the re-rating that the margin programme earns has substantially happened. Paying 6.3x guided adjusted EBITDA for a distributor executing well but growing its top line by nothing is a defensible position, not a mistake.",
+  "base_case_rationale": "The engine's $264.7M base is roughly 30% too LOW and this is the rarer direction of the standing guidance test. It is built as mean(CFO less capex) of $156.7M \u2014 a three-year window containing fiscal 2024's NEGATIVE $92M, a year with $345M of capex \u2014 plus $108M of after-tax interest. Against that, the company's own reaffirmed fiscal 2027 free cash flow guidance is $275-325M, and I can validate the seasonal shape rather than taking it on trust: Q1 free cash flow was an outflow of $58M this year against an outflow of $54M last year, and fiscal 2026 still delivered $323M of CFO less capex, so a back-loaded $300M is consistent with the prior year's actual pattern. The interest add-back needs correcting the other way: the extract carries $144M, an implied 9.3% on $1,548M of debt, while Q1 interest expense net was $27M \u2014 about $108M annualised, or roughly 7.0%, which is the rate a 2.1x-levered distributor should pay. So the honest engine-convention base is $300M plus about $81M of after-tax interest, or $381M. I then apply the stock-compensation test on BASIC shares as the standing rule requires: 60.2M against 60.7M, down only 0.8%, against roughly $61M of annual stock compensation and about $50M a year of repurchases \u2014 so the compensation is only partly paid for, and the cash cost of holding the count flat is about $25M. That gives $356M, which is the base I use. On growth I take +2%: net sales guided $31.2-31.8bn against $31.15bn is +0.2% to +2.1%, the margin programme is real and measurable (gross rate +20bp, opex rate -10bp, adjusted EBITDA +7.8% on falling sales), but a distributor at a 2.4% EBITDA margin with two of three segments shrinking does not compound much above inflation. I differ from the naive +2.9% revenue-CAGR baseline only slightly, and for a different reason: revenue DECLINED in the newest year ($31,152M against $31,784M), so the CAGR is already flattered by the older observations.",
+  "key_risks": [
+    "A 2.4% adjusted EBITDA margin on $31bn of revenue means a 30bp gross-margin give-back removes roughly a third of free cash flow \u2014 the reason the valuation is noise rather than signal at this precision",
+    "Two of three segments are contracting: Conventional -6.6% and Retail -6.3% against Natural +4.1%",
+    "Procurement gains were explicitly LOWER in the quarter and the company does not size them, so a material swing factor in the gross margin is unobservable",
+    "Fiscal 2027 capital and cloud expenditure guided at about $300M against $217M actual, a 38% step-up; if it persists the sustainable base is roughly $80M lower than I assume",
+    "Q1 free cash flow was an outflow of $58M, worse than last year's $54M despite adjusted EBITDA up 7.8%, so the $275-325M full-year guide is entirely back-loaded",
+    "The stock is up 63.3% over twelve months and 26.6% over three; the margin programme is substantially in the price"
+  ],
+  "watch_for": [
+    "Q2 fiscal 2027 net sales against management's explicit commitment to 'a return to positive sales growth in the second quarter'",
+    "H2 free cash flow against the $275-325M full-year guide \u2014 a second quarter of outflow makes it unreachable",
+    "Fiscal 2028 capital and cloud expenditure guidance: a reversion toward $217M would add roughly $80M to the sustainable base and make the name cheap",
+    "Conventional and Retail segment sales: continued 6%-plus declines would turn the deliberate optimisation shrinkage into a genuine one",
+    "Any disclosure sizing procurement gains, and the gross margin rate against the 13.6% achieved this quarter"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000104/unfi1q27-earningsrelease.htm (EX-99.1 to the 2026-12-08 8-K: Q1 fiscal 2027 results and reaffirmed fiscal 2027 outlook) \u2014 read in full via adhoc-fetch",
+    "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000106/unfi-20261031.htm (10-Q filed 2026-12-08: EPS share table, interest expense, segment detail)",
+    "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000080/unfi-20260801.htm (10-K for fiscal 2026, filed 2026-09-14, for the prior-year cash-flow and capex comparison)",
+    "EX-99.1 to the 2026-09-08 8-K \u2014 fiscal 2026 results and the original fiscal 2027 outlook (data/adhoc/UNFI/2026-09-08-EX-99.1.txt)",
+    "Company news feed and the Consumer Staples sector feed in the brief"
+  ],
+  "flags": [
+    "negative_fcf_year_in_window",
+    "lumpy_fcff_spread_2.6x_of_mean",
+    "stock_comp_is_30%_of_fcff_reported_cash_flow_treats_it_as_free",
+    "operating_leases_26%_of_EV_kept_as_opex_not_debt_capitalizing_them_would_materially_change_this"
+  ]
+}

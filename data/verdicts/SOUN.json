@@ -1,0 +1,63 @@
+{
+  "ticker": "SOUN",
+  "date": "2026-12-11",
+  "sector": "Information Technology",
+  "name": "SOUNDHOUND AI CLASS A",
+  "method": "fcff",
+  "verdict": "no_model",
+  "conviction": "high",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 12,
+  "price_at_verdict": 2.640000104904175,
+  "market_implied_growth": null,
+  "cohort_pct": null,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The strongest counter to refusing is that the multiples table is the engine's designed fallback for exactly this kind of company \u2014 negative cash flow, real revenue, a sector cohort to price against \u2014 and that refusing wastes the one tool built for the case. The reply is that the fallback divides by the broken number: every EV row and the p_tbv row all use the same 2.49x-understated share count, so they are one error repeated three times rather than three ratios agreeing, which is the MXL warning in its clearest form. And the correction does not merely widen the uncertainty, it INVERTS the conclusion. The brief reports its own ev_sales at 1.9x against a cohort median of 2.6x and blends to $3.42 for a '+29.5%' discount. At the true $1.08bn enterprise value against the company's own 2026 revenue guidance of $255M, EV/sales is about 4.2x \u2014 a 63% PREMIUM to that median \u2014 and price to tangible book is about 5.9x ($1.29bn over $219.9M of tangible common equity) against a cohort median of 3.4x, a 72% premium. So the honest directional statement is the opposite of the brief's, and per the standing discipline I record that in the risks rather than smuggling it back in as a fair value: refusing is not a judgment that the name is cheap, and here the corrected comparables say it is expensive.",
+    "what_would_prove_it": "Whether the $80M of cost actions scheduled to take effect before 1 January 2027 actually show up in Q1 and Q2 2027 operating expenses, and whether adjusted EBITDA narrows monotonically toward the guided H2 2027 breakeven. The cash balance is the cheaper and harder test: $207.6M at 2026-09-30 against a $(20.7)M quarterly adjusted EBITDA loss before integration and exit costs. Two more quarters of cash declining at the nine-month rate (from $248.5M to $207.6M) with no narrowing of the loss would force the equity financing the 10-Q names, and the share count shows what that does to a holder.",
+    "already_visible": "The disqualifying evidence is visible and verified directly against the filing: the 10-Q cover page gives both classes and the engine's figure matches neither. Two further things are visible and cut against the bull. The adjusted EBITDA loss WIDENED 42% year on year in the quarter the company calls a milestone, and the revenue quality initiative means management is deliberately removing revenue \u2014 'exiting non-core, dilutive business lines' and shifting licences to hosted structures \u2014 so the 2027 revenue guidance of $350-400M against a 2026 base of $250-260M is partly recapturing ground it is choosing to give up. One check PASSED and is worth recording as a negative result: I tested for the standing `short_term_investments` defect, where a biotech-style treasury held in non-current available-for-sale paper is invisible to enterprise value. It does not apply here \u2014 the balance sheet reads 'Investments 5,000' against 'Cash and cash equivalents $207,579', so the extract's zero is very nearly right and the treasury really is just cash.",
+    "unresolved": "I could not determine the number of shares issued as LivePerson consideration, because the 10-Q discusses several separate share-issuance arrangements (3,809,520 and 2,149,530 shares to selling shareholders, 16,822,429 based on accrual, 8,126,674 to Amelia's selling shareholders, 1,179,514 withheld as security) and I could not reconcile them into a single acquisition consideration figure from the documents I read. That matters only for attributing the 2.49x error between the de-SPAC gap and the acquisition, not for the conclusion. I also could not form a view on whether the $120M of cost synergies is achievable, since no pro-forma combined cost base is disclosed, and I could not independently verify the 2027 revenue guidance against any bottom-up segment disclosure."
+  },
+  "what_changed": "The LivePerson acquisition COMPLETED on 2026-09-04 under 8-K items 1.01, 2.01, 3.02, 5.02, 7.01 and 8.01 \u2014 note the item 3.02, an unregistered equity issuance, and two earlier Rule 425 merger-communication 8-Ks (2026-07-24 and 2026-09-02, filenames `ea0299116-8k425_sound.htm` and `ea0304366-8k425_sound.htm`). SoundHound retired all but a negligible portion of LivePerson's debt at closing. Q3 2026 (reported 2026-11-05, 8-K items 2.02, 2.05 and 9.01 \u2014 item 2.05 is a costs-of-exit charge): record revenue of $62.4M, up 48.5%, with adjusted EBITDA of $(20.7)M against $(14.5)M. Guidance given for the first time on a combined basis: 2026 revenue $250-260M, 2027 revenue $350-400M, $120M of annualised cost synergies with $80M-plus of actions before 2027-01-01, and sustained positive adjusted EBITDA within H2 2027. Management is deliberately shrinking reported revenue quality-of-earnings \u2014 'shifting upfront license deals to hosted structures and exiting non-core, dilutive business lines'. An item 5.02 officer change followed on 2026-11-13. The 10-Q carries going-concern-adjacent language: the company expects to fund operations for at least twelve months but 'may seek funding through additional debt or equity financing arrangements, implement incremental expense reduction measures or a combination thereof'.",
+  "consensus_case": "Every per-share and enterprise-value figure on this brief is wrong by a factor of 2.5, so the market's actual position has to be reconstructed before it can be steelmanned. The 10-Q cover page reads 455,858,001 Class A plus 32,535,408 Class B shares as of 2026-11-05, i.e. 488,393,409 \u2014 against the 196,503,710 the engine used. At $2.64 the real market capitalisation is $1.29bn, not $518.8M, and the real enterprise value about $1.08bn against cash of $207.6M and $3.8M of debt. On that basis the market is paying roughly 4.2x the company's own 2026 revenue guidance of $250-260M and 2.9x the 2027 guidance of $350-400M for a business that lost $(20.7)M of adjusted EBITDA in the quarter \u2014 a loss 42% WIDER than the $(14.5)M a year earlier \u2014 and whose cash fell from $248.5M to $207.6M over nine months. The case for that price is the 2027 promise: $120M of identified annualised cost synergies with over $80M of actions taking effect before 1 January 2027, a shift from upfront licensing to hosted recurring revenue, and management's guidance to sustained positive adjusted EBITDA within the second half of 2027 'even at the lower end of its revenue guidance'. Buy that and you are paying about 2.9x forward sales for 45%-plus revenue growth and a dated path to breakeven; the stock is down 78.6% over a year because the market has been repeatedly disappointed by exactly this kind of promise.",
+  "base_case_rationale": "No base case is supplied because no input on this brief survives. The share count is the disqualifying defect and it fails two independent gates at once. `shares_source` is `us-gaap:CommonStockSharesOutstanding (10-Q)` \u2014 a balance-sheet line, not the `dei:EntityCommonStockSharesOutstanding` cover-page fact \u2014 so it fails the concept gate; and `shares_asof` is 2022-04-26, the month of the de-SPAC that brought SoundHound public, so it is 1,690 days stale and fails the age gate as well. The figure used, 196,503,710, is neither class and predates roughly 290 million shares of subsequent issuance including the LivePerson consideration. Market capitalisation is therefore understated 2.49x and enterprise value about 3.4x, which disqualifies the multiples table wholesale. Separately the discounted-cash-flow path is closed on its own terms: `cfo_series` is [-$98.2M, -$108.9M, -$68.3M], every year negative, adjusted EBITDA is a widening loss, and `nonpositive_normalized_fcff` fired correctly. A company burning cash cannot be valued by a free FCFF model and a company whose share count is wrong by 2.5x cannot be valued by comparables either. no_model, no number.",
+  "key_risks": [
+    "Corrected for the true 488,393,409 shares, the comparables read INVERTS: about 4.2x the company's own 2026 revenue guidance against a cohort median of 2.6x, and about 5.9x tangible book against a median of 3.4x \u2014 a premium, not the brief's +29.5% discount",
+    "Adjusted EBITDA loss WIDENED 42% year on year to $(20.7)M in the quarter management describes as a milestone",
+    "$207.6M of cash, down from $248.5M over nine months, against a quarterly adjusted EBITDA loss of $(20.7)M before integration and exit costs \u2014 roughly two years of runway, and the 10-Q names additional equity financing as a possible source",
+    "The entire 2027 case rests on $120M of identified cost synergies and a licensing-to-hosted revenue transition, both management assertions with no disclosed pro-forma cost base to check them against",
+    "Management is deliberately exiting revenue it calls 'non-core, dilutive', so reported growth and underlying growth are diverging in a way no outside measure separates"
+  ],
+  "watch_for": [
+    "Q4 2026 and Q1 2027 operating expenses against the $80M of cost actions scheduled to take effect before 2027-01-01",
+    "The cash balance: two more quarters of decline at the nine-month rate without the adjusted EBITDA loss narrowing forces a raise",
+    "Any registered offering, ATM programme or item 3.02 8-K \u2014 this company has issued roughly 290 million shares since the count the engine is using",
+    "Whether adjusted EBITDA narrows monotonically toward the guided sustained-positive H2 2027, and whether that guidance is reaffirmed with Q4 results",
+    "2026 revenue against the $250-260M guide, which is the first combined-basis number the company has given"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1840856/000184085626000028/soun-20260930.htm (10-Q filed 2026-11-09: cover-page share counts for both classes, balance sheet, going-concern discussion) \u2014 read in full via adhoc-fetch",
+    "EX-99.1 to the 2026-11-05 8-K \u2014 Q3 2026 results, 2026 and 2027 revenue guidance, $120M synergy target, H2 2027 adjusted EBITDA breakeven guidance (data/adhoc/SOUN/2026-11-05-EX-99.1.txt)",
+    "EX-99.2 to the 2026-11-05 8-K \u2014 financial supplement (data/adhoc/SOUN/2026-11-05-EX-99.2.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1840856/000121390026097712/ea0304691-8k_sound.htm (8-K 2026-09-04, items 1.01/2.01/3.02/5.02/7.01/8.01/9.01 \u2014 LivePerson completion) and its EX-99.1",
+    "https://www.sec.gov/Archives/edgar/data/1840856/000121390026096796/ea0304366-8k425_sound.htm (Rule 425 merger communication, 2026-09-02)",
+    "Company news feed in the brief: 34 items held, 18 read, newest 2026-12-11"
+  ],
+  "flags": [
+    "share_count_1690d_stale_market_cap_unreliable",
+    "interest_expense_implies_464%_on_reported_debt_debt_likely_understated",
+    "speculative_cost_of_debt_but_only_1%_debt_weight",
+    "negative_fcf_year_in_window",
+    "nonpositive_normalized_fcff",
+    "negative_ebitda_valued_on_revenue_or_gross_profit_only"
+  ]
+}

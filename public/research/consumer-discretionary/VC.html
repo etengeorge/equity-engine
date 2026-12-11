@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>VC — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Consumer Discretionary / VC</p><h1>VC <span style='color:var(--faint);font-weight:400'>VISTEON</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$87.95</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-11</b></div></div><div class='prose'><h1>VC — VISTEON</h1><p><em>Consumer Discretionary · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-11 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $87.95</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $87.95 the market is paying $2.12bn of enterprise value — $2.17bn of equity plus $330M of debt and $84M of minority interest less $464M of cash — for a Tier-1 automotive cockpit-electronics supplier generating roughly $255M of normalised owner cash flow, and asking it to SHRINK that by between 2% and 13% a year depending on the discount rate. The case for pricing decline is specific and current. Nine-month adjusted EBITDA fell $116M to $266M, and only $77M of that is the two distinct warranty matters: foreign currency took $19M, net engineering costs $11M, and material cost inflation the balance, so ex-warranty EBITDA is down about 7% on roughly flat volumes. Annual customer price reductions are a structural feature management names explicitly. Nine-month adjusted free cash flow was an OUTFLOW of $4M. Revenue has declined three years running ($3,954M to $3,866M to $3,768M) and the fiscal 2026 guide of $3.80-3.85bn only returns it to the 2024 level. And the fiscal 2026 revision is the shape that should make any buyer cautious: sales guidance RAISED while adjusted EBITDA was LOWERED to $370-410M and adjusted free cash flow LOWERED to $90-130M. Against all that, Chinese OEMs are increasingly in-sourcing cockpit electronics, which is the structural question behind the multiple.</p><p><strong>What changed.</strong> Q3 2026 reported 2026-10-22. Sales $970M, up 6%, with growth-over-market of 10% against customer vehicle production DOWN 5% — genuine content and share gain. Net income attributable to Visteon of just $5M ($0.19 diluted) and adjusted EBITDA of $46M including $77M of exceptional warranty charges relating to &#x27;two distinct warranty matters&#x27;; the 10-Q adds that nine-month warranty expense was $117M in total and that up to $20M of ADDITIONAL charges is &#x27;reasonably possible&#x27; on one matter. Nine months: operating cash flow $81M, capex $103M, adjusted free cash flow an outflow of $(4)M. Net cash $136M. Guidance revised in opposite directions — sales raised to $3.80-3.85bn, adjusted EBITDA lowered to $370-410M, adjusted free cash flow lowered to $90-130M, the EBITDA cut attributed to the warranty charges &#x27;as well as cost pressures&#x27; and the cash-flow cut to a year-to-date inventory build. A $200M accelerated share repurchase was completed in the quarter at an average of $100.17 a share, retiring 1,996,589 shares — against today&#x27;s $87.95. New business wins of $0.9bn and 21 product launches including an industry-first High Performance Compute system with Chery. Two governance items since: CFO Jerome Rouquet departed effective 2026-11-30 for Goodyear (announced 2026-10-27, 8-K item 5.02), and on 2026-12-02 Magnetar Financial, one of the largest holders, sent a public letter and presentation to the board pressing for larger buybacks, higher leverage, fresh leadership and a new strategic planning committee. Morgan Stanley upgraded the stock to Overweight on 2026-12-04.</p><p><strong>Base case.</strong> I accept the engine&#x27;s $255.1M base after checking it three ways, which is unusual on this engine. The trailing mean of CFO less capex is $245.3M and the add-back is only 3.8% of the base, so no SABR condition. Built forward from the company&#x27;s own guidance it reconciles: fiscal 2026 adjusted EBITDA of $370-410M plus the $77M of warranty charges is about $467M ex-warranty, less roughly $145M of capex and $70M of cash taxes and some minority-interest leakage gives about $245-255M. The company&#x27;s own guided adjusted free cash flow of $90-130M is far lower, but that figure carries the warranty cash and an inventory build, so it is a depressed year rather than the run rate. On growth I take -1%. Visteon is winning content faster than its end market shrinks — growth-over-market of 10% against customer production down 5%, $0.9bn of quarterly business wins against $3.8bn of annual sales, and a genuinely new higher-content category in High Performance Compute alongside India and two-wheelers — but that is being handed back through annual customer price reductions, material cost inflation and currency, which is why ex-warranty EBITDA is down 7% in a year of flat volumes. Flat-to-slightly-declining real cash flow is my honest read. I differ sharply from the naive +8.1% revenue-CAGR baseline, and that difference is the whole of the reported +151.4% gap: the baseline is measured from 2021&#x27;s $2,773M and 2020&#x27;s $2,548M, the semiconductor-shortage trough, while revenue PEAKED at $3,954M in 2023 and is below it today. A CAGR measured off a trough is not a growth rate.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: I had this name at CHEAP and the red team took it off, on the engine&#x27;s own mechanical rule rather than on a judgment. My corrected work says the market requires -12.7% growth at the engine&#x27;s 8.23% WACC, -7.6% at a beta of 1.1, -4.0% at 1.4 and -1.8% at 1.6, against my own -1%; at my base case the fair value runs $91 to $117 across betas of 1.1 to 1.6, every cell above the $87.95 price, and the failed-beta correction therefore does NOT invert this name — which is rare and is the strongest single point in its favour. But the standing prior says a reverse-DCF gap that flips sign inside the plus-or-minus-15% FCFF band is noise and conviction is capped, and this one does: at a base of $217M (15% below) and my -1% growth at a beta of 1.4 the fair value is about $85, below the price, while at $293M it is about $115. Since my base rests on an ex-warranty EBITDA estimate for a year in which the company itself cut EBITDA guidance and flagged up to $20M of further warranty exposure, a 15% error in either direction is well within what I can actually defend. The business case for the bear is also stronger than the share-gain headline suggests: nine-month adjusted free cash flow of NEGATIVE $4M against a full-year guide of $90-130M means the entire year&#x27;s cash generation has to arrive in the fourth quarter, and that is a cash-conversion break inside a year when sales guidance was being raised — the same pattern that has been a reliable warning on other names in this engine&#x27;s record.</li><li>What would prove it: Q4 2026 adjusted free cash flow against the implied $94-134M. That single number settles whether the nine-month outflow is the seasonal inventory build management says it is or a genuine break, and it decides whether the $255M base is real. Then fiscal 2027 guidance in February 2027: an adjusted EBITDA guide at or above $470M would confirm that the warranty and currency drags were transitory and the ex-warranty margin structure is intact, at which point -1% is too conservative and the name is cheap at any defensible discount rate. A guide below $440M would confirm the erosion is structural. Separately, whether the additional $20M of warranty charges the 10-Q calls &#x27;reasonably possible&#x27; is taken.</li><li>Already visible today: Partly, and it cuts both ways, which is why this is no_edge. For the bull, the share gain is measured and real: 10% growth-over-market against customer production down 5% is not a projection, and $0.9bn of quarterly new business against $3.8bn of annual sales is a healthy book. The BOX stock-compensation test also passes decisively in the company&#x27;s favour and I ran it on BASIC shares as the standing rule requires: basic weighted-average shares were 25.4M against 27.3M in the quarter (-7.0%) and 26.2M against 27.2M for nine months (-3.7%), so roughly $45M a year of stock compensation is more than paid for and treating it as free is defensible — expensing it would take the fair value at a 1.4 beta to about $84, below the price, so this test matters. For the bear, the margin deterioration is already broader than the warranty: strip the $77M and nine-month adjusted EBITDA is still down about 7%, with currency, engineering and material inflation each named and negative. And management&#x27;s own capital allocation bought 1,996,589 shares at $100.17 against $87.95 today, a 12% loss on $200M — a recent repurchase struck above the current price is a free read on what the market thinks of the growth being funded.</li><li>Left unresolved: I could not read Magnetar&#x27;s letter or presentation; I have only the headline and summary from the news feed, so I cannot assess the specific capital-structure proposals or how much of the underperformance case rests on things management can actually change. I could not split the fiscal 2026 adjusted-EBITDA guidance cut between the warranty charges and the &#x27;cost pressures&#x27; management cites alongside them, which is the difference between a transitory and a structural margin read. I could not establish the scale of the Chinese in-sourcing risk from any free source — it is the central structural question for this business and I am relying on general industry knowledge rather than a disclosure. And I have no fiscal 2027 guidance, which is the observable that would settle the name.</li></ul><p><strong>Key risks.</strong> Nine-month adjusted free cash flow was an OUTFLOW of $4M against a full-year guide of $90-130M, so the entire year&#x27;s cash generation must arrive in Q4; Ex-warranty nine-month adjusted EBITDA is still down about 7% on flat volumes, with currency, engineering and material cost inflation all named and negative — the deterioration is broader than the one-off charge; Fiscal 2026 guidance raised sales while cutting adjusted EBITDA and adjusted free cash flow: the incremental revenue carries no incremental profit; Up to $20M of additional warranty charges is &#x27;reasonably possible&#x27; on one of the two matters, per the 10-Q; Annual customer price reductions are structural in Tier-1 auto supply, and Chinese OEMs increasingly in-source cockpit electronics — the central question behind the multiple and one I could not source; Beta of 0.714 at R-squared 0.145 sits exactly at the threshold where this engine&#x27;s record says to distrust a positive gap; the required growth moves 11 points across the defensible beta range and the schema has no discount-rate field <strong>Watch for.</strong> Q4 2026 adjusted free cash flow against the implied $94-134M — the single number that validates or voids the $255M base; Fiscal 2027 adjusted EBITDA guidance in February 2027: above ~$470M confirms the ex-warranty margin structure, below ~$440M confirms structural erosion; Whether the additional $20M of warranty charges is taken, and whether further &#x27;distinct warranty matters&#x27; appear; The outcome of the Magnetar campaign — a leveraged buyback against $136M of net cash on a 24.7M share count would be materially accretive; CFO appointment following Jerome Rouquet&#x27;s 2026-11-30 departure, and any change in the capital-allocation framework; Growth-over-market holding near 10% as the High Performance Compute and India programmes ramp</p><p><strong>Data quality.</strong> No flags were raised and, unusually for this engine, I could not find a material defect: I ran the standing checks and they pass. Share count 24,707,936 from the <code>dei</code> cover-page concept dated 2026-10-15, current and single-class. Balance sheet 2026-09-30 10-Q. <code>capex_series</code> all positive [$142M, $127M, $99M] with a D&amp;A-to-capex ratio of 0.77x, so no missing rental, fleet or capitalised-software family. <code>ebit</code> of $338M is 9.0% of revenue, far clear of the 1%-of-revenue missing-concept threshold. <code>interest_expense</code> of $13M on $330M of debt is an implied 3.9% — low-looking, but it is a NET figure against $466M of cash earning interest, consistent with the amended April 2026 Credit Agreement ($300M Term Loan A plus a $400M revolver maturing 2031), and the add-back is only 3.8% of the base so it cannot move the answer. Minority interest of $84M IS correctly included in enterprise value. No item 2.01, no item 3.02, no underwriting agreement and no form 425 or Rule 425 communication; the item 1.01 on the 2026-07-23 8-K is the accelerated share repurchase agreement, which I verified in the 10-Q rather than assuming it was a merger. <code>equity_now</code> of $1,413M against <code>equity_series[0]</code> of $1,568M is 0.90x — equity FELL, from the $200M repurchase, so the CECO transaction detector correctly stays silent. One small oddity recorded without weight: <code>goodwill_series</code> reads [0, 0, $47M] against a current $29M, which is a tagging or reclassification artifact rather than a transaction, and is immaterial at 1.4% of equity. THE ONE SOFT INPUT IS THE DISCOUNT RATE, and it is decisive: the required growth runs from -12.7% at the engine&#x27;s 8.23% to -1.8% at a beta of 1.6, which is an eleven-point swing on an input the schema cannot carry. NO FAIR VALUE IS RECORDED. My -1% growth priced through the engine&#x27;s 8.23% WACC would print about $150 and a +71% gap, which is far above my own honest central estimate of $91-117 at a defensible 11-12.5% — and because the error runs in the SAME direction as any positive view, recording it would EXAGGERATE rather than conservatively bound the call. Per the standing rule a number is admissible only when the uncorrectable error runs against the verdict, so it is withheld.</p><p><em>Horizon: 18 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1111335/000111133526000054/visteonq32026pr.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1111335/000111133526000054/visteonq32026pr.htm</a> (EX-99.1 to the 2026-10-22 8-K: Q3 2026 results and revised fiscal 2026 guidance) — read in full via adhoc-fetch</li><li><a href="https://www.sec.gov/Archives/edgar/data/1111335/000111133526000055/vc-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1111335/000111133526000055/vc-20260930.htm</a> (10-Q filed 2026-10-22: warranty note, EPS share table, Credit Agreement, ASR detail, adjusted EBITDA walk)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1111335/000111133526000045/vc-20260723.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1111335/000111133526000045/vc-20260723.htm</a> (8-K 2026-07-23, items 1.01/2.02/7.01/9.01 — the ASR agreement) and its EX-99.1</li><li><a href="https://www.sec.gov/Archives/edgar/data/1111335/000111133526000056/vc-20261023.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1111335/000111133526000056/vc-20261023.htm</a> (8-K 2026-10-27, item 5.02 — CFO departure) and its EX-99.1</li><li>Company news feed in the brief: 11 items to 2026-12-04, including the Magnetar letter of 2026-12-02 (PR Newswire headline and summary only — the letter itself was not available to this runtime) and the Morgan Stanley upgrade of 2026-12-04</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Consumer%20Discretionary/VC.md'>research/Consumer Discretionary/VC.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

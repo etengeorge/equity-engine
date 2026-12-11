@@ -44,6 +44,11 @@
     "last_visit": "2026-09-11",
     "verdict": "no_edge"
   },
+  "AKR": {
+    "conviction": "low",
+    "last_visit": "2026-12-11",
+    "verdict": "no_model"
+  },
   "ALKS": {
     "conviction": "low",
     "last_visit": "2026-08-31",
@@ -65,9 +70,9 @@
     "verdict": "no_model"
   },
   "AMR": {
-    "conviction": "low",
-    "last_visit": "2026-09-08",
-    "verdict": "no_edge"
+    "conviction": "medium",
+    "last_visit": "2026-12-11",
+    "verdict": "no_model"
   },
   "AMSF": {
     "conviction": "medium",
@@ -83,6 +88,11 @@
     "conviction": "medium",
     "last_visit": "2026-10-09",
     "verdict": "no_edge"
+  },
+  "APAM": {
+    "conviction": "medium",
+    "last_visit": "2026-12-11",
+    "verdict": "no_model"
   },
   "APGE": {
     "conviction": "high",
@@ -106,7 +116,7 @@
   },
   "ASO": {
     "conviction": "medium",
-    "last_visit": "2026-09-15",
+    "last_visit": "2026-12-11",
     "verdict": "no_edge"
   },
   "ATKR": {
@@ -471,7 +481,7 @@
   },
   "FG": {
     "conviction": "medium",
-    "last_visit": "2026-10-09",
+    "last_visit": "2026-12-11",
     "verdict": "no_model"
   },
   "FIBK": {
@@ -701,7 +711,7 @@
   },
   "JILL": {
     "conviction": "medium",
-    "last_visit": "2026-09-10",
+    "last_visit": "2026-12-11",
     "verdict": "no_edge"
   },
   "JOBY": {
@@ -865,8 +875,8 @@
     "verdict": "no_model"
   },
   "NEWT": {
-    "conviction": "low",
-    "last_visit": "2026-09-17",
+    "conviction": "medium",
+    "last_visit": "2026-12-11",
     "verdict": "no_edge"
   },
   "NHC": {
@@ -1144,6 +1154,11 @@
     "last_visit": "2026-09-01",
     "verdict": "no_edge"
   },
+  "SOUN": {
+    "conviction": "high",
+    "last_visit": "2026-12-11",
+    "verdict": "no_model"
+  },
   "SPSC": {
     "conviction": "low",
     "last_visit": "2026-11-06",
@@ -1244,6 +1259,11 @@
     "last_visit": "2026-09-15",
     "verdict": "no_edge"
   },
+  "UNFI": {
+    "conviction": "low",
+    "last_visit": "2026-12-11",
+    "verdict": "no_edge"
+  },
   "URBN": {
     "conviction": "low",
     "last_visit": "2026-09-16",
@@ -1253,6 +1273,11 @@
     "conviction": "low",
     "last_visit": "2026-11-13",
     "verdict": "no_model"
+  },
+  "VC": {
+    "conviction": "low",
+    "last_visit": "2026-12-11",
+    "verdict": "no_edge"
   },
   "VCYT": {
     "conviction": "low",

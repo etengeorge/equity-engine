@@ -1,59 +1,58 @@
 {
   "ticker": "NEWT",
-  "date": "2026-09-17",
+  "date": "2026-12-11",
   "sector": "Financials",
   "name": "NEWTEKONE",
   "method": "book",
   "verdict": "no_edge",
-  "conviction": "low",
+  "conviction": "medium",
   "final_growth": null,
-  "bear_growth": 0.02,
-  "bull_growth": 0.1,
-  "rotce_override": 0.15,
-  "horizon_months": 24,
-  "price_at_verdict": 11.890000343322754,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 18,
+  "price_at_verdict": 9.199999809265137,
   "market_implied_growth": null,
-  "cohort_pct": 94.1,
+  "cohort_pct": 96.1,
   "priced": {
-    "ok": true,
-    "method": "justified_p_tbv",
-    "analyst_rotce": 0.15,
-    "screen_rotce": 0.19287050011633178,
-    "justified_p_tbv": 1.2378078538860051,
-    "actual_p_tbv": 0.9455021171054149,
-    "tangible_book_per_share": 12.575329159201795,
-    "fair_value": 15.565841198461674,
-    "price": 11.890000343322754,
-    "gap": 0.3091539738435094,
-    "fundamentals_source": "store",
-    "flags": []
+    "ok": false,
+    "reason": "book method needs rotce_override or final_growth"
   },
   "parse_notes": [
     "no usable final_growth"
   ],
   "devils_advocate": {
-    "strongest_counter": "That the return is not a return at all. Of $75.1M of total income in Q2 2026, $60.1M is NON-interest income and only $15.0M is net interest income \u2014 so roughly 80% of NewtekOne's reported earnings come from gain-on-sale and fair-value marks on SBA loans it originates and revalues itself. Per the JXN rule, GAAP net income is not a return for anything whose earnings are a mark, and a 15.7% ROTCE built mostly on self-marked loan valuations does not deserve to be capitalised at a 12.5% cost of equity.",
-    "what_would_prove_it": "The credit performance of the SBA 7(a) book now being retained rather than sold \u2014 charge-offs and non-accruals on the guaranteed and unguaranteed portions \u2014 and whether the fair-value marks have historically been realised on sale.",
-    "already_visible": "Partly, and it is why I did not call this cheap. The company is retaining more of what it used to sell, which removes the market test that validated the marks; the legacy non-bank 7(a) portfolio at NSBF has fallen below 10% of loans from 19%; and management itself withdrew guidance mid-quarter and then re-guided EPS DOWN. I did not obtain the non-accrual and charge-off series, so the credit question is open.",
-    "unresolved": "Whether a mid-teens ROTCE survives the transition. Management's own 2027 guidance would settle much of it and I did not retrieve the figure \u2014 the 2026-08-28 release was in the news store as a headline only, and I read the Q2 release rather than the re-guidance release itself."
+    "strongest_counter": "The case for CHEAP here is stronger than on most names this engine flags, and I want to state it before refusing it. Three of the four usual refutations fail. The cost of equity is a real regression (beta 1.40, R-squared 0.508) rather than the sub-0.15 noise that manufactures most of this engine's false buys. The Gordon terminal-growth constant does almost nothing here because the cost of equity is 10.65 points above it, so the ENVA bias is absent. And tangible book RECONCILES: the engine's $12.578 against the company's reported $12.30 is 2.3% apart, so neither the AII stale-book defect nor the AX numerator defect is present \u2014 I checked the latter directly, and `net_income_common_series` differs from `net_income_series` by about $2.3M a year, which reconciles to dividends on $19.7M of Series B preferred, so the disagreement is legitimate exactly as the standing rule says it is where preferred is material. Even at the DEPRESSED 10.8% return just reported, the justified multiple of 0.83x exceeds the actual 0.748x. So the gap is positive across the entire plausible return range and survives a 15% haircut to book. What defeats it is the thing none of those tests measure: about 50% of total assets, and 4.2x tangible common equity, is carried at fair value, and the fastest-growing component is $205.5M of residuals retained in NewtekOne's own securitizations \u2014 a first-loss, illiquid, self-marked position that is 58% of tangible common equity and rose 168% in nine months. The standing rule is that GAAP net income is not a return for anything whose earnings are a mark, and the corollary here is worse: the DENOMINATOR is a mark too, so both terms of price-to-tangible-book are management estimates. A 25% haircut to the fair-valued book erases the whole gap. And management's own behaviour is the cheapest available read on it: basic shares are up 12.6% year on year through an ATM programme, i.e. the company has been ISSUING equity at roughly 0.75x its own stated tangible book. A board that thought its stock was worth 1.6x book would not be selling it at 0.75x.",
+    "what_would_prove_it": "Q4 2026 EPS against the $0.45-0.55 the maintained $1.70-1.80 full-year guidance requires. That is a numeric kill criterion: a print at or below $0.35 means the guidance is missed, the full-year ROTCE lands near 11-12% rather than 14%, and the gap at the latest return is only about 10%. Separately and more decisively, the fair value of the securitization residuals: any writedown, or disclosure of the discount rate and loss assumptions behind the $205.5M, would settle whether the book is real. The Q1 2027 C&I securitization is the live test \u2014 pricing it and the residual retained against the $205.5M already carried will reveal whether the marks clear in the market. And the allowance ratio: a return toward 5% of amortised-cost loans would mean the current 4.36% is a lagging build rather than genuine credit improvement.",
+    "already_visible": "Yes, and it is why I refuse rather than call this cheap. The return has already halved \u2014 24.0% to 10.8% ROTCE, EPS $0.68 to $0.34 \u2014 so the engine's 19.3% describes a company that no longer exists, and that correction alone takes the gap from +122% to between +10% and +51%. The marks are visible and quantified on the face of the balance sheet. The equity issuance is visible in the weighted-average share count. The allowance ratio falling from 5.04% to 4.36% on a book growing 46% is visible. What is NOT visible is any support for the fair values, and that is the input the answer turns on.",
+    "unresolved": "I could not verify the fair value of the $205.5M of securitization residuals or the $823.7M of loans held for investment at fair value \u2014 no discount rate, prepayment or loss assumption is disclosed in the documents I read, and this is the input that decides the name. I could not find 2027 guidance of any kind, so I have no management view of the post-transition steady-state return. I could not determine how much of the 12.6% share-count increase was ATM issuance versus the referenced public offering, nor the average price at which it was done, which would say directly what management thinks the stock is worth. And I could not establish nonaccrual loans or net charge-offs: the term appears in the 10-Q but I could not extract the figures from the converted text, so I am relying on the allowance ratio as a proxy for credit, which is weaker."
   },
-  "what_changed": "THE BUSINESS MODEL IS BEING CHANGED ON PURPOSE AND MANAGEMENT SAID SO. In the Q2 2026 release (2026-08-06) the CEO states the mix 'will involve more net interest income by holding more loans on balance sheet and less revenue from gain on sale of loans, and, as a result, our current guidance going forward is being re-evaluated.' On 2026-08-28 the company re-guided: 2026 EPS of $1.70-$1.80. Q2 EPS was $0.48 basic against $0.53 a year earlier, and ROTCE fell from 19.6% to 15.7%. Loans held on the Bank's balance sheet are now 86% of total loans, up from 68% a year ago.",
-  "consensus_case": "NewtekOne is a genuinely differentiated branchless bank for independent business owners: assets up almost 50% year over year, operating expenses up 3.6%, the efficiency ratio improving to 58.4%, deposits nearly doubling, and ROTCE still 15.7%. At roughly 1.0x tangible common book for a bank earning mid-teens returns, the market is pricing the deliberate transition away from gain-on-sale income \u2014 near-term EPS falls even though the franchise is getting better \u2014 rather than mispricing the franchise.",
-  "base_case_rationale": "The +74% gap is roughly two-thirds defect. The engine's 19.3% 'sustainable ROTCE' is a three-year average of [16.0%, 18.8%, 23.0%] that spans NewtekOne's conversion from a BDC to a bank holding company in early 2023 and the gain-on-sale era that is now being deliberately wound down; the company's own current ROTCE is 15.7% for Q2 2026, 14.8% for Q1 2026 and 19.6% for Q2 2025 \u2014 a clear downtrend, and the VLY rule cuts the other way here: a monotonic trend means the average describes a company that no longer exists. The re-guided 2026 EPS of $1.70-1.80 on ~28.9M shares implies about $49-52M to common against roughly $346M of average tangible common equity, i.e. ROTCE of 14-15%, so I use 15%. There is also a straightforward input error: the engine carries preferred of $19,738k, which is the prior-year figure, against the $48,181k the company reports at 2026-06-30, so tangible book per common share reads $12.575 against the company's own $12.13 and actual P/TBV reads 0.946 against a true 0.980. At a 15% ROTCE and the engine's 12.5% cost of equity the justified multiple is 1.24 against an actual 0.98 \u2014 a gap of about +26%, not +74%.",
+  "what_changed": "Q3 2026 reported 2026-10-28. Basic and diluted EPS of $0.34 against $0.68 and $0.67 \u2014 roughly halved. Net income available to common $9,641k against $17,429k (-45%) for the quarter and $35,527k against $39,699k (-10.5%) for nine months. The company publishes the figures the model should be using: ROTCE 10.8% against 24.0%, ROAE 9.2% against 20.4%, ROAA 1.30% against 3.14%, efficiency ratio 58.7% against 56.3%. Tangible book value per common share $12.30, up 9.6% year on year and 1.4% sequentially. Management attributes the earnings decline to a deliberate strategy \u2014 'holding more guaranteed portions of SBA 7(a) loans on our balance sheet than we have in the past... transitioning the mix of revenue away from gain on sale income to recurring net interest income' \u2014 and Q3 net interest income of $19M was up 26% sequentially and 30% year on year, reaching 23.5% of year-to-date revenue against 20.1%. Deposits more than doubled year on year to $2.51bn across 47,000 accounts; loans on balance sheet $2.7bn, up 46%; nine-month funded loans $1.2bn, up 12%; reestablished as the number-one SBA 7(a) originator by approval count for the SBA's fiscal year. An eighteenth securitization, backed by C&I longer-amortising loans, is planned for Q1 2027. 2026 EPS guidance of $1.70-1.80 MAINTAINED. Weighted-average basic shares rose to 28,547k from 25,600k \u2014 up 12.6% \u2014 with the 10-Q referencing an ATM programme and a public offering. Borrowings fell from $819.9M to $539.5M as deposits replaced wholesale funding. Two item 2.03 8-Ks (2026-10-21 and 2026-11-18) are routine securitization financings.",
+  "consensus_case": "At $9.20 the market is paying 0.75x NewtekOne's own reported tangible book value of $12.30 a share for a bank holding company that reported a 10.8% return on average tangible common equity in the third quarter, against 24.0% a year earlier. At a cost of equity of 12.65% \u2014 which here is a genuine measurement rather than an artifact, from a beta of 1.40 at an R-squared of 0.508, the best regression in today's ten \u2014 a 10.8% return justifies roughly 0.83x tangible book. So on the latest observed quarter the stock is close to correctly priced, and the engine's +121.9% gap exists only because its 'sustainable ROTCE' of 19.3% is a three-year GAAP average spanning 2023-2025, the years when gain-on-sale income was front-loading returns the company is now deliberately spreading out. The deeper reason for a discount to book is on the face of the balance sheet: $1.75bn of NewtekOne's $3.53bn of total assets is carried at FAIR VALUE \u2014 about 50% \u2014 including $823.7M of loans held for INVESTMENT at fair value and $205.5M of retained residuals in its own securitizations, the latter alone equal to 58% of tangible common equity and up 168% in nine months. A market that marks a book which is itself half management's estimates down by a quarter is making a statement about measurement, not about pessimism.",
+  "base_case_rationale": "This is a book-method name so the number that matters is a sustainable return, not a growth rate, and the engine's 19.3% is wrong for a reason this file has now documented on AX, AUB, ENVA, EBC, CASH and MFIN: it is a three-year GAAP average over a window that closed before the change. The company discloses the current figure itself, which costs one grep \u2014 10.8% ROTCE in Q3 2026 against 24.0% a year earlier. My own bounds are 10.8% at the low end (the latest observed quarter), about 13.3% on nine-month net income to common annualised against roughly $355M of tangible common equity, and about 14% if the maintained 2026 EPS guidance of $1.70-1.80 is met \u2014 but that last figure requires Q4 EPS of $0.45-0.55 against Q3's $0.34, a 32-62% sequential step-up I cannot verify from anything disclosed. Against the engine's 12.65% cost of equity the justified multiple runs 0.83x at 10.8%, 0.94x at 12.0%, 1.06x at 13.3% and 1.13x at 14.0%, against an actual 0.748x on the company's reported book \u2014 so gaps of +10%, +25%, +42% and +51%. The reason I supply no override despite having the better number is in the data-quality note: the denominator is not observable. Worth recording as a genuine point in this name's favour, and unusual on this engine: the Gordon form is WELL BEHAVED here because the cost of equity is far above the fixed 2% terminal growth, so the justified multiple only moves from 0.949 to 0.925 across a 0% to 4% terminal assumption. The ENVA and NMIH terminal-growth bias, which distorts most book-method names in this universe, does not apply to this one.",
   "key_risks": [
-    "roughly 80% of total income is non-interest income including self-determined fair-value marks on SBA loans",
-    "retaining loans rather than selling them moves small-business credit risk onto the balance sheet",
-    "ROTCE has fallen from 19.6% to 15.7% year over year and management re-guided EPS down mid-year",
-    "assets up ~50% year over year is fast growth for a bank of this size, funded by consumer deposits that more than doubled"
+    "About 50% of total assets ($1.75bn of $3.53bn) is carried at FAIR VALUE, equal to 4.2x tangible common equity \u2014 so both the numerator and the denominator of price-to-tangible-book are management estimates",
+    "$205.5M of retained residuals in NewtekOne's own securitizations is 58% of tangible common equity and rose 168% in nine months; a 25% haircut to the fair-valued book erases the entire gap",
+    "Return on average tangible common equity has halved from 24.0% to 10.8% in a year, and EPS from $0.68 to $0.34",
+    "Maintained 2026 EPS guidance of $1.70-1.80 requires Q4 EPS of $0.45-0.55 against Q3's $0.34, a step-up nothing disclosed supports",
+    "Weighted-average basic shares up 12.6% year on year through an ATM programme \u2014 the company is issuing equity at roughly 0.75x its own stated tangible book, which is both dilutive and a statement about value",
+    "Allowance for credit losses fell from 5.04% to 4.36% of amortised-cost loans while that book grew 46%, on an SBA and small-business lender"
   ],
   "watch_for": [
-    "the 2027 EPS guidance from the 2026-08-28 re-guidance and whether it implies ROTCE below 14%",
-    "non-accruals and net charge-offs on the retained SBA 7(a) portfolio"
+    "Q4 2026 EPS against the $0.45-0.55 implied by maintained full-year guidance \u2014 at or below $0.35 confirms the ~11-12% return rather than ~14%",
+    "Pricing of the planned Q1 2027 C&I securitization and the residual retained, against the $205.5M already carried at fair value",
+    "Any writedown of, or assumption disclosure for, the securitization residuals or the loans held for investment at fair value",
+    "The allowance ratio against the 4.36% now carried, and any disclosure of nonaccruals and net charge-offs on the amortised-cost book",
+    "Further ATM issuance below tangible book, and the price at which it is done",
+    "Net interest income as a share of revenue beyond the 23.5% reached year to date \u2014 the measure of whether the gain-on-sale transition is completing"
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026054302/finalpr_earningsreleaseq.htm (Q2 2026 EX-99.1: ROTCE reconciliation, tangible book value per common share $12.13, preferred $48,181k, income mix, CEO statement on the revenue-mix shift)",
-    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026055245/newt-20260630.htm (10-Q, 2026-06-30)",
-    "company news in brief: 2026-08-28 re-guidance to 2026 EPS $1.70-1.80 (headline and summary only)"
+    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026067881/earningsreleaseq32026wit.htm (EX-99.1 to the 2026-10-28 8-K: Q3 2026 results with ROTCE, ROAE, ROAA, tangible book per share, and the consolidated statements of financial condition) \u2014 read in full via adhoc-fetch",
+    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026071589/newt-20260930.htm (10-Q filed 2026-11-06: income statement, weighted-average share counts, fair-value disclosures, ATM programme references)",
+    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026061720/a3q2026dividendannouncem.htm (EX-99.1 to the 2026-09-14 8-K: Q3 dividend announcement)",
+    "https://www.sec.gov/Archives/edgar/data/1587987/000162828026055245/newt-20260630.htm (10-Q for the quarter ended 2026-06-30, for the sequential comparison)",
+    "research/Financials/NEWT.md \u2014 prior material on this name carried in this repository",
+    "Company news feed and the Financials sector feed in the brief (sector median -4.0%)"
   ],
   "flags": [
     "ebit_derived_from_pretax_plus_interest"
