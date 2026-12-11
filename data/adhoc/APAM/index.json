@@ -1,0 +1,190 @@
+{
+  "fetched_utc": "2026-12-11T11:39:28+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "APAM",
+    "cik": 1517302,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-09",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000138/apam-20261209.htm",
+        "file": "2026-12-09-8-K-apam-20261209.htm.txt",
+        "chars": 3400,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-10",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000135/apam-20261110.htm",
+        "file": "2026-11-10-8-K-apam-20261110.htm.txt",
+        "chars": 3403,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-10-29",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000133/apam-20260930.htm",
+        "file": "2026-10-29-10-Q-apam-20260930.htm.txt",
+        "chars": 212564,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-27",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000129/apam-20261027.htm",
+        "file": "2026-10-27-8-K-apam-20261027.htm.txt",
+        "chars": 3875,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-09",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000126/apam-20261009.htm",
+        "file": "2026-10-09-8-K-apam-20261009.htm.txt",
+        "chars": 3396,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-25",
+        "items": "1.01,1.02,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000124/apam-20260923.htm",
+        "file": "2026-09-25-8-K-apam-20260923.htm.txt",
+        "chars": 6263,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-10",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000120/apam-20260910.htm",
+        "file": "2026-09-10-8-K-apam-20260910.htm.txt",
+        "chars": 3406,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-11",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000116/apam-20260811.htm",
+        "file": "2026-08-11-8-K-apam-20260811.htm.txt",
+        "chars": 3392,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-09",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "PRESS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED DECEMBER 9, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000138/november_11x2026xaumxrelea.htm",
+        "file": "2026-12-09-EX-99.1.txt",
+        "chars": 3020,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-10",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "PRESS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED NOVEMBER 10, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000135/october_10x2026xaumxrelease.htm",
+        "file": "2026-11-10-EX-99.1.txt",
+        "chars": 3019,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-27",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "PRESS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED OCTOBER 27, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000129/artisan3q26pressrelease.htm",
+        "file": "2026-10-27-EX-99.1.txt",
+        "chars": 2152,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-27",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EARNINGS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED OCTOBER 27,2026",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000129/artisan3q26earningsrelease.htm",
+        "file": "2026-10-27-EX-99.2.txt",
+        "chars": 50031,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-09",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "PRESS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED OCTOBER 9, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000126/september_09x2026xaumxrele.htm",
+        "file": "2026-10-09-EX-99.1.txt",
+        "chars": 3021,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-10",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "PRESS RELEASE OF ARTISAN PARTNERS ASSET MANAGEMENT INC. DATED SEPTEMBER 10, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1517302/000151730226000120/august_08x2026xaumxrelease.htm",
+        "file": "2026-09-10-EX-99.1.txt",
+        "chars": 3566,
+        "truncated": false
+      }
+    ]
+  }
+}

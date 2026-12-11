@@ -1,0 +1,140 @@
+{
+  "fetched_utc": "2026-12-11T11:39:36+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "UNFI",
+    "cik": 1020859,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-12-08",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000039/unfi-20261031.htm",
+        "file": "2026-12-08-10-Q-unfi-20261031.htm.txt",
+        "chars": 150777,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi-20261208.htm",
+        "file": "2026-12-08-8-K-unfi-20261208.htm.txt",
+        "chars": 3752,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-17",
+        "items": "7.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000033/unfi-20261117.htm",
+        "file": "2026-11-17-8-K-unfi-20261117.htm.txt",
+        "chars": 3367,
+        "truncated": false
+      },
+      {
+        "form": "10-K",
+        "filed": "2026-09-14",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm",
+        "file": "2026-09-14-10-K-unfi-20260801.htm.txt",
+        "chars": 400146,
+        "truncated": true
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-08",
+        "items": "2.02,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000022/unfi-20260903.htm",
+        "file": "2026-09-08-8-K-unfi-20260903.htm.txt",
+        "chars": 4566,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-07-09",
+        "items": "5.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000020/unfi-20260707.htm",
+        "file": "2026-07-09-8-K-unfi-20260707.htm.txt",
+        "chars": 10213,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-22",
+        "items": "1.01,2.03",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000017/unfi-20260618.htm",
+        "file": "2026-06-22-8-K-unfi-20260618.htm.txt",
+        "chars": 4252,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-06-09",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000015/unfi-20260502.htm",
+        "file": "2026-06-09-10-Q-unfi-20260502.htm.txt",
+        "chars": 179184,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-08",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi1q27-earningsrelease.htm",
+        "file": "2026-12-08-EX-99.1.txt",
+        "chars": 37203,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-08",
+        "items": [
+          "2.02",
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000022/f26q4earningsrelease.htm",
+        "file": "2026-09-08-EX-99.1.txt",
+        "chars": 38743,
+        "truncated": false
+      },
+      {
+        "filed": "2026-07-09",
+        "items": [
+          "5.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000020/exhibit991leadershipannoun.htm",
+        "file": "2026-07-09-EX-99.1.txt",
+        "chars": 5334,
+        "truncated": false
+      }
+    ]
+  }
+}

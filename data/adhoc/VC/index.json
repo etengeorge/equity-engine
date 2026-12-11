@@ -1,0 +1,178 @@
+{
+  "fetched_utc": "2026-12-11T11:39:15+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "VC",
+    "cik": 1111335,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-10-27",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000056/vc-20261023.htm",
+        "file": "2026-10-27-8-K-vc-20261023.htm.txt",
+        "chars": 5353,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-10-22",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000055/vc-20260930.htm",
+        "file": "2026-10-22-10-Q-vc-20260930.htm.txt",
+        "chars": 149990,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-22",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000054/vc-20261022.htm",
+        "file": "2026-10-22-8-K-vc-20261022.htm.txt",
+        "chars": 3532,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-07-23",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000046/vc-20260630.htm",
+        "file": "2026-07-23-10-Q-vc-20260630.htm.txt",
+        "chars": 140858,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-07-23",
+        "items": "1.01,2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000045/vc-20260723.htm",
+        "file": "2026-07-23-8-K-vc-20260723.htm.txt",
+        "chars": 6388,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-25",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000039/vc-20260624.htm",
+        "file": "2026-06-25-8-K-vc-20260624.htm.txt",
+        "chars": 3020,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-17",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000036/vc-20260616.htm",
+        "file": "2026-06-17-8-K-vc-20260616.htm.txt",
+        "chars": 4330,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-15",
+        "items": "5.07,8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000032/vc-20260611.htm",
+        "file": "2026-06-15-8-K-vc-20260611.htm.txt",
+        "chars": 4274,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-27",
+        "items": [
+          "5.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000056/pr.htm",
+        "file": "2026-10-27-EX-99.1.txt",
+        "chars": 2908,
+        "truncated": false
+      },
+      {
+        "filed": "2026-10-22",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000054/visteonq32026pr.htm",
+        "file": "2026-10-22-EX-99.1.txt",
+        "chars": 23969,
+        "truncated": false
+      },
+      {
+        "filed": "2026-07-23",
+        "items": [
+          "1.01",
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000045/visteonq22026pr.htm",
+        "file": "2026-07-23-EX-99.1.txt",
+        "chars": 23028,
+        "truncated": false
+      },
+      {
+        "filed": "2026-06-25",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000039/pr8-k62525.htm",
+        "file": "2026-06-25-EX-99.1.txt",
+        "chars": 6476,
+        "truncated": false
+      },
+      {
+        "filed": "2026-06-17",
+        "items": [
+          "5.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1111335/000111133526000036/pressreleaseasof061726.htm",
+        "file": "2026-06-17-EX-99.1.txt",
+        "chars": 3644,
+        "truncated": false
+      }
+    ]
+  }
+}
