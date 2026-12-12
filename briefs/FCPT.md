@@ -1,20 +1,20 @@
-# AKR — ACADIA REALTY TRUST REIT
-*Real Estate · brief generated 2026-12-11 · selected as **rotation***
+# FCPT — FOUR CORNERS PROPERTY INC TRUST
+*Real Estate · brief generated 2026-12-12 · selected as **rotation***
 
 ## Why this name is on today's list
-- rotation position 379/1956
+- rotation position 385/1956
 
 ## Market
 | | |
 |---|---|
-| price | $19.87 |
-| market cap | $2.7B |
-| 5d / 21d / 63d / 252d | -2.0% / +0.1% / +1.6% / +4.0% |
-| 60d avg daily $ volume | $26.0M |
-| beta (vs IWM) | 0.64 (R²=0.273) |
-| 5d volume vs 60d average | 1.0x |
+| price | $22.44 |
+| market cap | $2.5B |
+| 5d / 21d / 63d / 252d | -3.2% / -3.5% / -4.5% / +4.4% |
+| 60d avg daily $ volume | $24.0M |
+| beta (vs IWM) | 0.33 (R²=0.144) |
+| 5d volume vs 60d average | 0.7x |
 | balance sheet as of | 2026-09-30 (10-Q) |
-| WACC weights | equity 60% / debt 40% |
+| WACC weights | equity 61% / debt 39% |
 
 ## What the market's price already assumes
 **No defensible free numeric model for this name** (status: not_modelled).
@@ -26,11 +26,11 @@ Research it qualitatively. Do NOT invent a fair value to fill the gap — 'no mo
 
 | multiple | its own | cohort p25 / median / p75 | value at p25 / median / p75 |
 |---|---|---|---|
-| ev_ebitda (n=76) | 23.5x | 10.8x / 16.1x / 23.6x | $0.79 / $8.76 / $19.99 |
-| ev_sales (n=90) | 11.8x | 3.3x / 7.0x / 10.9x | $-5.43 / $5.44 / $16.96 |
-| p_tbv (n=81) | 1.5x | 1.0x / 1.5x / 1.9x | $14.09 / $20.92 / $25.71 |
+| ev_ebitda (n=76) | 28.2x | 10.7x / 16.1x / 23.6x | $-0.39 / $6.71 / $16.46 |
+| ev_sales (n=90) | 13.7x | 3.4x / 7.1x / 10.9x | $-5.25 / $4.65 / $14.98 |
+| p_tbv (n=81) | 1.7x | 1.0x / 1.5x / 1.9x | $13.86 / $20.44 / $25.43 |
 
-Blended midpoint **$11.70** vs price $19.87 — gap **-41.1%**.
+Blended midpoint **$10.60** vs price $22.44 — gap **-52.8%**.
 
 > This number is NOT in the cohort rank or the selection score, on purpose: those are built from DCF gaps and mixing the two would compare different things. It is here for you to judge, not to defer to.
 
@@ -42,23 +42,24 @@ Attack these before you trust any number above.
 - `sector_has_no_defensible_free_model`
 
 ## Recent filings
-- 2026-11-03 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526445576/akr-20261103.htm
-- 2026-11-02 **10-Q** — https://www.sec.gov/Archives/edgar/data/899629/000119312526443763/akr-20260930.htm
-- 2026-11-02 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526442719/akr-20261102.htm
-- 2026-10-19 **8-K** — items 5.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526425260/akr-20261019.htm
-- 2026-07-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/899629/000119312526323776/akr-20260630.htm
-- 2026-07-28 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526321040/akr-20260728.htm
-- 2026-06-12 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000110465926073037/tm2617384d4_8k.htm
-- 2026-05-13 **8-K** — items 2.02,5.07,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526221662/akr-20260513.htm
-- 2026-04-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/899629/000119312526191611/akr-20260331.htm
-- 2026-04-28 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/899629/000119312526187104/akr-20260428.htm
+- 2026-10-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/1650132/000119312526437877/fcpt-20260930.htm
+- 2026-10-28 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526436301/fcpt-20261028.htm
+- 2026-10-14 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526421810/fcpt-20261014.htm
+- 2026-07-30 **10-Q** — https://www.sec.gov/Archives/edgar/data/1650132/000119312526326216/fcpt-20260630.htm
+- 2026-07-29 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526324153/fcpt-20260729.htm
+- 2026-07-28 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526321084/fcpt-20260728.htm
+- 2026-07-16 **8-K** — items 7.01,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526306204/fcpt-20260716.htm
+- 2026-06-08 **8-K** — items 5.07 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526261839/fcpt-20260604.htm
+- 2026-06-01 **8-K** — items 7.01,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/1650132/000119312526250037/fcpt-20260529.htm
+- 2026-04-30 **10-Q** — https://www.sec.gov/Archives/edgar/data/1650132/000119312526197581/fcpt-20260331.htm
 
 ## Earnings materials (8-K exhibits)
 *The press release and presentation as filed. EX-99.2 is usually the deck.*
 
-- **2026-11-02** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/899629/000119312526442719/akr-ex99_1.htm
-- **2026-11-02** · EX-99.2 · presentation — EX-99.2 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/899629/000119312526442719/akr-ex99_2.htm
-- **2026-10-19** · EX-99.1 · press release — EX-99.1 *(item: officer or director change, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/899629/000119312526425260/akr-ex99_1.htm
+- **2026-10-28** · EX-99.1 · press release — EX-99.1 *(item: results of operations, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1650132/000119312526436301/fcpt-ex99_1.htm
+- **2026-10-28** · EX-99.2 · presentation — EX-99.2 *(item: results of operations, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1650132/000119312526436301/fcpt-ex99_2.htm
+- **2026-10-28** · EX-99.3 · press release — EX-99.3 *(item: results of operations, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1650132/000119312526436301/fcpt-ex99_3.htm
+- **2026-10-14** · EX-99.1 · press release — EX-99.1 *(item: Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1650132/000119312526421810/fcpt-ex99_1.htm
 
 ## News on this company — last 90 days
 *No company-specific news in the store for this window.* That is a fact about coverage, not about the company: a name only earns a per-company news pull when it moves, trades abnormal volume, files an 8-K, or is picked. Absence here means the wire was quiet AND the tape was quiet — treat it as a reason to lower confidence in 'nothing happened', not as confirmation of it.
@@ -66,6 +67,8 @@ Attack these before you trust any number above.
 ## What is happening in Real Estate
 *From the sector ETF feed (XLRE), which covers every name in this sector whether or not it got its own pull.*
 
+- **2026-12-11** · Sector Update: Financial Stocks Decline Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-210005612.html
+- **2026-12-11** · Sector Update: Financial Stocks Mixed in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-afternoon-185102030.html
 - **2026-12-10** · Sector Update: Financial Stocks Fall Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-afternoon-205750524.html
 - **2026-12-10** · Sector Update: Financial Stocks Decline Thursday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-thursday-182542515.html
 - **2026-12-10** · Split $1 Million Across These 3 REIT ETFs and Collect an Average of $2,680 a Month — *24/7 Wall St.* — https://247wallst.com/investing/etf/2026/12/10/split-1-million-across-these-3-reit-etfs-and-collect-an-average-of-2680-a-month/
@@ -74,27 +77,26 @@ Attack these before you trust any number above.
 - **2026-12-09** · Sector Update: Financial Stocks Decline Wednesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-wednesday-183129690.html
 - **2026-12-09** · Sector Update: Financial — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-181340381.html
 - **2026-12-08** · Sector Update: Financial Stocks Rise Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-205129426.html
-- **2026-12-08** · Sector Update: Financial Stocks Softer in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-softer-afternoon-184931578.html
-- **2026-12-07** · Sector Update: Financial Stocks Retreat Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205632437.html
 
 ## Market and macro context
-- **2026-12-11** · Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows — *Investor's Business Daily* — https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo
-- **2026-12-11** · 3 Tech Stocks to Buy Before Year-End — *Motley Fool* — https://www.fool.com/investing/2026/12/11/3-tech-stocks-to-buy-before-year-end/
-- **2026-12-11** · Will a Bear Market Begin in 2027? History Has Good and Bad News for Investors. — *Motley Fool* — https://www.fool.com/investing/2026/12/11/will-a-bear-market-begin-in-2027-history-has-good-and-bad-news-for-investors/
-- **2026-12-11** · What Needs To Be True To Buy Robinhood Stock? — *Trefis* — https://www.trefis.com/stock/hood/articles/634003/what-needs-to-be-true-to-buy-robinhood-stock/2026-12-11
+- **2026-12-12** · MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/11/mackenzie-scott-vowed-to-give-until-the-safe-is-empty-as-she-divorced-jeff-bezos-26-billion-later-she-still-has-27-billion-heres-what-her-pace-would-have-done-to-a-67-ye/
+- **2026-12-12** · ‘I Hope the Market Goes Down,’ Suze Orman Said 4 Days Before Stocks Fell Almost 3%. Here’s What Selling in the Last Panic Cost a 72-Year-Old With $600,000 — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/11/i-hope-the-market-goes-down-suze-orman-said-4-days-before-stocks-fell-almost-3-heres-what-selling-in-the-last-panic-cost-a-72-year-old-with-600000/
+- **2026-12-12** · Review & Preview: Baby Bounce — *Barrons.com* — https://www.barrons.com/articles/stocks-today-review-preview-f3a87f46?siteid=yhoof2&yptr=yahoo
+- **2026-12-12** · Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros — *Barrons.com* — https://www.barrons.com/articles/oil-prices-will-fall-but-gold-will-rise-says-this-commodities-team-cc02b74a?siteid=yhoof2&yptr=yahoo
 
 *Rules, releases and agency actions:*
+- **2026-12-11** · SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions — *sec* — https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions
+- **2026-12-11** · SEC Seeks Candidates for Membership on the Investor Advisory Committee — *sec* — https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee
+- **2026-12-11** · SEC Appoints Steven D. Laughton to Second Term on PCAOB — *sec* — https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob
+- **2026-12-11** · SEC Publishes Staff Report on Capital-Raising Dynamics — *sec* — https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics
 - **2026-12-11** · Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity
 - **2026-12-11** · Eliminating Accessibility Barriers — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers
-- **2026-12-11** · TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19
-- **2026-12-11** · Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the
-- **2026-12-11** · Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
-- **2026-12-11** · Special Local Regulation; Protestant Cay, St. Croix, USVI — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/11/2026-25251/special-local-regulation-protestant-cay-st-croix-usvi
 
 ## What we concluded before
 *No prior research — this is the first pass on this name.*
 
 ## Prior verdicts elsewhere in Real Estate
+- AKR: no_model · price $19.87
 - COMP: no_model · price $10.56
 - CTRE: no_model · price $39.03
 - CURB: no_model · price $29.33

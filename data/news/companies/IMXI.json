@@ -1,5 +1,17 @@
 [
  {
+  "id": "da4ef2a7-1030-34c2-93a5-0b0819b16faa",
+  "ts": "2026-12-11T15:52:00+00:00",
+  "title": "Western Union can\u2019t halt Intermex deal, court says",
+  "summary": "The cross-border payments company was prohibited by the Delaware Court of Chancery from terminating its purchase of International Money Express, at least for now.",
+  "publisher": "Payments Dive",
+  "url": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
+  "tickers": [
+   "IMXI"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "fbe5b0fa-b83f-37f7-ab66-545be1079b55",
   "ts": "2026-12-10T22:07:23+00:00",
   "title": "Intermex stock jumps after court blocks Western Union merger exit",
@@ -306,18 +318,6 @@
   "summary": "DENVER and MIAMI, Aug. 14, 2026 (GLOBE NEWSWIRE) -- The Western Union Company (NYSE: WU) and International Money Express, Inc. (Intermex) (NASDAQ: IMXI) today provided an update regarding regulatory approvals for Western Union\u2019s pending acquisition of Intermex. Western Union and Intermex announced today that the parties have received regulatory approval from the New York State Department of Financial Services (the \"NYDFS\") for Western Union\u2019s pending acquisition of Intermex. In connection with t",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/markets/stocks/articles/western-union-intermex-pending-acquisition-040800921.html",
-  "tickers": [
-   "IMXI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "bffe6427-a2d5-3ed0-ad05-4620456f29b4",
-  "ts": "2026-08-12T19:54:08+00:00",
-  "title": "Western Union's LatAm strategy faces fintech pressure",
-  "summary": "Amid threats from immigration policy and emerging fintechs, International Money Express, a global remittance company and $500 million acquisition target for Western Union, reported a 18% year-over-year decline in revenue in the second quarter with analysts questioning whether the purchase holds the same value as it did a year ago when the deal was first announced.",
-  "publisher": "American Banker",
-  "url": "https://www.americanbanker.com/payments/news/western-unions-latam-strategy-faces-pressure",
   "tickers": [
    "IMXI"
   ],

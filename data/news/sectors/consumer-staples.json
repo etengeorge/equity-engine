@@ -1,5 +1,61 @@
 [
  {
+  "id": "2d96eab8-9908-3e8b-bb09-3498bbe8183f",
+  "ts": "2026-12-11T20:47:18+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+  "summary": "Consumer stocks were mixed late Friday afternoon, with the State Street Consumer Staples Select Sect",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204718871.html",
+  "tickers": [
+   "XLP"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Staples",
+  "via": "XLP"
+ },
+ {
+  "id": "f16f67ce-f699-303d-abaf-89266f9a5f3b",
+  "ts": "2026-12-11T18:34:53+00:00",
+  "title": "Sector Update: Consumer Stocks Rise Friday Afternoon",
+  "summary": "Consumer stocks were higher Friday afternoon, with the State Street Consumer Staples Select Sector S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-183453339.html",
+  "tickers": [
+   "XLP"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Staples",
+  "via": "XLP"
+ },
+ {
+  "id": "90bfafec-6231-34c9-b4b0-26e4c6e1c3c2",
+  "ts": "2026-12-11T14:12:24+00:00",
+  "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
+  "summary": "Consumer stocks were advancing pre-bell Friday, with the State Street Consumer Staples Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html",
+  "tickers": [
+   "XLP"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Staples",
+  "via": "XLP"
+ },
+ {
+  "id": "a9b337c5-e6c4-35ea-8c8b-f82ef0d94874",
+  "ts": "2026-12-11T14:06:13+00:00",
+  "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+  "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.1% and the actively tr",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-equity-140613996.html",
+  "tickers": [
+   "XLP"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Staples",
+  "via": "XLP"
+ },
+ {
   "id": "75e26c5d-31bf-3a35-ab4d-0347f30e378c",
   "ts": "2026-12-10T18:39:58+00:00",
   "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",

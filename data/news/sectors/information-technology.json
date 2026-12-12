@@ -1,5 +1,61 @@
 [
  {
+  "id": "98b4f9b6-77fd-31fe-9286-ca0cccb0e2f8",
+  "ts": "2026-12-11T18:35:26+00:00",
+  "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
+  "summary": "Tech stocks were higher Friday afternoon, with the State Street Technology Select Sector SPDR ETF (X",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-friday-183526096.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "a2fb6ac3-be97-31c9-9fdd-d93d49c2f5fc",
+  "ts": "2026-12-11T18:14:54+00:00",
+  "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
+  "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "fdc5dbf7-3c90-3b21-84f9-82bbca3fbfa9",
+  "ts": "2026-12-11T16:11:19+00:00",
+  "title": "Baker Hughes Stock: Is BKR Underperforming the Energy Sector?",
+  "summary": "Despite Baker Hughes\u2019 weak performance relative to the energy sector over the past year, Wall Street analysts maintain a bullish outlook on the stock\u2019s prospects.",
+  "publisher": "Barchart",
+  "url": "https://www.barchart.com/story/news/9245753/baker-hughes-stock-is-bkr-underperforming-the-energy-sector",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "35a82543-38eb-3fcf-8fb5-1d9573b92428",
+  "ts": "2026-12-11T13:29:00+00:00",
+  "title": "Stock Market News for Dec 11, 2026",
+  "summary": "Wall Street closed sharply lower on Thursday, pulled down by tech and industrial stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-11-132900064.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
   "id": "ae104bc9-99b5-3297-b3c9-4d91fd5fea16",
   "ts": "2026-12-10T20:40:39+00:00",
   "title": "Sector Update: Tech Stocks Drop Late Afternoon",

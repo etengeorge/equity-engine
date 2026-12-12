@@ -1,90 +1,90 @@
 {
-  "screen_utc": "2026-12-11T11:33:30+00:00",
-  "price_asof": "2026-12-10",
+  "screen_utc": "2026-12-12T03:34:32+00:00",
+  "price_asof": "2026-12-11",
   "universe": 1956,
-  "modelled": 1046,
-  "modelled_pct": 53.5,
+  "modelled": 1048,
+  "modelled_pct": 53.6,
   "news": {
-    "generated_utc": "2026-12-11T11:33:32+00:00",
+    "generated_utc": "2026-12-12T03:34:34+00:00",
     "sectors": {
       "Health Care": {
-        "new": 12,
-        "held": 164,
+        "new": 1,
+        "held": 165,
         "etf": "XLV"
       },
       "Financials": {
-        "new": 12,
-        "held": 193,
+        "new": 4,
+        "held": 197,
         "etf": "XLF"
       },
       "Industrials": {
-        "new": 3,
+        "new": 0,
         "held": 92,
         "etf": "XLI"
       },
       "Information Technology": {
-        "new": 12,
-        "held": 213,
+        "new": 4,
+        "held": 217,
         "etf": "XLK"
       },
       "Consumer Discretionary": {
-        "new": 11,
-        "held": 168,
+        "new": 3,
+        "held": 171,
         "etf": "XLY"
       },
       "Energy": {
-        "new": 12,
-        "held": 214,
+        "new": 10,
+        "held": 224,
         "etf": "XLE"
       },
       "Real Estate": {
-        "new": 12,
-        "held": 133,
+        "new": 2,
+        "held": 135,
         "etf": "XLRE"
       },
       "Materials": {
         "new": 1,
-        "held": 57,
+        "held": 58,
         "etf": "XLB"
       },
       "Communication": {
-        "new": 2,
+        "new": 0,
         "held": 65,
         "etf": "XLC"
       },
       "Consumer Staples": {
-        "new": 9,
-        "held": 154,
+        "new": 4,
+        "held": 158,
         "etf": "XLP"
       },
       "Utilities": {
-        "new": 3,
+        "new": 0,
         "held": 86,
         "etf": "XLU"
       }
     },
     "macro": 86,
     "market": 36,
-    "companies": 450,
-    "articles_new": 1976,
+    "companies": 449,
+    "articles_new": 764,
     "candidates": 450,
-    "elapsed_s": 220.9
+    "elapsed_s": 245.9
   },
   "picks": [
-    "ASO",
-    "SOUN",
-    "VC",
-    "AKR",
-    "APAM",
-    "UNFI",
-    "JILL",
-    "AMR",
-    "FG",
-    "NEWT"
+    "ABM",
+    "GPOR",
+    "BKD",
+    "FCPT",
+    "MGRC",
+    "KNTK",
+    "OXM",
+    "CPSS",
+    "MEC",
+    "DAKT"
   ],
   "stages": {
-    "screen": "2026-12-11T11:37:27+00:00",
-    "news": "2026-12-11T11:37:13+00:00",
-    "pick": "2026-12-11T11:37:27+00:00"
+    "screen": "2026-12-12T03:38:58+00:00",
+    "news": "2026-12-12T03:38:40+00:00",
+    "pick": "2026-12-12T03:38:58+00:00"
   }
 }

@@ -1,5 +1,17 @@
 [
  {
+  "id": "c5b1739e-4164-3cd2-bfd2-e7c68b2e0d86",
+  "ts": "2026-12-09T14:00:00+00:00",
+  "title": "Shutterstock Builds on Leadership in Multimodal Data Licensing with New AI Data Platform",
+  "summary": "Shutterstock, Inc. (NYSE: SSTK), a family of brands delivering scalable creative and GenAI solutions to help customers fuel great work, today announced the launch of its new AI data platform. The platform gives AI teams a single destination to discover and sample multimodal datasets, accelerating access to the right data for better performing AI.",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/shutterstock-builds-leadership-multimodal-data-140000294.html",
+  "tickers": [
+   "SSTK"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "262a12a8-0184-393c-a100-dd613ba1234a",
   "ts": "2026-11-26T12:43:00+00:00",
   "title": "Can Adobe's Freemium Strategy Win More Users Amid AI Competition?",
@@ -78,18 +90,6 @@
   "summary": "Stocks under $10 pique our interest because they have room to grow (as well as the most affordable option contract premiums). That doesn\u2019t mean they\u2019re bargains though, and we urge investors to be careful as many have risky business models.",
   "publisher": "StockStory",
   "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-under-10-questionable-172347475.html",
-  "tickers": [
-   "SSTK"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "96bd1992-71a9-3874-a5b0-47f5e1d24c4e",
-  "ts": "2026-08-12T12:55:00+00:00",
-  "title": "Shutterstock Brings High-Quality Images, Videos, Music, and Sound Effects to Anthropic's Claude",
-  "summary": "Shutterstock, Inc. (NYSE: SSTK), a family of brands delivering scalable creative and GenAI solutions to help customers fuel great work, today announced the launch of its connector in Anthropic's Claude. The connector allows users to access Shutterstock's high-quality, licensable content directly within Claude.",
-  "publisher": "PR Newswire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/shutterstock-brings-high-quality-images-125500710.html",
   "tickers": [
    "SSTK"
   ],

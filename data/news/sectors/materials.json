@@ -1,5 +1,19 @@
 [
  {
+  "id": "35a82543-38eb-3fcf-8fb5-1d9573b92428",
+  "ts": "2026-12-11T13:29:00+00:00",
+  "title": "Stock Market News for Dec 11, 2026",
+  "summary": "Wall Street closed sharply lower on Thursday, pulled down by tech and industrial stocks.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-11-132900064.html",
+  "tickers": [
+   "XLB"
+  ],
+  "source": "yfinance",
+  "sector": "Materials",
+  "via": "XLB"
+ },
+ {
   "id": "4f84c45b-68e2-3487-aad8-d5e4d7637409",
   "ts": "2026-12-10T13:23:00+00:00",
   "title": "Stock Market News for Dec 10, 2026",

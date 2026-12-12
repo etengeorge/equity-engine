@@ -1,5 +1,19 @@
 [
  {
+  "id": "696e49b2-2d69-3138-a243-84e6bf658471",
+  "ts": "2026-12-11T20:51:57+00:00",
+  "title": "Sector Update: Healthcare Stocks Mixed Late Afternoon",
+  "summary": "Healthcare stocks were mixed late Friday afternoon, with the NYSE Healthcare Index fractionally lowe",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-afternoon-205157009.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
   "id": "3b19d9d2-974e-379c-aa4d-0ad6739a8920",
   "ts": "2026-12-10T20:57:42+00:00",
   "title": "Sector Update: Healthcare Stocks Retreat Late Afternoon",

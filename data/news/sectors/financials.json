@@ -1,5 +1,61 @@
 [
  {
+  "id": "7210667b-17ed-315b-ada8-40414e115ee4",
+  "ts": "2026-12-11T21:00:05+00:00",
+  "title": "Sector Update: Financial Stocks Decline Late Afternoon",
+  "summary": "Financial stocks were lower in late Friday afternoon trading with the NYSE Financial Index down 0.3%",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-210005612.html",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
+  "id": "3a011058-59cd-31c3-a00d-7a3bf02af4ae",
+  "ts": "2026-12-11T18:51:02+00:00",
+  "title": "Sector Update: Financial Stocks Mixed in Afternoon Trading",
+  "summary": "Financial stocks were mixed in Friday afternoon trading with the NYSE Financial Index gaining 0.1% a",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-afternoon-185102030.html",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
+  "id": "a2fb6ac3-be97-31c9-9fdd-d93d49c2f5fc",
+  "ts": "2026-12-11T18:14:54+00:00",
+  "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
+  "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181454732.html",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
+  "id": "e4a04805-8340-3ae3-809e-bd90cc903990",
+  "ts": "2026-12-11T14:17:17+00:00",
+  "title": "Sector Update: Financial Stocks Lean Lower Premarket Friday",
+  "summary": "Financial stocks were leaning lower premarket Friday, with the State Street Financial Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lean-lower-141717048.html",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
   "id": "6f1cf87e-bce9-36f0-a83f-5c26e924f934",
   "ts": "2026-12-10T20:57:50+00:00",
   "title": "Sector Update: Financial Stocks Fall Late Afternoon",
