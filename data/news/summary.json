@@ -1,66 +1,66 @@
 {
-  "generated_utc": "2026-12-18T11:21:15+00:00",
+  "generated_utc": "2026-12-18T16:25:56+00:00",
   "sectors": {
     "Health Care": {
-      "new": 9,
-      "held": 174,
+      "new": 2,
+      "held": 176,
       "etf": "XLV"
     },
     "Financials": {
-      "new": 12,
-      "held": 209,
+      "new": 2,
+      "held": 211,
       "etf": "XLF"
     },
     "Industrials": {
-      "new": 6,
-      "held": 98,
+      "new": 1,
+      "held": 99,
       "etf": "XLI"
     },
     "Information Technology": {
-      "new": 12,
-      "held": 229,
+      "new": 2,
+      "held": 231,
       "etf": "XLK"
     },
     "Consumer Discretionary": {
-      "new": 11,
-      "held": 182,
+      "new": 3,
+      "held": 185,
       "etf": "XLY"
     },
     "Energy": {
-      "new": 12,
-      "held": 236,
+      "new": 2,
+      "held": 238,
       "etf": "XLE"
     },
     "Real Estate": {
-      "new": 10,
+      "new": 0,
       "held": 145,
       "etf": "XLRE"
     },
     "Materials": {
-      "new": 4,
-      "held": 61,
+      "new": 0,
+      "held": 58,
       "etf": "XLB"
     },
     "Communication": {
-      "new": 5,
+      "new": 0,
       "held": 65,
       "etf": "XLC"
     },
     "Consumer Staples": {
-      "new": 12,
-      "held": 170,
+      "new": 1,
+      "held": 171,
       "etf": "XLP"
     },
     "Utilities": {
-      "new": 6,
-      "held": 92,
+      "new": 1,
+      "held": 93,
       "etf": "XLU"
     }
   },
   "macro": 86,
   "market": 36,
   "companies": 448,
-  "articles_new": 2404,
+  "articles_new": 335,
   "candidates": 450,
-  "elapsed_s": 209.4
+  "elapsed_s": 233.5
 }

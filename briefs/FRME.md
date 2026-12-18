@@ -1,111 +1,112 @@
-# UE — URBAN EDGE PROPERTIES
-*Real Estate · brief generated 2026-12-18 · selected as **rotation***
+# FRME — FIRST MERCHANTS
+*Financials · brief generated 2026-12-18 · selected as **rotation***
 
 ## Why this name is on today's list
-- rotation position 392/1956
+- rotation position 397/1956
 
 ## Market
 | | |
 |---|---|
-| price | $19.80 |
-| market cap | $2.5B |
-| 5d / 21d / 63d / 252d | -1.4% / -3.8% / -0.0% / +5.9% |
-| 60d avg daily $ volume | $23.5M |
-| beta (vs IWM) | 0.62 (R²=0.309) |
-| 5d volume vs 60d average | 1.3x |
-| balance sheet as of | 2026-03-31 (10-K) |
-| WACC weights | equity 60% / debt 40% |
+| price | $32.69 |
+| market cap | $2.0B |
+| 5d / 21d / 63d / 252d | -6.8% / -16.9% / -19.2% / -12.6% |
+| 60d avg daily $ volume | $18.6M |
+| beta (vs IWM) | 0.79 (R²=0.345) |
+| 5d volume vs 60d average | 1.5x |
+| balance sheet as of | 2026-09-30 (10-Q) |
+| WACC weights | equity 63% / debt 37% |
 
 ## What the market's price already assumes
-**No defensible free numeric model for this name** (status: not_modelled).
+This is a financial. FCFF is meaningless here (debt is raw material, not financing), so the model is justified price/tangible book from sustainable ROTCE.
 
-Research it qualitatively. Do NOT invent a fair value to fill the gap — 'no model' is a legitimate and expected outcome, and saying so is the correct answer when the cash flows won't support a valuation.
+| | |
+|---|---|
+| sustainable ROTCE | +13.4% |
+| cost of equity | +9.3% |
+| justified P/TBV | 1.56 |
+| actual P/TBV | 1.18 |
+| tangible book / share | $27.77 |
+| implied gap | +32.3% |
 
-## What the sector cohort pays for this
-*A discounted cash flow cannot value negative cash flow, but 'unmodellable' and 'worthless' are different claims. Below is what this name is worth at the multiples its own sector actually trades at. Read the RANGE — a comparables valuation is a statement about the cohort, not about this company.*
-
-| multiple | its own | cohort p25 / median / p75 | value at p25 / median / p75 |
-|---|---|---|---|
-| ev_ebitda (n=76) | 17.3x | 10.5x / 16.2x / 23.4x | $6.94 / $17.71 / $31.49 |
-| ev_sales (n=90) | 8.8x | 3.3x / 7.0x / 10.8x | $-0.52 / $13.13 / $27.44 |
-| p_tbv (n=81) | 1.9x | 1.0x / 1.5x / 1.9x | $10.48 / $15.23 / $19.27 |
-
-Blended midpoint **$15.36** vs price $19.80 — gap **-22.4%**.
-
-> This number is NOT in the cohort rank or the selection score, on purpose: those are built from DCF gaps and mixing the two would compare different things. It is here for you to judge, not to defer to.
-
-Cohort: **not ranked** — too few comparable Real Estate names to define a distribution honestly, so judge the absolute gap with extra caution.
+Cohort: **85th percentile** of 329 Financials names priced the same way — a HIGH percentile means cheap relative to peers (gap vs cohort median: +52.1%).
 Cohort rank is the honest comparator — absolute gaps shift with the ERP (5.5%) and terminal growth (2.0%) constants, which are choices, not facts.
 
 ## Data-quality flags
 Attack these before you trust any number above.
-- `balance_sheet_262d_old_enterprise_value_may_predate_a_financing`
-- `sector_has_no_defensible_free_model`
+- `goodwill_and_intangibles_33%_of_book`
 
 ## Recent filings
-- 2026-10-28 **10-Q** — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000070/ue-20260930.htm
-- 2026-10-28 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000069/ue-20261028.htm
-- 2026-08-06 **10-Q** — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000059/ue-20260630.htm
-- 2026-08-06 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000058/ue-20260806.htm
-- 2026-05-06 **8-K** — items 5.07 — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000042/ue-20260506.htm
-- 2026-04-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000039/ue-20260331.htm
-- 2026-04-29 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000038/ue-20260429.htm
-- 2026-03-24 **DEF 14A** — https://www.sec.gov/Archives/edgar/data/1611547/000114036126010899/ny20059899x1_def14a.htm
-- 2026-02-11 **10-K** — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000022/ue-20251231.htm
-- 2026-02-11 **8-K** — items 2.02,7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000021/ue-20260211.htm
+- 2026-11-13 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000079/frme-20261113.htm
+- 2026-10-30 **10-Q** — https://www.sec.gov/Archives/edgar/data/712534/000071253426000077/frme-20260930.htm
+- 2026-10-21 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000073/frme-20261021.htm
+- 2026-10-15 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000070/frme-20261015.htm
+- 2026-10-01 **8-K** — items 5.02,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000067/frme-20261001.htm
+- 2026-09-25 **8-K** — items 1.01,2.03,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000119312526402604/d154643d8k.htm
+- 2026-09-24 **8-K** — items 1.01,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000119312526399714/d172960d8k.htm
+- 2026-08-14 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000064/frme-20260814.htm
+- 2026-07-31 **10-Q** — https://www.sec.gov/Archives/edgar/data/712534/000071253426000059/frme-20260630.htm
+- 2026-07-22 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/712534/000071253426000056/frme-20260722.htm
 
 ## Earnings materials (8-K exhibits)
 *The press release and presentation as filed. EX-99.2 is usually the deck.*
 
-- **2026-10-28** · EX-99.1 · press release — EX-99.1 *(item: results of operations, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000069/exhibit991-earningsrelease.htm
-- **2026-10-28** · EX-99.2 · presentation — EX-99.2 *(item: results of operations, Reg FD disclosure, 9.01)* — https://www.sec.gov/Archives/edgar/data/1611547/000161154726000069/exhibit992-supplementaldis.htm
+- **2026-11-13** · EX-99.1 · press release — EX-99.1 *(item: other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000071253426000079/pressrelease-4thqtr2026div.htm
+- **2026-10-21** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000071253426000073/a3q26earningsreleaseex991.htm
+- **2026-10-21** · EX-99.2 · presentation — EX-99.2 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000071253426000073/frme3q2026earningsreleas.htm
+- **2026-10-15** · EX-99.1 · press release — EX-99.1 *(item: other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000071253426000070/pressrelease-4thqtr2026div.htm
+- **2026-10-01** · EX-99.1 · press release — EX-99.1 *(item: officer or director change, other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000071253426000067/pressrelease-october1annou.htm
+- **2026-09-24** · EX-99.1 · press release — EX-99.1 *(item: entry into a material agreement, other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/712534/000119312526399714/d172960dex991.htm
 
 ## News on this company — last 90 days
-*No company-specific news in the store for this window.* That is a fact about coverage, not about the company: a name only earns a per-company news pull when it moves, trades abnormal volume, files an 8-K, or is picked. Absence here means the wire was quiet AND the tape was quiet — treat it as a reason to lower confidence in 'nothing happened', not as confirmation of it.
+*1 items held; showing the 1 most recent. Headlines and summaries only — open the URL for the full story.*
 
-## What is happening in Real Estate
-*From the sector ETF feed (XLRE), which covers every name in this sector whether or not it got its own pull.*
+- **2026-09-23** · First Merchants Corporation Announces Pricing of Subordinated Notes Offering — *GlobeNewswire* — https://finance.yahoo.com/markets/stocks/articles/first-merchants-corporation-announces-pricing-214900234.html
+  > MUNCIE, Ind., Sept. 23, 2026 (GLOBE NEWSWIRE) -- First Merchants Corporation (Nasdaq: FRME) (the “Company”) today announced the pricing of its offering of $100 million of its 6.750% Fixed-to-Floating Rate Subordinated Notes due 2036 (the “N
 
-- **2026-12-18** · How Is Ventas' Stock Performance Compared to Other Real Estate Stocks? — *Barchart* — https://www.barchart.com/story/news/9341903/how-is-ventas-stock-performance-compared-to-other-real-estate-stocks
+## What is happening in Financials
+*From the sector ETF feed (XLF), which covers every name in this sector whether or not it got its own pull.*
+
+- **2026-12-18** · Sector Update: Financial Stocks Edge Higher Pre-Bell Friday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-142144226.html
+- **2026-12-18** · XLF's Six Banks Could Cost $191,000 Per $1 Million — *Trefis* — https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18
 - **2026-12-17** · Sector Update: Financial Stocks Higher Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205645618.html
 - **2026-12-17** · Sector Update: Financial Stocks Rise Thursday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-thursday-185858317.html
-- **2026-12-17** · XLRE Holds $121,000 Of Welltower In Each $1 Million — *Trefis* — https://www.trefis.com/stock/xlre/articles/635551/121-000-of-each-1-million-in-xlre-is-one-stock-what-if-it-falls-41-again/2026-12-17
+- **2026-12-17** · Exchange-Traded Funds Higher as US Equities Advance After Midday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html
 - **2026-12-16** · Sector Update: Financial Stocks Rise Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-210024054.html
 - **2026-12-16** · Sector Update: Financial Stocks Rise Wednesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-wednesday-185517513.html
+- **2026-12-16** · Exchange-Traded Funds Higher as US Equities Advance After Midday — *MT Newswires* — https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-181026417.html
+- **2026-12-16** · SoFi Stock Is Down 63% From Its Record. Time to Buy? — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/16/sofi-stock-is-down-63-from-its-record-time-to-buy/
 - **2026-12-15** · Sector Update: Financial Stocks Retreat Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205122647.html
-- **2026-12-15** · Sector Update: Financial Stocks Fall Tuesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-tuesday-184132719.html
-- **2026-12-14** · Sector Update: Financial Stocks Fall Monday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-monday-210302749.html
-- **2026-12-14** · Sector Update: Financial Stocks Softer Monday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-softer-monday-185955459.html
 
 ## Market and macro context
-- **2026-12-18** · How Much More Could You Lose In Boeing Stock? — *Trefis* — https://www.trefis.com/stock/ba/articles/636247/how-much-more-could-you-lose-in-boeing-stock/2026-12-18
-- **2026-12-18** · Can Block Stock Fall 50% Again? — *Trefis* — https://www.trefis.com/stock/xyz/articles/636248/can-block-stock-fall-50-again/2026-12-18
-- **2026-12-18** · The stock market just staged a monster rally. Don't believe the hype — *Yahoo Finance* — https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html
-- **2026-12-18** · Tech Stocks Fall After Micron Earnings Reverse the AI Trade's Momentum — *Barrons.com* — https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/tech-stocks-fall-after-micron-earnings-reverse-the-ai-trade-s-momentum-srUppHcCRVU6MWYG4fSq?siteid=yhoof2&yptr=yahoo
+- **2026-12-18** · Is Palantir Headed For Another Massive Inning As Stock Breaks Out? — *Investor's Business Daily* — https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo
+- **2026-12-18** · XLI's Worst Fall Cost $62,300; The Market Took $55,200 — *Trefis* — https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18
+- **2026-12-18** · What Could Lift Regeneron Stock? — *Trefis* — https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18
+- **2026-12-18** · Why Did Intel Stock Move? — *Trefis* — https://www.trefis.com/stock/intc/articles/636763/why-did-intel-stock-move/2026-12-18
 
 *Rules, releases and agency actions:*
+- **2026-12-18** · SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings — *sec* — https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings
 - **2026-12-18** · Trump Accounts — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts
 - **2026-12-18** · Trump Accounts; Correction — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction
 - **2026-12-18** · Management of Federal Agency Disbursements — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements
 - **2026-12-18** · Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25863/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit
 - **2026-12-18** · Current Expected Credit Losses — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25862/current-expected-credit-losses
-- **2026-12-18** · Regular Reserve Accounts — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25861/regular-reserve-accounts
 
 ## What we concluded before
 *No prior research — this is the first pass on this name.*
 
-## Prior verdicts elsewhere in Real Estate
-- AKR: no_model · price $19.87
-- COMP: no_model · price $10.56
-- CTRE: no_model · price $39.03
-- CURB: no_model · price $29.33
-- CWK: no_model · price $12.10
-- EPRT: no_model · price $29.97
-- LXP: no_model · price $61.01
-- NHI: no_model · price $65.67
-- RHP: no_model · price $129.33
-- SKT: no_model · price $35.80
-- SLG: no_model · price $52.08
+## Prior verdicts elsewhere in Financials
+- ABCB: no_edge · price $84.99 · fair value $63.06 · gap -25.8%
+- ABR: no_model · price $5.01
+- ACR: no_model · price $14.00
+- AII: no_edge · price $26.16 · fair value $29.15 · gap +11.4%
+- AMSF: no_edge · price $25.99 · fair value $27.31 · gap +5.1%
+- AOMR: no_edge · price $7.27
+- APAM: no_model · price $33.06
+- ASB: no_edge · price $29.76 · fair value $19.75 · gap -33.6%
+- AUB: no_edge · price $40.91 · fair value $30.68 · gap -25.0%
+- AX: no_edge · price $93.72 · fair value $83.09 · gap -11.3%
+- BKU: no_edge · price $44.54 · fair value $41.03 · gap -7.9%
+- BUR: no_model · price $4.35
 
 ---
 

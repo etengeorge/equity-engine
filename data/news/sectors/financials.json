@@ -1,5 +1,33 @@
 [
  {
+  "id": "64520cfd-c2a5-37c3-ab7d-21f9a092524a",
+  "ts": "2026-12-18T14:21:44+00:00",
+  "title": "Sector Update: Financial Stocks Edge Higher Pre-Bell Friday",
+  "summary": "Financial stocks were edging higher pre-bell Friday, with the State Street Financial Select Sector S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-142144226.html",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
+  "id": "cdb3e707-5df4-3ce5-8347-09e6e1fcc3e3",
+  "ts": "2026-12-18T13:38:46+00:00",
+  "title": "XLF's Six Banks Could Cost $191,000 Per $1 Million",
+  "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+  "publisher": "Trefis",
+  "url": "https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18",
+  "tickers": [
+   "XLF"
+  ],
+  "source": "yfinance",
+  "sector": "Financials",
+  "via": "XLF"
+ },
+ {
   "id": "ab3cd4cc-2306-3f6d-adc5-8406eca08dda",
   "ts": "2026-12-17T20:56:45+00:00",
   "title": "Sector Update: Financial Stocks Higher Late Afternoon",

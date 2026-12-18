@@ -226,17 +226,5 @@
    "WLY"
   ],
   "source": "yfinance"
- },
- {
-  "id": "387562b6-fc52-3bbc-a659-2499e06a3445",
-  "ts": "2026-08-19T12:00:00+00:00",
-  "title": "Wiley Launches Its First Spectral Analysis API Portfolio, Giving Labs a Faster Path from Unknown Substance to Validated Answer",
-  "summary": "HOBOKEN, N.J., August 19, 2026--Wiley (NYSE: WLY), a global leader in authoritative content and research intelligence, today announced the launch of its spectral analysis application programming interface (API) portfolio, providing users with a new, faster way to access its trusted spectral data, analytical algorithms, and predictive models\u2014within their own workflows.",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/wiley-launches-first-spectral-analysis-120000189.html",
-  "tickers": [
-   "WLY"
-  ],
-  "source": "yfinance"
  }
 ]

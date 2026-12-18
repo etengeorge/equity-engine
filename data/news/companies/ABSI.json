@@ -1,5 +1,17 @@
 [
  {
+  "id": "0b4eb5be-bab0-3643-a159-3b16838465a5",
+  "ts": "2026-12-18T13:49:25+00:00",
+  "title": "Cathie Wood sends wake-up call to Nvidia stock investors",
+  "summary": "Three straight days of selling look scarier than the actual numbers and one rival bet just flipped the script.",
+  "publisher": "GuruFocus.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sends-wake-call-134925253.html",
+  "tickers": [
+   "ABSI"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "0a77373d-3873-3a42-ab79-0614ff480a6b",
   "ts": "2026-12-18T03:20:09+00:00",
   "title": "Why Absci (ABSI) Is Up 12.8% And What's Next After Hair Loss Trial Data",
@@ -198,18 +210,6 @@
   "summary": "Hair loss biotechs Veradermics, Absci, and Cosmo are drawing investor bets on a market untouched since the 1990s.",
   "publisher": "BeInCrypto",
   "url": "https://beincrypto.com/hair-loss-biotechs-wall-street-trade/",
-  "tickers": [
-   "ABSI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "39654724-db07-3c4b-b6be-ac34f627088c",
-  "ts": "2026-08-19T13:52:40+00:00",
-  "title": "Absci (ABSI) Q2 2026 Earnings Call Transcript",
-  "summary": "Biotech extends runway to 2028 with $100M financing and Eli Lilly deal.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/earnings/call-transcripts/2026/08/19/absci-absi-q2-2026-earnings-call-transcript/",
   "tickers": [
    "ABSI"
   ],

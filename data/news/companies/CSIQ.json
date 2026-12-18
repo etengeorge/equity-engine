@@ -12,6 +12,18 @@
   "source": "yfinance"
  },
  {
+  "id": "e349082a-c69a-34e0-a1eb-3ebf002f27fd",
+  "ts": "2026-12-18T10:25:44+00:00",
+  "title": "Recurrent Energy starts operations at two Arizona energy projects",
+  "summary": "Both projects are backed by long-term power purchase agreements with Arizona Public Service.",
+  "publisher": "Power Technology",
+  "url": "https://www.power-technology.com/news/recurrent-energy-starts-operations-arizona-projects/",
+  "tickers": [
+   "CSIQ"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "10d70e59-8a36-32ab-aec1-b4faf54170d8",
   "ts": "2026-12-17T12:00:00+00:00",
   "title": "Recurrent Energy Expands Its Operating Fleet in Arizona",

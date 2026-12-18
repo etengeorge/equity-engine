@@ -810,47 +810,5 @@
   "source": "yfinance",
   "sector": "Materials",
   "via": "XLB"
- },
- {
-  "id": "44fab747-5271-3912-ae0a-02b46e53834d",
-  "ts": "2026-08-19T14:42:27+00:00",
-  "title": "Are Wall Street Analysts Predicting Steel Dynamics Stock Will Climb or Sink?",
-  "summary": "Steel Dynamics has lagged behind the broader market over the past year, and analysts remain somewhat bullish about the stock\u2019s prospects.",
-  "publisher": "Barchart",
-  "url": "https://www.barchart.com/story/news/3931273/are-wall-street-analysts-predicting-steel-dynamics-stock-will-climb-or-sink",
-  "tickers": [
-   "XLB"
-  ],
-  "source": "yfinance",
-  "sector": "Materials",
-  "via": "XLB"
- },
- {
-  "id": "e06056b7-1b25-3f9f-a394-2f0bfc33dd76",
-  "ts": "2026-08-19T14:22:21+00:00",
-  "title": "Is Wall Street Bullish or Bearish on PPG Industries Stock?",
-  "summary": "PPG Industries has underperformed the broader market over the past year, but analysts are moderately optimistic about the stock\u2019s prospects.",
-  "publisher": "Barchart",
-  "url": "https://www.barchart.com/story/news/3930824/is-wall-street-bullish-or-bearish-on-ppg-industries-stock",
-  "tickers": [
-   "XLB"
-  ],
-  "source": "yfinance",
-  "sector": "Materials",
-  "via": "XLB"
- },
- {
-  "id": "0e26d615-304a-30fa-a4b9-0e9f8a4b9e67",
-  "ts": "2026-08-19T13:21:00+00:00",
-  "title": "Stock Market News for Aug 19, 2026",
-  "summary": "Wall Street closed lower on Tuesday, dragged down by tech and industrial stocks.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-aug-19-132100663.html",
-  "tickers": [
-   "XLB"
-  ],
-  "source": "yfinance",
-  "sector": "Materials",
-  "via": "XLB"
  }
 ]

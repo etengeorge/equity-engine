@@ -1,5 +1,33 @@
 [
  {
+  "id": "115d13d9-0b41-3ab2-acfb-3e470f07a369",
+  "ts": "2026-12-18T14:08:00+00:00",
+  "title": "Stock Market News for Dec 18, 2026",
+  "summary": "Wall Street closed sharply higher on Thursday for the second straight session as stocks tried to stage a comeback, with tech stocks leading the rally after coming under pressure last week.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-18-140800609.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
+  "id": "32c55526-2d91-391f-ae4a-2d6a74aa15fa",
+  "ts": "2026-12-18T12:00:00+00:00",
+  "title": "Will 2027 be a Year of Robotics? ETFs in Focus",
+  "summary": "Robotics ETFs could gain momentum in 2027 on humanoid deployment, policy support and expansion. But are elevated valuations a risk?",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/technology/ai/articles/2027-robotics-etfs-focus-120000154.html",
+  "tickers": [
+   "XLK"
+  ],
+  "source": "yfinance",
+  "sector": "Information Technology",
+  "via": "XLK"
+ },
+ {
   "id": "bfb38ae9-fd42-32a1-b498-93203a5b5d9e",
   "ts": "2026-12-17T22:36:01+00:00",
   "title": "63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First",

@@ -1,114 +1,116 @@
-# TDC — TERADATA
-*Information Technology · brief generated 2026-12-18 · selected as **rotation***
+# AAMI — ACADIAN ASSET MANAGEMENT
+*Financials · brief generated 2026-12-18 · selected as **rotation***
 
 ## Why this name is on today's list
-- rotation position 391/1956
+- rotation position 395/1956
 
 ## Market
 | | |
 |---|---|
-| price | $31.15 |
-| market cap | $2.8B |
-| 5d / 21d / 63d / 252d | -6.1% / -10.7% / +7.8% / +5.0% |
-| 60d avg daily $ volume | $61.1M |
-| beta (vs IWM) | 0.79 (R²=0.1) |
-| 5d volume vs 60d average | 0.9x |
-| balance sheet as of | 2026-09-30 (10-Q) |
-| WACC weights | equity 100% / debt 0% |
+| price | $83.92 |
+| market cap | $3.0B |
+| 5d / 21d / 63d / 252d | -1.4% / -3.4% / -7.4% / +76.1% |
+| 60d avg daily $ volume | $35.4M |
+| beta (vs IWM) | 1.08 (R²=0.334) |
+| 5d volume vs 60d average | 0.7x |
+| balance sheet as of | 2026-09-30 (10-K) |
+| WACC weights | equity 94% / debt 6% |
 
 ## What the market's price already assumes
-Normalized FCFF base **$329.5M** (mean of CFO−capex over 3y, plus after-tax interest)
-  annual FCF, newest first: ['$286.0M', '$279.0M', '$356.0M']
-Enterprise value **$2.4B** · FCFF yield **+13.6%**
+This is a financial. FCFF is meaningless here (debt is raw material, not financing), so the model is justified price/tangible book from sustainable ROTCE.
 
-**Reverse DCF — the 5y FCFF growth the current price requires:**
-
-| WACC | implied 5y FCFF growth |
+| | |
 |---|---|
-| 9.3% − 1pt | -15.0% |
-| **9.3% (point)** | **-12.3%** |
-| 9.3% + 1pt | -9.7% |
+| sustainable ROTCE | n/a |
+| cost of equity | +10.9% |
+| justified P/TBV | None |
+| actual P/TBV | None |
+| tangible book / share | n/a |
+| implied gap | n/a |
 
+## What the sector cohort pays for this
+*A discounted cash flow cannot value negative cash flow, but 'unmodellable' and 'worthless' are different claims. Below is what this name is worth at the multiples its own sector actually trades at. Read the RANGE — a comparables valuation is a statement about the cohort, not about this company.*
 
-> **Stock compensation is 39% of this FCFF base.** Reported operating cash flow adds it back, so the number above treats it as free. Expensing it gives FCFF of **$210.5M** and an implied growth of **-2.4%** instead of -12.3%. Decide which treatment you are underwriting and say so explicitly.
+| multiple | its own | cohort p25 / median / p75 | value at p25 / median / p75 |
+|---|---|---|---|
+| ev_ebitda (n=255) | 19.4x | 4.9x / 7.6x / 11.8x | $20.50 / $32.33 / $50.64 |
+| ev_sales (n=222) | 5.3x | 1.3x / 3.1x / 17.5x | $20.30 / $48.78 / $278.54 |
 
-Naive baseline for comparison: **-2.0%** (5y revenue CAGR -2.0%).
-Gap under that baseline: **+50.7%** (fair value $46.93 vs price $31.15).
+Blended midpoint **$40.55** vs price $83.92 — gap **-51.7%**.
 
-> The baseline is the company's own revenue history mechanically applied to FCFF. It is NOT a thesis and carries no judgment — it exists only to rank candidates. Your job below is to replace it.
+> This number is NOT in the cohort rank or the selection score, on purpose: those are built from DCF gaps and mixing the two would compare different things. It is here for you to judge, not to defer to.
 
-Cohort: **82th percentile** of 119 Information Technology names priced the same way — a HIGH percentile means cheap relative to peers (gap vs cohort median: +82.5%).
+Cohort: **not ranked** — too few comparable Financials names to define a distribution honestly, so judge the absolute gap with extra caution.
 Cohort rank is the honest comparator — absolute gaps shift with the ERP (5.5%) and terminal growth (2.0%) constants, which are choices, not facts.
 
 ## Data-quality flags
 Attack these before you trust any number above.
-- `interest_expense_implies_no_debt_found_on_reported_debt_debt_likely_understated`
-- `stock_comp_is_39%_of_fcff_reported_cash_flow_treats_it_as_free`
+- `no_usable_return_on_tangible_equity`
 
 ## Recent filings
-- 2026-11-06 **10-Q** — https://www.sec.gov/Archives/edgar/data/816761/000162828026071377/tdc-20260930.htm
-- 2026-11-05 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000162828026071034/tdc-20261105.htm
-- 2026-08-17 **8-K** — items 1.01,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000081676126000032/tdc-20260812.htm
-- 2026-08-05 **10-Q** — https://www.sec.gov/Archives/edgar/data/816761/000162828026053103/tdc-20260630.htm
-- 2026-08-04 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000162828026052549/tdc-20260804.htm
-- 2026-08-03 **8-K** — items 5.02,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000081676126000028/tdc-20260730.htm
-- 2026-06-24 **8-K** — items 1.01,1.02,2.03,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000114036126026267/ef20076708_8k.htm
-- 2026-05-19 **8-K** — items 5.02,5.07,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000081676126000020/tdc-20260514.htm
-- 2026-05-06 **10-Q** — https://www.sec.gov/Archives/edgar/data/816761/000162828026031053/tdc-20260331.htm
-- 2026-05-05 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/816761/000162828026030514/tdc-20260505.htm
+- 2026-11-05 **10-Q** — https://www.sec.gov/Archives/edgar/data/1748824/000174882426000005/aami-20260930.htm
+- 2026-10-29 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1748824/000174882426000003/aami-20261029.htm
+- 2026-08-06 **10-Q** — https://www.sec.gov/Archives/edgar/data/1748824/000162828026053869/aami-20260630.htm
+- 2026-07-30 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1748824/000162828026050801/aami-20260730.htm
+- 2026-06-11 **8-K** — items 5.02,5.07,9.01 — https://www.sec.gov/Archives/edgar/data/1748824/000162828026042520/aami-20260611.htm
+- 2026-05-19 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/1748824/000162828026036160/aami-20260519.htm
+- 2026-05-07 **10-Q** — https://www.sec.gov/Archives/edgar/data/1748824/000162828026031710/aami-20260331.htm
+- 2026-04-30 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1748824/000162828026028588/aami-20260430.htm
+- 2026-04-29 **DEF 14A** — https://www.sec.gov/Archives/edgar/data/1748824/000162828026028368/aami-20260424.htm
+- 2026-02-27 **10-K** — https://www.sec.gov/Archives/edgar/data/1748824/000162828026012856/aami-20251231.htm
 
 ## Earnings materials (8-K exhibits)
 *The press release and presentation as filed. EX-99.2 is usually the deck.*
 
-- **2026-11-05** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/816761/000162828026071034/tdc09302026exhibit991.htm
+- **2026-10-29** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/1748824/000174882426000003/aamiearningspresentation.htm
 
 ## News on this company — last 90 days
 *No company-specific news in the store for this window.* That is a fact about coverage, not about the company: a name only earns a per-company news pull when it moves, trades abnormal volume, files an 8-K, or is picked. Absence here means the wire was quiet AND the tape was quiet — treat it as a reason to lower confidence in 'nothing happened', not as confirmation of it.
 
-## What is happening in Information Technology
-*From the sector ETF feed (XLK), which covers every name in this sector whether or not it got its own pull.*
+## What is happening in Financials
+*From the sector ETF feed (XLF), which covers every name in this sector whether or not it got its own pull.*
 
-- **2026-12-17** · 63-Year-Olds Who Want to Retire Soon Have to Solve Their 2,600% Palantir Problem First — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/17/63-year-olds-who-want-to-retire-soon-have-to-solve-their-2600-palantir-problem-first/
-- **2026-12-17** · Sector Update: Tech Stocks Sharply Higher Late Afternoon — *MT Newswires* — https://finance.yahoo.com/technology/articles/sector-tech-stocks-sharply-higher-204444676.html
-- **2026-12-17** · The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/
-- **2026-12-17** · Sector Update: Tech Stocks Sharply Higher Thursday Afternoon — *MT Newswires* — https://finance.yahoo.com/technology/articles/sector-tech-stocks-sharply-higher-183930149.html
+- **2026-12-18** · Sector Update: Financial Stocks Edge Higher Pre-Bell Friday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-higher-142144226.html
+- **2026-12-18** · XLF's Six Banks Could Cost $191,000 Per $1 Million — *Trefis* — https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18
+- **2026-12-17** · Sector Update: Financial Stocks Higher Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205645618.html
+- **2026-12-17** · Sector Update: Financial Stocks Rise Thursday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-thursday-185858317.html
 - **2026-12-17** · Exchange-Traded Funds Higher as US Equities Advance After Midday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html
-- **2026-12-17** · XLK, QQQ And VOO: Count The Stocks, Not Funds — *Trefis* — https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17
-- **2026-12-17** · Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/17/retirees-who-thought-three-index-funds-made-them-bulletproof-just-triple-dipped-into-two-stocks-in-free-fall/
-- **2026-12-17** · Leidos Holdings Stock: Is LDOS Underperforming the Technology Sector? — *Barchart* — https://www.barchart.com/story/news/9331549/leidos-holdings-stock-is-ldos-underperforming-the-technology-sector
-- **2026-12-17** · XLK Owned Nvidia All Along. $10,000 Became About $71,000 — *Trefis* — https://www.trefis.com/stock/xlk/articles/635547/10-000-in-xlk-became-70-000-in-nvidia-489-000-in-intel-17-600/2026-12-17
-- **2026-12-17** · Stock Market News for Dec 17, 2026 — *Zacks* — https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html
+- **2026-12-16** · Sector Update: Financial Stocks Rise Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-210024054.html
+- **2026-12-16** · Sector Update: Financial Stocks Rise Wednesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-wednesday-185517513.html
+- **2026-12-16** · Exchange-Traded Funds Higher as US Equities Advance After Midday — *MT Newswires* — https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-181026417.html
+- **2026-12-16** · SoFi Stock Is Down 63% From Its Record. Time to Buy? — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/16/sofi-stock-is-down-63-from-its-record-time-to-buy/
+- **2026-12-15** · Sector Update: Financial Stocks Retreat Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-205122647.html
 
 ## Market and macro context
-- **2026-12-18** · How Much More Could You Lose In Boeing Stock? — *Trefis* — https://www.trefis.com/stock/ba/articles/636247/how-much-more-could-you-lose-in-boeing-stock/2026-12-18
-- **2026-12-18** · Can Block Stock Fall 50% Again? — *Trefis* — https://www.trefis.com/stock/xyz/articles/636248/can-block-stock-fall-50-again/2026-12-18
-- **2026-12-18** · The stock market just staged a monster rally. Don't believe the hype — *Yahoo Finance* — https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html
-- **2026-12-18** · Tech Stocks Fall After Micron Earnings Reverse the AI Trade's Momentum — *Barrons.com* — https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/tech-stocks-fall-after-micron-earnings-reverse-the-ai-trade-s-momentum-srUppHcCRVU6MWYG4fSq?siteid=yhoof2&yptr=yahoo
+- **2026-12-18** · Is Palantir Headed For Another Massive Inning As Stock Breaks Out? — *Investor's Business Daily* — https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo
+- **2026-12-18** · XLI's Worst Fall Cost $62,300; The Market Took $55,200 — *Trefis* — https://www.trefis.com/stock/xli/articles/636192/10-in-xli-lost-62-300-of-1-million-55-200-was-the-market-s-fall/2026-12-18
+- **2026-12-18** · What Could Lift Regeneron Stock? — *Trefis* — https://www.trefis.com/stock/regn/articles/636791/what-could-lift-regeneron-stock/2026-12-18
+- **2026-12-18** · Why Did Intel Stock Move? — *Trefis* — https://www.trefis.com/stock/intc/articles/636763/why-did-intel-stock-move/2026-12-18
 
 *Rules, releases and agency actions:*
+- **2026-12-18** · SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings — *sec* — https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings
 - **2026-12-18** · Trump Accounts — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts
 - **2026-12-18** · Trump Accounts; Correction — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25926/trump-accounts-correction
 - **2026-12-18** · Management of Federal Agency Disbursements — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements
 - **2026-12-18** · Allowance for Loan and Lease Losses Methodologies and Documentation for Federally Insured Credit Unions — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25863/allowance-for-loan-and-lease-losses-methodologies-and-documentation-for-federally-insured-credit
 - **2026-12-18** · Current Expected Credit Losses — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25862/current-expected-credit-losses
-- **2026-12-18** · Regular Reserve Accounts — *Federal Register (Rule)* — https://www.federalregister.gov/documents/2026/12/18/2026-25861/regular-reserve-accounts
 
 ## What we concluded before
 *No prior research — this is the first pass on this name.*
 
-## Prior verdicts elsewhere in Information Technology
-- AGYS: rich · price $121.59 · fair value $51.01 · gap -58.1%
-- AXTI: no_model · price $81.81
-- BDC: no_model · price $112.52
-- BELFA: no_model · price $176.77
-- BELFB: no_model · price $235.73
-- BOX: no_edge · price $34.86 · fair value $42.31 · gap +21.4%
-- CIFR: no_model · price $15.94
-- CORZ: no_model · price $17.37
-- CVLT: rich · price $136.41 · fair value $87.52 · gap -35.8%
-- EFOR: no_edge · price $32.55 · fair value $36.33 · gap +11.6%
-- FRSH: no_edge · price $13.03
-- HUT: no_model · price $77.00
+## Prior verdicts elsewhere in Financials
+- ABCB: no_edge · price $84.99 · fair value $63.06 · gap -25.8%
+- ABR: no_model · price $5.01
+- ACR: no_model · price $14.00
+- AII: no_edge · price $26.16 · fair value $29.15 · gap +11.4%
+- AMSF: no_edge · price $25.99 · fair value $27.31 · gap +5.1%
+- AOMR: no_edge · price $7.27
+- APAM: no_model · price $33.06
+- ASB: no_edge · price $29.76 · fair value $19.75 · gap -33.6%
+- AUB: no_edge · price $40.91 · fair value $30.68 · gap -25.0%
+- AX: no_edge · price $93.72 · fair value $83.09 · gap -11.3%
+- BKU: no_edge · price $44.54 · fair value $41.03 · gap -7.9%
+- BUR: no_model · price $4.35
 
 ---
 

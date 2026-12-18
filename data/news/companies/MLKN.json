@@ -48,6 +48,18 @@
   "source": "yfinance"
  },
  {
+  "id": "35c81bc1-92cd-387f-bc7e-89bfbf719b36",
+  "ts": "2026-12-17T13:30:00+00:00",
+  "title": "MillerKnoll, Inc. Q2 2027 Earnings Call Summary",
+  "summary": "Moby summary of MillerKnoll, Inc.'s Q2 2027 earnings call",
+  "publisher": "Moby",
+  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-millerknoll-inc-q2-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+  "tickers": [
+   "MLKN"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "f6fb9081-aaad-3cf9-a710-c541c9dd53b0",
   "ts": "2026-12-17T13:13:11+00:00",
   "title": "Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",

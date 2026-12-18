@@ -1,5 +1,33 @@
 [
  {
+  "id": "bcc5e5f5-2072-3f3e-9b91-3a0a2dddc7e0",
+  "ts": "2026-12-18T14:26:03+00:00",
+  "title": "Sector Update: Energy Stocks Rise Premarket Friday",
+  "summary": "Energy stocks were rising premarket Friday, with the State Street Energy Select Sector SPDR ETF (XLE",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-premarket-142603592.html",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
+  "id": "115d13d9-0b41-3ab2-acfb-3e470f07a369",
+  "ts": "2026-12-18T14:08:00+00:00",
+  "title": "Stock Market News for Dec 18, 2026",
+  "summary": "Wall Street closed sharply higher on Thursday for the second straight session as stocks tried to stage a comeback, with tech stocks leading the rally after coming under pressure last week.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-18-140800609.html",
+  "tickers": [
+   "XLE"
+  ],
+  "source": "yfinance",
+  "sector": "Energy",
+  "via": "XLE"
+ },
+ {
   "id": "8e9e6016-664e-30d2-9744-09c4985f7c28",
   "ts": "2026-12-17T20:59:41+00:00",
   "title": "Sector Update: Energy Stocks Gain Late Afternoon",
