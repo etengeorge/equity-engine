@@ -94,41 +94,5 @@
    "IART"
   ],
   "source": "yfinance"
- },
- {
-  "id": "ddeae08e-6927-38c0-acef-73c2a4e54cfe",
-  "ts": "2026-08-18T13:33:33+00:00",
-  "title": "3 Stocks Under $50 with Questionable Fundamentals",
-  "summary": "The $10-50 price range often includes mid-sized businesses with proven track records and plenty of growth runway ahead. They also usually carry less risk than penny stocks, though they\u2019re not immune to volatility as many lack the scale advantages of their larger peers.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-under-50-questionable-133333366.html",
-  "tickers": [
-   "IART"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "3fb685fc-16f7-37c5-ac74-4b8fbb7f87e2",
-  "ts": "2026-08-17T23:10:20+00:00",
-  "title": "3 Value Stocks We Steer Clear Of",
-  "summary": "Value stocks typically trade at discounts to the broader market, offering patient investors the opportunity to buy businesses when they\u2019re out of favor. The key risk, however, is that these stocks are usually cheap for a reason, and a low valuation can reflect underlying business challenges rather than a genuine bargain.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/3-value-stocks-steer-clear-231020762.html",
-  "tickers": [
-   "IART"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "794e8359-6663-32d7-aed2-d8b511fdd220",
-  "ts": "2026-08-14T17:49:00+00:00",
-  "title": "2 Russell 2000 Stocks with Solid Fundamentals and 1 We Find Risky",
-  "summary": "The Russell 2000 (^RUT) is home to many small-cap stocks, offering investors the chance to uncover hidden gems before the broader market catches on. However, these companies often come with higher volatility and risk, as their smaller size makes them more vulnerable to economic downturns.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/2-russell-2000-stocks-solid-174900448.html",
-  "tickers": [
-   "IART"
-  ],
-  "source": "yfinance"
  }
 ]

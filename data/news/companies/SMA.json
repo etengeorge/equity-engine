@@ -286,29 +286,5 @@
    "SMA"
   ],
   "source": "yfinance"
- },
- {
-  "id": "35fdd123-aba9-3237-b950-1c1570ec3af0",
-  "ts": "2026-08-18T20:15:00+00:00",
-  "title": "SmartStop Closes Canadian Maple Bond Offering for CAD $200 Million",
-  "summary": "LADERA RANCH, Calif., August 18, 2026--SmartStop Closes Canadian Maple Bond Offering for CAD $200 Million",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/real-estate/articles/smartstop-closes-canadian-maple-bond-201500280.html",
-  "tickers": [
-   "SMA"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "bcad2844-a854-316e-b8d2-c3af51db81b4",
-  "ts": "2026-08-13T14:58:43+00:00",
-  "title": "SmartStop (SMA) Q2 2026 Earnings Call Transcript",
-  "summary": "FFO per share surged 17.6% on margin expansion and expense control.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/smartstop-sma-q2-2026-earnings-call-transcript/",
-  "tickers": [
-   "SMA"
-  ],
-  "source": "yfinance"
  }
 ]

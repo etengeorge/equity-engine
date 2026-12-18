@@ -1,5 +1,29 @@
 [
  {
+  "id": "8273f1d7-58e6-358e-a30b-28c2a5331c9d",
+  "ts": "2026-12-17T22:29:02+00:00",
+  "title": "Eledon Pharmaceuticals stock drops after public offering launch",
+  "summary": "Investing.com -- Eledon Pharmaceuticals Inc (NASDAQ:ELDN) stock fell over 22% in after-hours trading Thursday after the company announced the launch of an underwritten public offering of shares of its common stock on Nasdaq.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/eledon-pharmaceuticals-stock-drops-public-222902333.html",
+  "tickers": [
+   "ELDN"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "3393048d-3add-3257-89ca-1e6ad48c8cae",
+  "ts": "2026-12-17T21:45:00+00:00",
+  "title": "Eledon Pharmaceuticals Announces Proposed Public Offering",
+  "summary": "IRVINE, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Eledon Pharmaceuticals, Inc. (\u201cEledon\u201d) (NASDAQ: ELDN) today announced that it has commenced an underwritten public offering of (i) shares of its common stock, or pre-funded warrants in lieu thereof, (ii) accompanying Series A warrants each representing the right to purchase (a) one share of common stock, or a pre-funded warrant in lieu thereof, (b) Series B warrants each representing the right to purchase (x) one share of common stock, or a pre-",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/healthcare/articles/eledon-pharmaceuticals-announces-proposed-public-214500710.html",
+  "tickers": [
+   "ELDN"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "a347ba61-ceab-34e2-ad2c-c17374ae1789",
   "ts": "2026-11-24T12:00:00+00:00",
   "title": "Eledon Pharmaceuticals\u2019 Tegoprubart Anchors Immunosuppression Regimen for Massachusetts General Hospital Pig Kidney Recipient Who Reached One Year of Organ Survival, the Longest Reported in a Living Human",
@@ -78,18 +102,6 @@
   "summary": "IND submitted to FDA for Eledon-sponsored, registrational study of tegoprubart in islet cell transplantation for patients with type 1 diabetes First patients enrolled in new investigator-initiated study of tegoprubart in patients with renal dysfunction receiving an islet cell transplant First patient dosed under compassionate use of tegoprubart for conversion from tacrolimus in islet cell transplant recipients with calcineurin inhibitor related kidney dysfunction First patients dosed under compa",
   "publisher": "GlobeNewswire",
   "url": "https://finance.yahoo.com/healthcare/articles/eledon-pharmaceuticals-announces-islet-cell-110000558.html",
-  "tickers": [
-   "ELDN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "1ec515aa-5e1a-3f6e-8ef3-cb5eb9f86ac8",
-  "ts": "2026-08-13T20:05:00+00:00",
-  "title": "Eledon Pharmaceuticals Reports Second Quarter 2026 Financial Results and Recent Business Highlights",
-  "summary": "Successful End-of-Phase 2 meeting with FDA supports advancement of tegoprubart into a global Phase 3 kidney transplantation trial, on track to initiate in late 2026 Long-term Phase 2 BESTOW data presented at ATC 2026 demonstrated sustained higher kidney function and improved patient-reported outcomes with tegoprubart compared with tacrolimus Updated islet cell transplantation data presented at ADA 2026 showed 100% insulin independence in all 12 patients with type 1 diabetes Cash, cash equivalent",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/healthcare/articles/eledon-pharmaceuticals-reports-second-quarter-200500992.html",
   "tickers": [
    "ELDN"
   ],

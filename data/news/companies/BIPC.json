@@ -166,17 +166,5 @@
    "BIPC"
   ],
   "source": "yfinance"
- },
- {
-  "id": "5b50d033-3f63-3e9b-9847-ebe99e7f391a",
-  "ts": "2026-08-18T13:00:00+00:00",
-  "title": "Implied Volatility Surging for Brookfield Infrastructure Stock Options",
-  "summary": "Investors need to pay close attention to BIPC stock based on the movements in the options market lately.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/options/articles/implied-volatility-surging-brookfield-infrastructure-130000138.html",
-  "tickers": [
-   "BIPC"
-  ],
-  "source": "yfinance"
  }
 ]

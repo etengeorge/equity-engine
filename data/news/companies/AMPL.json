@@ -106,29 +106,5 @@
    "AMPL"
   ],
   "source": "yfinance"
- },
- {
-  "id": "ac032f95-9ed4-3f04-83e4-f72246e801c6",
-  "ts": "2026-08-14T17:09:00+00:00",
-  "title": "3 Unprofitable Stocks We Keep Off Our Radar",
-  "summary": "Unprofitable companies face headwinds as they struggle to keep operating expenses under control. Some may be investing heavily, but the majority fail to convert spending into sustainable growth.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/3-unprofitable-stocks-keep-off-170900494.html",
-  "tickers": [
-   "AMPL"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b7161bf3-c9be-3353-8adf-3ac38d838e28",
-  "ts": "2026-08-14T00:29:00+00:00",
-  "title": "The Top 5 Analyst Questions From Amplitude\u2019s Q2 Earnings Call",
-  "summary": "Amplitude\u2019s Q2 results reflected continued momentum in its transition toward an AI-driven product development platform, with management attributing growth to increased adoption of AI-native capabilities and expanded enterprise relationships. CEO Spenser Skates noted that both AI-native startups and large enterprises contributed to growth in customers with over $100,000 in annual recurring revenue. The integration of Statsig, an experimentation and feature management solution, enabled Amplitude t",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-analyst-questions-amplitude-002900168.html",
-  "tickers": [
-   "AMPL"
-  ],
-  "source": "yfinance"
  }
 ]

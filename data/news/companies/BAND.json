@@ -418,17 +418,5 @@
    "BAND"
   ],
   "source": "yfinance"
- },
- {
-  "id": "2208a25a-3898-3698-9a86-1868658e6a65",
-  "ts": "2026-08-19T07:32:00+00:00",
-  "title": "Zacks Industry Outlook Highlights Bandwidth and Anterix",
-  "summary": "Bandwidth and Anterix stand to benefit from fiber, 5G, IoT and cloud trends as communication infrastructure demand expands.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-bandwidth-073200909.html",
-  "tickers": [
-   "BAND"
-  ],
-  "source": "yfinance"
  }
 ]

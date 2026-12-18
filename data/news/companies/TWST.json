@@ -478,17 +478,5 @@
    "TWST"
   ],
   "source": "yfinance"
- },
- {
-  "id": "eb6b4d50-066e-31ac-8863-6b7f54de73f2",
-  "ts": "2026-08-19T05:21:59+00:00",
-  "title": "\u2018Pharma Bro\u2019 Martin Shkreli Slams Anthropic\u2019s Claude Drug-Discovery Claims: \u2018This Is Not Impressive Work\u2019",
-  "summary": "Claude-designed proteins successfully bound to 14 of 15 targets in independent testing by Adaptyv Bio and Twist Bioscience.",
-  "publisher": "Stocktwits",
-  "url": "https://stocktwits.com/news-articles/markets/equity/martin-shkreli-anthropic-claude-drug-discovery-claims/cZYdE2tRJkJ",
-  "tickers": [
-   "TWST"
-  ],
-  "source": "yfinance"
  }
 ]

@@ -298,41 +298,5 @@
    "STEP"
   ],
   "source": "yfinance"
- },
- {
-  "id": "bff1a2d0-e39d-33e2-bbe2-1a3e182b610f",
-  "ts": "2026-08-18T16:45:33+00:00",
-  "title": "StepStone Group (STEP): Buy, Sell, or Hold Post Q2 Earnings?",
-  "summary": "Over the past six months, StepStone Group\u2019s stock price fell to $48.28. Shareholders have lost 15.1% of their capital, which is disappointing considering the S&P 500 has climbed by 13.1%. This was partly driven by its softer quarterly results and might have investors contemplating their next move.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/stepstone-group-step-buy-sell-164533583.html",
-  "tickers": [
-   "STEP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "da659654-1e77-3310-9351-60d5e8b2db92",
-  "ts": "2026-08-18T14:01:15+00:00",
-  "title": "Velaura AI raises $110M Series A, hits $1B valuation",
-  "summary": "The Santa Clara company's Titan Core chip platform promises a 2-4x improvement in performance per watt for AI workloads",
-  "publisher": "Quartz",
-  "url": "https://qz.com/velaura-ai-series-a-funding-round-ai-chips-power-efficiency-081826",
-  "tickers": [
-   "STEP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "2703de1a-4ee5-341e-b131-eeb1a9c47164",
-  "ts": "2026-08-18T12:01:12+00:00",
-  "title": "Chip designer Velaura AI valued at more than $1 billion in funding round",
-  "summary": "Velaura AI said on Tuesday it raised $110 million in a Series A funding round that valued the chip-designing startup \u200cat more than $1 billion, with investors backing its technology that can \u200clower power consumption and operating costs at AI data centers. The funding round was led by Seligman \u200bVentures, with participation from new investor Capricorn Investment Group. Existing investors Samsung Catalyst Fund, StepStone Group and Maverick Silicon also participated.",
-  "publisher": "Reuters",
-  "url": "https://finance.yahoo.com/technology/ai/articles/chip-designer-velaura-ai-valued-120112868.html",
-  "tickers": [
-   "STEP"
-  ],
-  "source": "yfinance"
  }
 ]

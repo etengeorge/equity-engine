@@ -1,5 +1,29 @@
 [
  {
+  "id": "faba5720-d964-34fb-b907-10731cb8c8af",
+  "ts": "2026-12-18T10:25:44+00:00",
+  "title": "Recurrent Energy starts operations at two Arizona energy projects",
+  "summary": "Both projects are backed by long-term power purchase agreements with Arizona Public Service.",
+  "publisher": "Energy Monitor",
+  "url": "https://www.energymonitor.ai/news/recurrent-energy-starts-operations-arizona-projects/",
+  "tickers": [
+   "CSIQ"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "10d70e59-8a36-32ab-aec1-b4faf54170d8",
+  "ts": "2026-12-17T12:00:00+00:00",
+  "title": "Recurrent Energy Expands Its Operating Fleet in Arizona",
+  "summary": "Recurrent Energy, a subsidiary of Canadian Solar Inc. (\"Canadian Solar\") (NASDAQ: CSIQ) and a leading global developer, owner, and operator of solar and energy storage assets, today announced the commercial operation of its Papago PV and Desert Bloom BESS projects, both located in Maricopa County, Arizona.",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/energy/articles/recurrent-energy-expands-operating-fleet-120000152.html",
+  "tickers": [
+   "CSIQ"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "89a487c2-3dbd-31a8-af83-0176ec901f2a",
   "ts": "2026-12-11T07:09:22+00:00",
   "title": "Canadian Solar (CSIQ) Stock Sees Fair Value Cut As Analysts Focus On Liquidity Risks",

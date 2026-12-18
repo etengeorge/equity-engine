@@ -22,17 +22,5 @@
    "INTA"
   ],
   "source": "yfinance"
- },
- {
-  "id": "78783a02-4329-3f86-829e-8194d914cd03",
-  "ts": "2026-08-15T19:17:00+00:00",
-  "title": "The AI Problem at Law Firms Isn't Hallucination. It's Honesty.",
-  "summary": "Generic AI chatbots have a specific problem inside law firms: They answer honestly, even when the person asking isn't allowed to know the answer. Intapp's Celeste is built to say \"no comment\" when it has to.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/investing/2026/08/15/the-ai-problem-at-law-firms-isnt-hallucination-its/",
-  "tickers": [
-   "INTA"
-  ],
-  "source": "yfinance"
  }
 ]

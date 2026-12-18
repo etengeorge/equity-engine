@@ -1,5 +1,29 @@
 [
  {
+  "id": "a5437b68-0870-3fd7-bf29-dd6767701882",
+  "ts": "2026-12-17T23:20:49+00:00",
+  "title": "Forward Industries (FWDI) Q4 Call: SOL Per Share Up 10.4%",
+  "summary": "AI-generated: Forward Industries Inc (FWDI) posted Q4 net income of $389.7 million and grew SOL per share 10.4% to 0.0806, though a sharp Solana price drop since quarter-end cut preliminary NAV per share to $2.81.",
+  "publisher": "GuruFocus.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/forward-industries-fwdi-q4-call-232049042.html",
+  "tickers": [
+   "FWDI"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "61f4426d-fc6a-35ae-a066-6e0684d0b1c2",
+  "ts": "2026-12-17T23:13:45+00:00",
+  "title": "What Forward Industries (FWDI) Said on Its Q4 Earnings Call",
+  "summary": "Forward Industries (NASDAQ:FWDI) reported a sharp increase in its Solana holdings and a fourth-quarter profit driven by digital asset gains, but executives said a subsequent decline in SOL prompted the company to restructure its debt and reduce exposure to margin calls. The company ended its fiscal",
+  "publisher": "MarketBeat",
+  "url": "https://www.marketbeat.com/instant-alerts/transcript-what-forward-industries-fwdi-said-on-its-q4-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
+  "tickers": [
+   "FWDI"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "72bd246f-46f7-3be8-a63b-79f7bdea2a9e",
   "ts": "2026-12-07T19:00:00+00:00",
   "title": "DeFi Development Adds 4,918 SOL as Shares Trade Below Treasury Value",
@@ -222,66 +246,6 @@
   "summary": "Revenue surged 332% year-over-year as SOL holdings climbed to 7.6 million tokens.",
   "publisher": "Motley Fool",
   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/19/forward-industries-fwdi-q3-2026-earnings-call-transcript/",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "9bb85377-cbca-3607-9506-8e7f49840df6",
-  "ts": "2026-08-14T14:51:50+00:00",
-  "title": "Solana Price Forecast: Exhaustion Candles Anticipate 10% Drop for SOL",
-  "summary": "Solana (SOL) faces renewed downside risks with a potential 10% correction toward the $68 support level as bearish exhaustion candles form near the $77 resistance.",
-  "publisher": "FX Empire",
-  "url": "https://finance.yahoo.com/markets/crypto/articles/solana-price-forecast-exhaustion-candles-145150350.html",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "c5194e68-2851-3966-83b8-802964a3d934",
-  "ts": "2026-08-14T09:24:55+00:00",
-  "title": "Bit Digital Stock Rises Despite $107.2 Million Q2 Loss",
-  "summary": "Bit Digital stock climbed after a $107.2 million quarterly loss, breaking from the selloff hitting rival crypto treasury firms.",
-  "publisher": "BeInCrypto",
-  "url": "https://beincrypto.com/bit-digital-stock-q2-loss-ethereum/",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "1c0deae6-6888-3e03-a8fa-5fc6de2e51b4",
-  "ts": "2026-08-13T12:30:00+00:00",
-  "title": "Forward Industries, Inc. Q3 2026 Earnings Call Summary",
-  "summary": "Moby summary of Forward Industries, Inc.'s Q3 2026 earnings call",
-  "publisher": "Moby",
-  "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-forward-industries-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b8e6799a-b7a1-379f-a5ab-5e781977ae03",
-  "ts": "2026-08-13T05:00:30+00:00",
-  "title": "Forward Industries Inc (FWDI) (Q3 2026) Earnings Call Highlights: Strategic SOL Accumulation ...",
-  "summary": "Forward Industries Inc (FWDI) reports a net loss driven by digital asset volatility, but highlights strong SOL growth, index inclusion, and a robust pipeline for accretive treasury expansion.",
-  "publisher": "GuruFocus.com",
-  "url": "https://finance.yahoo.com/markets/crypto/articles/forward-industries-inc-fwdi-q3-050030363.html",
-  "tickers": [
-   "FWDI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "7ad67e46-775a-31af-b93b-ff34ea85e042",
-  "ts": "2026-08-13T04:42:50+00:00",
-  "title": "Solana Writedowns Push Forward Industries to $69 Million Q3 Loss",
-  "summary": "Forward Industries posted a $69 million fiscal Q3 loss as Solana writedowns hit, though SOL per share rose 9%.",
-  "publisher": "BeInCrypto",
-  "url": "https://beincrypto.com/forward-industries-q3-loss-solana-writedowns/",
   "tickers": [
    "FWDI"
   ],

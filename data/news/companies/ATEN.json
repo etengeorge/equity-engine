@@ -1,5 +1,17 @@
 [
  {
+  "id": "2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3",
+  "ts": "2026-12-17T13:12:28+00:00",
+  "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+  "summary": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
+  "publisher": "Investor's Business Daily",
+  "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+  "tickers": [
+   "ATEN"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "163c7f23-0fd6-3725-b686-a740afa1f1e0",
   "ts": "2026-12-10T21:10:59+00:00",
   "title": "Top 3 Cybersecurity Stocks To Watch In December 2026",
@@ -354,54 +366,6 @@
   "summary": "The New York Stock Exchange (NYSE) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market update for market insights before trading begins.",
   "publisher": "PR Newswire",
   "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-adds-weather-tracking-125500607.html",
-  "tickers": [
-   "ATEN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "7de7b338-8165-3f47-bb02-e5e812cb010a",
-  "ts": "2026-08-14T20:09:41+00:00",
-  "title": "Is A10\u2019s New On\u2011Prem AI Gateway Reframing The Investment Case For A10 Networks (ATEN)?",
-  "summary": "In early August 2026, A10 Networks launched the A10 AI Gateway, a centralized control plane for routing, cost management, and governance across enterprise AI agents, applications, and LLMs, showcased at Black Hat USA and designed to run fully within customers\u2019 own environments for data sovereignty. This move effectively positions A10 as both an AI infrastructure and AI security enabler, tying its core networking strengths to emerging on-premise AI operations and lifecycle protection...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/technology/ai/articles/a10-prem-ai-gateway-reframing-200941122.html",
-  "tickers": [
-   "ATEN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "26326695-bb80-3adf-bd20-eaa5bef06c1a",
-  "ts": "2026-08-14T17:11:47+00:00",
-  "title": "A10 Networks (ATEN) Stock May Be Above Fair Value On AI Gateway Launch",
-  "summary": "A10 Networks stock has delivered strong multi year gains, yet its valuation signals are mixed. The current Discounted Cash Flow (DCF) based intrinsic value appears roughly in line with the market price, while the market multiple checks suggest the shares may be expensive. A10 Networks has returned 123.0% over the past 5 years, which places recent valuation concerns in the context of a strong longer term run. The launch of the A10 AI Gateway can support expectations for future AI related...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/a10-networks-aten-stock-may-171147794.html",
-  "tickers": [
-   "ATEN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "50bfda7e-514a-3abc-9a2b-3160171922d2",
-  "ts": "2026-08-14T11:12:48+00:00",
-  "title": "What Does A10 Networks (ATEN) Launch Of AI Gateway Mean For Enterprise AI?",
-  "summary": "A10 Networks (NYSE:ATEN) launched the A10 AI Gateway, an intelligent control plane for enterprise AI operations. The new platform provides centralized governance, intelligent routing, real-time observability, and cost management across AI agents and large language models. The release expands A10 Networks' AI portfolio and targets enterprises running and securing AI workloads within their own environments. The move puts a fresh spotlight on the broader buildout of AI infrastructure, which...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/technology/ai/articles/does-a10-networks-aten-launch-111248050.html",
-  "tickers": [
-   "ATEN"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "cd6f0476-83c3-3cc5-9862-54edf5906ab9",
-  "ts": "2026-08-13T13:00:00+00:00",
-  "title": "A10 Networks Launches A10 AI Gateway, an Intelligent Control Plane for All AI Operations",
-  "summary": "SAN JOSE, Calif., August 13, 2026--A10 Networks Launches A10 AI Gateway, an Intelligent Control Plane for All AI Operations",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/a10-networks-launches-a10-ai-130000537.html",
   "tickers": [
    "ATEN"
   ],

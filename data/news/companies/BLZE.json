@@ -1,5 +1,41 @@
 [
  {
+  "id": "96df69bf-870d-334e-9c6f-f773a282f87a",
+  "ts": "2026-12-15T21:02:27+00:00",
+  "title": "Innodata stands out in small-cap software screen despite sector pressure",
+  "summary": "Investing.com -- Software sentiment is a tug-of-war between AI victims and AI beneficiaries, and small-cap names are bearing the brunt of the pressure.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/innodata-stands-small-cap-software-210227882.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "7c0b7efc-02cd-336e-9c95-ec363ca5b217",
+  "ts": "2026-12-15T14:00:00+00:00",
+  "title": "Backblaze Q3 Drive Stats: 96% of New Drives Are 20TB+, Moving the Storage Challenge From Hardware to Software",
+  "summary": "SAN FRANCISCO, December 15, 2026--Backblaze, Inc. (Nasdaq: BLZE), the capacity tier for AI, today published its Q3 2026 Drive Stats report. Of the 17,320 drives Backblaze deployed in the quarter, 96% (16,607) were 20TB or larger.",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/backblaze-q3-drive-stats-96-140000487.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "b2bdfbbc-a8d5-3ace-8f48-64423d43b6b9",
+  "ts": "2026-12-10T17:40:01+00:00",
+  "title": "Backblaze: 3 Key Takeaways for Long-Term Investors",
+  "summary": "Multiyear contracts from AI infrastructure providers are locking in revenue visibility, while a doubling of new AI builders entering the pipeline potentially signal sustained demand ahead.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/earnings/takeaways/2026/12/10/backblaze-3-key-takeaways-for-long-term-investors/",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "5912b06a-0f47-371c-af43-50006d909e66",
   "ts": "2026-12-03T13:55:02+00:00",
   "title": "Wall Street Analysts See a 151.17% Upside in Backblaze (BLZE): Can the Stock Really Move This High?",
@@ -282,18 +318,6 @@
   "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
   "publisher": "MT Newswires",
   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-194639070.html",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "7c747cdb-e1f2-3297-9f38-95810e8214ca",
-  "ts": "2026-08-18T20:03:00+00:00",
-  "title": "Backblaze Announces Proposed Private Offering of $150 Million of Convertible Senior Notes",
-  "summary": "SAN FRANCISCO, August 18, 2026--Backblaze, Inc. (Nasdaq: BLZE), the storage platform powering AI and data-intensive workloads, today announced that it intends to offer, subject to market and other conditions, $150 million aggregate principal amount of Convertible Senior Notes due 2031 (the \"Notes\") in a private offering (the \"Offering\") to qualified institutional buyers pursuant to Rule 144A under the Securities Act of 1933, as amended (the \"Securities Act\"). Backblaze also expects to grant the",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-announces-proposed-private-offering-200300530.html",
   "tickers": [
    "BLZE"
   ],

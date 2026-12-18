@@ -406,53 +406,5 @@
    "SBET"
   ],
   "source": "yfinance"
- },
- {
-  "id": "4cecd32f-32e8-39af-8ed4-e48f6cb15517",
-  "ts": "2026-08-14T19:01:05+00:00",
-  "title": "SharpLink Will Stake $200M of Ethereum Through Lido's wstETH",
-  "summary": "Sharplink plans to stake roughly 12% of its total Ethereum holdings through Lido, earning yield while staying active in DeFi.",
-  "publisher": "decrypt",
-  "url": "https://decrypt.co/375672/sharplink-stake-200m-ethereum-lido-wsteth",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "4b17a7b6-7678-3983-9bae-2f825f053c74",
-  "ts": "2026-08-14T17:27:33+00:00",
-  "title": "MicroStrategy sends harsh response to fresh MSCI delisting threat",
-  "summary": "Strategy (Nasdaq: MSTR), the world's leading Bitcoin (BTC) treasury company led by billionaire Michael Saylor, faces another MSCI (formerly Morgan Stanley Capital International) delisting threat as the index provider opened a new consultation on the eligibility of non-operating ...",
-  "publisher": "TheStreet",
-  "url": "https://www.thestreet.com/crypto/markets/microstrategy-sends-harsh-response-to-fresh-msci-delisting-threat",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "0daa1171-6383-3fc2-a847-a9bb4d82ae6a",
-  "ts": "2026-08-14T01:15:00+00:00",
-  "title": "SharpLink Deploys $200M in Ethereum Through Lido to Expand DeFi Yield Strategy",
-  "summary": "SharpLink Inc. (NASDAQ: $SBET) is putting another $200 million of its Ethereum treasury to work, this time through ...",
-  "publisher": "CryptoProwl",
-  "url": "https://www.cryptoprowl.com/releases/sharplink-deploys-200m-in-ethereum-through-lido-to-expand-defi-yield-strategy-6420",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "9bd0ee61-f34e-330e-be18-4745f6b07697",
-  "ts": "2026-08-13T12:00:00+00:00",
-  "title": "Sharplink to Deploy $200M ETH Staking Allocation with Lido",
-  "summary": "One of the world's largest corporate holders of ETH adds wstETHto its treasury to enhance DeFi yield Miami, FL, Aug. 13, 2026 (GLOBE NEWSWIRE) -- Sharplink, Inc. (Nasdaq: SBET), one of the world's largest corporate holders of Ether (\"ETH\") and a prominent advocate of Ethereum adoption, today announced that it will stake $200M of ETH through Lido, the largest liquid staking protocol on Ethereum. Sharplink will receive wrapped staked ETH (\u201cwstETH\u201d), a token representing staked ETH and its associat",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-deploy-200m-eth-staking-120000039.html",
-  "tickers": [
-   "SBET"
-  ],
-  "source": "yfinance"
  }
 ]

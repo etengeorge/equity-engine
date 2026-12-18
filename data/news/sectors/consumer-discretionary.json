@@ -1,5 +1,159 @@
 [
  {
+  "id": "251f2378-428b-3ad2-a9a2-edfbd5fa0729",
+  "ts": "2026-12-17T20:55:20+00:00",
+  "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+  "summary": "Consumer stocks rose late Thursday afternoon with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205520561.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "e94728df-7376-3814-b4dd-cbd3ac5dea2e",
+  "ts": "2026-12-17T18:52:34+00:00",
+  "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
+  "summary": "Consumer stocks were higher Thursday afternoon, with the State Street Consumer Staples Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-185234486.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "6eb1db5e-180b-3ffb-9b84-d1290503862b",
+  "ts": "2026-12-16T20:50:38+00:00",
+  "title": "Sector Update: Consumer Stocks Ease Late Afternoon",
+  "summary": "Consumer stocks eased late Wednesday afternoon with the State Street Consumer Staples Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-ease-afternoon-205038211.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "d728056e-bfff-3338-bf12-3432c93e5eef",
+  "ts": "2026-12-16T18:26:51+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
+  "summary": "Consumer stocks were mixed Wednesday afternoon, with the State Street Consumer Staples Select Sector",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-182651975.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "ed6d5d34-9c60-354c-9ca1-c811326e8de3",
+  "ts": "2026-12-16T13:11:22+00:00",
+  "title": "XLY ETF: How Much Rides On Amazon And Tesla?",
+  "summary": "The State Street Consumer Discretionary Select Sector SPDR ETF (XLY) is down about 4% this year counting dividends. An S&P 500 fund, which holds the 500 largest US companies, is up about 2%. If a large part of your savings is in XLY, that is a reason to look at what the money rides on. The fund holds companies that sell what people want more than need, such as cars and hotels. But much of your money sits in just two, Amazon and Tesla.",
+  "publisher": "Trefis",
+  "url": "https://www.trefis.com/stock/xly/articles/635364/xly-etf-how-much-rides-on-amazon-and-tesla/2026-12-16",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "4b610467-4514-302f-acc4-5609530bbbfd",
+  "ts": "2026-12-15T20:48:06+00:00",
+  "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+  "summary": "Consumer stocks fell late Tuesday afternoon with the State Street Consumer Staples Select Sector SPD",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-204806845.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "14ea5803-a7ce-31f2-868a-60ec2e40c075",
+  "ts": "2026-12-15T18:27:08+00:00",
+  "title": "Sector Update: Consumer Stocks Decline in Afternoon Trading",
+  "summary": "Consumer stocks were lower Tuesday afternoon, with the State Street Consumer Staples Select Sector S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-182708997.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "a6469f69-ae0a-30c5-8a1c-d02e03e36daf",
+  "ts": "2026-12-15T13:52:25+00:00",
+  "title": "Sector Update: Consumer Stocks Advancing Pre-Bell Tuesday",
+  "summary": "Consumer stocks were advancing premarket Tuesday, with the State Street Consumer Staples Select Sect",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advancing-pre-135225383.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "3078c116-30b9-329c-ba0b-bffbac0bd26a",
+  "ts": "2026-12-14T20:46:32+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+  "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204632530.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "869ab2f6-c69d-34b5-b6df-e9c37f773973",
+  "ts": "2026-12-14T18:55:28+00:00",
+  "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
+  "summary": "Consumer stocks were mixed Monday afternoon, with the State Street Consumer Staples Select Sector SP",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-185528971.html",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
+  "id": "4fb0352b-c060-338b-9bde-f3deb2e87d41",
+  "ts": "2026-12-14T09:09:12+00:00",
+  "title": "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers\u2014 RH, WOOF, BIRK Stocks Drag",
+  "summary": "Earnings and guidance split the consumer trade, rewarding companies that showed momentum and punishing those that signaled a harder road.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct",
+  "tickers": [
+   "XLY"
+  ],
+  "source": "yfinance",
+  "sector": "Consumer Discretionary",
+  "via": "XLY"
+ },
+ {
   "id": "2d96eab8-9908-3e8b-bb09-3498bbe8183f",
   "ts": "2026-12-11T20:47:18+00:00",
   "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",

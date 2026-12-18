@@ -394,29 +394,5 @@
    "HTZ"
   ],
   "source": "yfinance"
- },
- {
-  "id": "e92f9844-7a85-33b2-aa26-27dab1acdd6b",
-  "ts": "2026-08-14T21:17:00+00:00",
-  "title": "3 Small-Cap Stocks That Concern Us",
-  "summary": "Small-cap stocks can be incredibly lucrative investments because their lack of analyst coverage leads to frequent mispricings. However, these businesses (and their stock prices) often stay small because their subscale operations make it harder to expand their competitive moats.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/3-small-cap-stocks-concern-211700331.html",
-  "tickers": [
-   "HTZ"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "22d19ee7-2a0b-38a9-a30d-734163261d28",
-  "ts": "2026-08-14T10:52:00+00:00",
-  "title": "A Big Inflation Risk Still Looms for Stock Markets",
-  "summary": "Applied Materials forecast fails to dazzle, White House to crack down on tariff evasion, the shipping world is in chaos, and more news to start your day.",
-  "publisher": "Barrons.com",
-  "url": "https://www.barrons.com/articles/stock-market-inflation-things-to-know-today-6248a89f?siteid=yhoof2&yptr=yahoo",
-  "tickers": [
-   "HTZ"
-  ],
-  "source": "yfinance"
  }
 ]

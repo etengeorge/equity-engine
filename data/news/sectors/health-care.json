@@ -1,5 +1,131 @@
 [
  {
+  "id": "748927b9-8a76-3976-83ab-fea4a06cb634",
+  "ts": "2026-12-17T20:46:04+00:00",
+  "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+  "summary": "Healthcare stocks rose late Thursday afternoon with the NYSE Healthcare Index climbing 0.5% and the",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-204604140.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "96a276a8-0394-326a-be0f-bfb268236841",
+  "ts": "2026-12-17T18:44:29+00:00",
+  "title": "Sector Update: Healthcare Stocks Advance Thursday Afternoon",
+  "summary": "Healthcare stocks rose Thursday afternoon, with the NYSE Healthcare Index up 0.3% and the State Stre",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-thursday-184429097.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "ec52eb24-29b7-31ab-b2dd-a6c3d493b06f",
+  "ts": "2026-12-16T20:51:01+00:00",
+  "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+  "summary": "Healthcare stocks rose late Wednesday afternoon with the NYSE Healthcare Index adding 0.1% and the S",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205101479.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "ec42703b-6cdc-33f6-bb83-6ac753ebe116",
+  "ts": "2026-12-16T15:30:00+00:00",
+  "title": "3 Overvalued Stocks to Sell and 3 Value Stocks to Buy",
+  "summary": "Stock market volatility creates both risk and opportunity. That's a valuable lesson from 2026 we can apply for 2027.",
+  "publisher": "Kiplinger",
+  "url": "https://www.kiplinger.com/investing/stocks-to-buy/overvalued-stocks-to-sell-and-value-stocks-to-buy",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "c1df8b4c-c516-318a-b13f-612b7f3c78c3",
+  "ts": "2026-12-15T21:08:24+00:00",
+  "title": "Which 3 ETFs Change How Much UnitedHealth You Really Own?",
+  "summary": "If you like UnitedHealth Group but worry about holding just one stock, it helps to remember that you carry its specific problems on your own. Simply Wall St flags a high level of debt and warns that shareholder lawsuits over Medicare billing and cybersecurity could mean higher legal costs and reputational damage. Owning UnitedHealth Group inside a fund that also holds other businesses changes how much those issues can push your overall portfolio around. It also tones down any big wins from...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-change-much-unitedhealth-210824859.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "37e824f7-afe4-30fa-8e63-d8e33d1eb952",
+  "ts": "2026-12-15T18:23:26+00:00",
+  "title": "Sector Update: Healthcare Stocks Fall Tuesday Afternoon",
+  "summary": "Healthcare stocks fell Tuesday afternoon, with the NYSE Healthcare Index dropping 1.2% and the State",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-tuesday-182326218.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "f673e001-f283-30e3-a8c0-79fb900a18f9",
+  "ts": "2026-12-14T18:46:38+00:00",
+  "title": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
+  "summary": "Healthcare stocks were lower Monday afternoon, with the NYSE Healthcare Index decreasing 0.7% and th",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-184638753.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "c5d6e3cb-66d1-37c9-9695-a11c3e14ade7",
+  "ts": "2026-12-14T13:30:33+00:00",
+  "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+  "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.2%, and the actively tra",
+  "publisher": "MT Newswires",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
+  "id": "1b2cb581-6a1d-3b67-aaea-d5f994464aac",
+  "ts": "2026-12-14T10:26:02+00:00",
+  "title": "Healthcare Stocks Are Crushing the Market in 2026. History Says December Could Bring More Gains",
+  "summary": "Healthcare stocks are leaving tech in the dust, and the rotation may be just getting started.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/14/healthcare-stocks-are-crushing-the-market-in-2026-history-says-december-could-bring-more-gains/",
+  "tickers": [
+   "XLV"
+  ],
+  "source": "yfinance",
+  "sector": "Health Care",
+  "via": "XLV"
+ },
+ {
   "id": "696e49b2-2d69-3138-a243-84e6bf658471",
   "ts": "2026-12-11T20:51:57+00:00",
   "title": "Sector Update: Healthcare Stocks Mixed Late Afternoon",
