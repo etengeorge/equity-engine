@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SHAK — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Consumer Discretionary / SHAK</p><h1>SHAK <span style='color:var(--faint);font-weight:400'>SHAKE SHACK INC CLASS A</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$67.82</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>SHAK — SHAKE SHACK INC CLASS A</h1><p><em>Consumer Discretionary · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $67.82</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $67.82 Shake Shack is priced on unit growth, not on current cash flow. The market is paying about 12.4x fiscal 2026 guided Adjusted EBITDA of $225-235 million for a brand compounding system-wide sales 12.8%, opening 60-65 Company-operated and 40-45 licensed Shacks a year against a 738-unit system, with 23 consecutive quarters of positive same-Shack sales and five consecutive quarters of positive traffic. On that view the reported free cash flow is near zero only because the company is spending roughly $125 million a year building restaurants that will still be earning in twenty years, and the right base is restaurant-level profit less maintenance capital, not cash flow after the whole build.</p><p><strong>What changed.</strong> Q3 2026 (reported 2026-11-05) was solid and the fiscal 2026 guidance is intact. Total revenue grew 15.2% to $423.3 million; Shack sales $408.0 million, up 15.6%; system-wide sales $644.8 million, up 12.8%; same-Shack sales +2.5% including +0.8% traffic; restaurant-level profit $91.7 million at a 22.5% margin, DOWN 30 basis points; operating income $21.5 million against $18.5 million; Adjusted EBITDA $62.8 million, up 16.0%. Twenty-one new Company-operated and sixteen new licensed Shacks opened, a Q3 record for unit expansion, and the company now expects the HIGH end of its 40-45 licensed opening range. Average weekly sales were $75 thousand, DOWN 3.8% year over year — new units are opening at lower volumes than the existing base. Fiscal 2026 guidance: total revenue $1.6-1.7 billion, Adjusted EBITDA $225-235 million, D&amp;A $124-128 million, pre-opening $26-28 million, equity-based compensation about $20 million, net income $45-55 million. Licensed results were still held back by the Middle East conflict, though those pressures moderated from the first half.</p><p><strong>Base case.</strong> I decline to supply a growth rate, because the answer is set by a maintenance-versus-growth capital split that Shake Shack does not disclose and the range spans a factor of eight. On the engine&#x27;s convention — CFO less TOTAL capital expenditure — the base is $27.7 million and the market requires +68.2% five-year FCFF growth, which is not a statement about anything: it charges the company the full cost of building 60-65 restaurants a year and then asks for growth on what is left, counting the same dollar twice. On a sustaining construction, with maintenance capital estimated at roughly $40 million of the $165.8 million spent (60-65 openings at roughly $2.0 million of build cost each accounts for about $125 million) and stock compensation charged, the base is about $190 million and the market requires +11.1%. On the intermediate test the standing rule actually permits — total capital expenditure against depreciation, where $165.8 million against $106.6 million of D&amp;A confirms genuine growth spend exists — charging D&amp;A-level sustaining capital gives a base near $125 million and a requirement of about +18%. Those three constructions are all defensible and they do not converge.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: That I am refusing where I should be calling it expensive. Two of the three defensible constructions say the market requires growth at or above what the business delivers: +68% on total capital expenditure and about +18% on a depreciation-based sustaining base, against Adjusted EBITDA growth of 16% that is already decelerating in the guide. The tell that the unit build is not compounding value is on the face of the release — average weekly sales DOWN 3.8% and restaurant-level margin down 30 basis points — so the new units dilute the base they are added to. And the pre-opening line is $26-28 million a year of real cash that Adjusted EBITDA does NOT add back, which is a growth cost already charged against the earnings the multiple is struck on.</li><li>What would prove it: A disclosed split of maintenance versus new-unit capital expenditure, or a new-Shack build-cost and target-return disclosure, either of which would collapse the eight-fold range to a single construction. Short of that: average weekly sales — stabilisation would mean the new units are landing at base volumes, continued decline would mean they are not.</li><li>Already visible today: Partly, and against the bull on the inputs but for the bull on the multiple. Visible against: AWS down 3.8%, restaurant-level margin down 30 basis points, and basic weighted-average Class A shares ROSE from 40,250 thousand to 40,399 thousand in the quarter and 40,199 to 40,349 for thirty-nine weeks, so the roughly $20 million a year of equity compensation is NOT being paid for and the expensed treatment is the honest one. Visible for: 12.4x guided Adjusted EBITDA is not a demanding multiple for a 738-unit brand with 23 consecutive quarters of positive comps, a long unit runway and net cash of $70 million — and at the most generous base the market requires only +8.5%, which is BELOW the 16-17% the company is currently delivering, so the WDFC test fails in the company&#x27;s favour.</li><li>Left unresolved: The maintenance-versus-growth capital split, which is the entire answer. Shake Shack guides total capital expenditure implicitly through its opening count and gives no breakdown, so my $40 million maintenance estimate is derived from an assumed $2.0 million build cost per Shack that the company does not publish. The AROC disclosure test — which fires when a filer reports maintenance and growth capital separately — does NOT fire here, so the rescue that construction permits is unavailable as a matter of disclosure rather than of judgment. I also could not determine the Up-C tax receivable agreement liability or the cash tax rate, which on a 25-27% adjusted pro forma tax rate materially affects any owner-earnings figure.</li></ul><p><strong>Key risks.</strong> Average weekly sales down 3.8% year over year: new Shacks are opening at lower volumes than the existing base, so unit growth is diluting sales per unit; Restaurant-level profit margin down 30 basis points to 22.5% on labour and other operating expense, with pricing already doing the work; Basic weighted-average Class A shares ROSE 0.4% year over year against roughly $20 million a year of equity compensation — the compensation is not being paid for; $639.9 million of operating lease liability sits outside the $2.80 billion enterprise value — 23% of it — for an operator that owns no real estate, so the stated enterprise value captures well under the full capital employed; Pre-opening costs of $26-28 million a year are a real cash cost of growth that Adjusted EBITDA does not add back; Licensed results remain exposed to the Middle East conflict, and <code>shares_source</code> and <code>shares_asof</code> are both NULL on an Up-C whose Class B shares accompany LLC interests <strong>Watch for.</strong> Any disclosure splitting maintenance from new-unit capital expenditure, or a published build cost and target return per Shack — either collapses the valuation range to one construction; Average weekly sales: stabilisation means the new units are landing at base volumes; a second year of decline means they are not; Restaurant-level profit margin against the 22.0-23.0% guide — below 22% changes the new-unit return arithmetic; Basic weighted-average Class A share count: a reversal from growth to shrinkage would make the reported cash flow defensibly free; Fiscal 2027 opening guidance — a cut from 60-65 would be management conceding the returns, and would also release roughly $125 million a year of capital</p><p><strong>Data quality.</strong> Three flags raised and the series defect underneath them is the one that matters. <code>negative_fcf_year_in_window</code> and <code>lumpy_fcff_spread_2.7x_of_mean</code> name symptoms and point at nothing; NEITHER CYCLE FLAG COULD FIRE, because <code>fcff_series</code> is [$56.5M, $35.7M, -$14.0M] newest first, so min &lt; 0 &lt; max and a ratio test is undefined — the OSIS sign-crossing condition exactly, on a series that is strictly MONOTONIC and rising as the unit base matures. Averaging a build year of minus $14.0 million into the base is what produces the $27.7 million figure, the +68.2% implied growth and the 14th-percentile cohort rank. The third flag, <code>stock_comp_is_64%_of_fcff</code>, was settled by the BOX test on BASIC weighted-average Class A shares and FAILS against the company: 40,399 thousand against 40,250 thousand for the quarter and 40,349 against 40,199 for thirty-nine weeks, so the count ROSE 0.4% while about $20 million a year of equity compensation was issued, and the expensed end is honest. UNFLAGGED and structural: this is the AROC growth-capital condition. <code>capex_series</code> of [$165.8M, $135.5M, $146.2M] against <code>dep_amort_series</code> of [$106.6M, $102.5M, $91.2M] is 1.56x, so genuine growth capital exists and CFO-less-TOTAL-capex is the wrong definition of owner earnings — but the AROC rescue requires the filer to disclose the split and Shake Shack does not, so my $40 million maintenance estimate is an assumption, not a filed number. Two further items. <code>shares_source</code> and <code>shares_asof</code> are both NULL — the SAH hard gate — and the value used, 41,847,000, is modestly low against a 2026-10-28 cover page of 40,421,151 Class A plus 2,380,789 Class B = 42,801,940, so market capitalisation is understated about 2.2%; immaterial next to the base question but it is the same unfixed defect. And <code>operating_lease_liability</code> of $639,888 thousand is 23% of enterprise value on a company that leases every site, which the engine excludes by design and does not flag at this ratio. NO NUMBER IS RECORDED: the three defensible bases span $27.7 million to $210 million and the market&#x27;s requirement spans +8.5% to +69%, so per the TMDX rule correcting a wrong refusal obliges me to show the corrected answer is determinate, and here it is not. Beta of 1.348 at R-squared 0.230 is a genuine regression, so for once the discount rate is NOT the problem — the capital split is.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1620533/000162053326000041/shak-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1620533/000162053326000041/shak-20260930.htm</a> (10-Q, quarter ended 2026-09-30 — read via adhoc-fetch for the cover-page Class A and Class B share counts and the balance sheet)</li><li>EX-99.2 to the 8-K of 2026-11-05 — Q3 2026 Shareholder Letter, read in full (data/adhoc/SHAK/2026-11-05-EX-99.2.txt): fiscal 2026 guidance table, Adjusted EBITDA and restaurant-level profit reconciliations, average weekly sales and unit counts by quarter, D&amp;A and pre-opening detail, and the basic and diluted weighted-average Class A share counts</li><li>EX-99.1 to the same 8-K — Q3 2026 press release (data/adhoc/SHAK/2026-11-05-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1620533/000162053326000034/shak-20260701.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1620533/000162053326000034/shak-20260701.htm</a> (10-Q, quarter ended 2026-07-01)</li><li>EX-99.2 to the 8-K of 2026-08-05 — Q2 2026 Shareholder Letter (data/adhoc/SHAK/2026-08-05-EX-99.2.txt)</li><li>Company news feed in the brief: 7 items held, newest 2026-09-23 — i.e. nothing after the Q3 report, so the quarter was read from the filings</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Consumer%20Discretionary/SHAK.md'>research/Consumer Discretionary/SHAK.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

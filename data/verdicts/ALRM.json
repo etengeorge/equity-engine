@@ -1,0 +1,193 @@
+{
+  "ticker": "ALRM",
+  "date": "2026-12-18",
+  "sector": "Information Technology",
+  "name": "ALARM.COM HOLDINGS",
+  "method": "fcff",
+  "verdict": "rich",
+  "conviction": "medium",
+  "final_growth": 0.06,
+  "bear_growth": 0.02,
+  "bull_growth": 0.1,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 64.0999984741211,
+  "market_implied_growth": 0.04274103121412309,
+  "cohort_pct": 77.3,
+  "priced": {
+    "ok": true,
+    "method": "fcff",
+    "analyst_growth": 0.06,
+    "market_implied_growth": 0.04274103121412309,
+    "growth_delta": 0.017258968785876905,
+    "fair_value": 52.62513663337342,
+    "price": 64.0999984741211,
+    "gap": -0.17901500957726835,
+    "fair_value_band": {
+      "low": 46.553608638697774,
+      "point": 52.62513663337342,
+      "high": 60.96320928991384
+    },
+    "fcff_base_used": 113400000,
+    "base_overridden": true,
+    "scenarios": {
+      "ok": true,
+      "wacc_point": 0.08370457527866955,
+      "wacc_steps": [
+        -0.02,
+        -0.01,
+        0.0,
+        0.01,
+        0.02
+      ],
+      "fcff_base_used": 113400000,
+      "price": 64.0999984741211,
+      "grid": [
+        {
+          "case": "bear",
+          "growth": 0.02,
+          "cells": [
+            {
+              "wacc": 0.06370457527866955,
+              "fair_value": 62.61743627895284,
+              "gap": -0.023128895951016415
+            },
+            {
+              "wacc": 0.07370457527866955,
+              "fair_value": 52.57026722891601,
+              "gap": -0.17987100654705868
+            },
+            {
+              "wacc": 0.08370457527866955,
+              "fair_value": 45.67739879420751,
+              "gap": -0.28740405801025537
+            },
+            {
+              "wacc": 0.09370457527866954,
+              "fair_value": 40.65493485166175,
+              "gap": -0.36575763152201557
+            },
+            {
+              "wacc": 0.10370457527866955,
+              "fair_value": 36.83251616968266,
+              "gap": -0.4253897496650808
+            }
+          ],
+          "fair_value_at_point_wacc": 45.67739879420751,
+          "gap_at_point_wacc": -0.28740405801025537
+        },
+        {
+          "case": "base",
+          "growth": 0.06,
+          "cells": [
+            {
+              "wacc": 0.06370457527866955,
+              "fair_value": 73.12397781807721,
+              "gap": 0.14077971230528719
+            },
+            {
+              "wacc": 0.07370457527866955,
+              "fair_value": 60.96320928991384,
+              "gap": -0.048935869873283355
+            },
+            {
+              "wacc": 0.08370457527866955,
+              "fair_value": 52.62513663337342,
+              "gap": -0.17901500957726835
+            },
+            {
+              "wacc": 0.09370457527866954,
+              "fair_value": 46.553608638697774,
+              "gap": -0.2737346373339973
+            },
+            {
+              "wacc": 0.10370457527866955,
+              "fair_value": 41.93612380797279,
+              "gap": -0.34577028383388275
+            }
+          ],
+          "fair_value_at_point_wacc": 52.62513663337342,
+          "gap_at_point_wacc": -0.17901500957726835
+        },
+        {
+          "case": "bull",
+          "growth": 0.1,
+          "cells": [
+            {
+              "wacc": 0.06370457527866955,
+              "fair_value": 85.2715422324144,
+              "gap": 0.3302893020635693
+            },
+            {
+              "wacc": 0.07370457527866955,
+              "fair_value": 70.65451318876573,
+              "gap": 0.10225452216337994
+            },
+            {
+              "wacc": 0.08370457527866955,
+              "fair_value": 60.63739165857372,
+              "gap": -0.05401882836152205
+            },
+            {
+              "wacc": 0.09370457527866954,
+              "fair_value": 53.347426632502504,
+              "gap": -0.167746834595631
+            },
+            {
+              "wacc": 0.10370457527866955,
+              "fair_value": 47.806823451259,
+              "gap": -0.2541837037553143
+            }
+          ],
+          "fair_value_at_point_wacc": 60.63739165857372,
+          "gap_at_point_wacc": -0.05401882836152205
+        }
+      ],
+      "summary": {
+        "bear": -0.28740405801025537,
+        "base": -0.17901500957726835,
+        "bull": -0.05401882836152205
+      },
+      "downside": -0.4253897496650808,
+      "upside": 0.3302893020635693
+    },
+    "fundamentals_source": "store",
+    "flags": []
+  },
+  "parse_notes": [],
+  "devils_advocate": {
+    "strongest_counter": "That the base correction is too harsh and the enterprise value correction double-counts. On the engine's own base of $153.9 million at a corrected enterprise value of $3,101 million the market requires only +7.4%, which against five-year revenue growth of 10.3% is roughly fair, not rich \u2014 so the entire verdict rests on whether stock compensation is charged. And the engine's three-year window includes fiscal 2024's $196.3 million of cfo-capex; if that is the normal level and fiscal 2025's $137.0 million the aberration, the base is too low rather than too high. On the balance sheet, the convertible is not ordinary debt: the 2029 notes carry a 2.25% coupon and roughly 6.8 million shares of conversion value already sit in the diluted count, so adding $491.8 million to enterprise value AND leaving the dilution in the diluted share count arguably charges for it twice.",
+    "what_would_prove_it": "Year-over-year basic weighted-average share count through fiscal 2027 together with gross repurchase dollars. If the count starts falling 2-3% a year on repurchases materially above the stock-compensation charge, the compensation is being paid for and the reported base is defensible. On the other side, fiscal 2027 SaaS and licence revenue growth: sustained double digits would make +14.8% reachable.",
+    "already_visible": "Yes, and it decides the question against the company. The share count is the test and it has been run: basic shares fell 0.8% over nine months against $40.6 million a year of stock compensation, so the repurchases are doing little more than offsetting dilution \u2014 the expensed end is the honest one. On the convertible, the double-count objection fails on its own terms: the engine's enterprise value reconciles EXACTLY to market capitalisation plus $110 million less $534.7 million of cash, so the $491,829 thousand of convertible senior notes on the 2026-09-30 balance sheet is almost entirely absent from enterprise value, while the diluted share count the engine does NOT use is the only place the conversion appears. The engine is therefore counting it neither as debt nor as equity. And underlying cash generation is already falling once the company's own quantified working-capital swing is removed.",
+    "unresolved": "What the engine's $110 million of recorded `total_debt` actually is \u2014 I could not match it to any line on the 2026-09-30 balance sheet, which shows only the $491,829 thousand of convertible senior notes plus operating lease liabilities. I therefore corrected enterprise value conservatively to market capitalisation plus the convertible less cash ($3,101 million) rather than adding the $110 million on top ($3,211 million), and the required growth is +14.8% on the former and +15.7% on the latter. I also could not obtain the SaaS-versus-hardware revenue split or subscriber growth for Q3 2026 from the documents I read, so my 6% base case is anchored on total company history rather than on the segment that matters. `interest_expense` is recorded as None against material debt \u2014 the CON form \u2014 so the base carries no interest add-back at all; at 2.25% on $500 million that is only about $8 million after tax, which is immaterial here but is the same unfixed defect."
+  },
+  "what_changed": "Q3 2026 and the nine months to 2026-09-30 (10-Q filed 2026-11-05) show the business going backwards on earnings while cash flow flatters it on timing. Nine-month net income FELL to $81.9 million from $97.0 million, diluted EPS to $1.61 from $1.80. Nine-month operating cash flow rose $50.2 million to $167.6 million \u2014 but MD&A quantifies the cause: 'a $60.5 million increase in cash from operating assets and liabilities', itself 'primarily due to a $49.5 million change in accounts receivable, accounts payable and other current liabilities primarily due to the timing of disbursements, including payments for taxes, and the collection of receipts'. Strip the working-capital swing the company itself sizes and underlying operating cash flow is about $107 million against $117.4 million a year earlier \u2014 DOWN. Separately, the 0% 2026 convertible notes were repaid in full in cash on 2026-01-14 ($500.0 million), replaced in the capital structure by the 2.25% 2029 notes issued May 2024 \u2014 a permanent ~$11.3 million a year of interest the prior structure did not carry \u2014 and money-market balances fell from $933.0 million at 2025-12-31 to $472.7 million at 2026-09-30. No company-specific news is in the store for the 90-day window, which lowers my confidence that nothing else happened rather than confirming it.",
+  "consensus_case": "At $64.10 Alarm.com is priced as a durable SaaS platform for professionally-installed security and smart-home, with a dealer channel that is genuinely hard to replicate, high gross retention, and a net-cash balance sheet that just retired $500 million of convertibles in cash. The bull case is that the hardware line masks mid-to-high single-digit SaaS growth and that reported free cash flow of roughly $150 million against a $3.1 billion market capitalisation is a 5% yield on a recurring revenue stream. That is a coherent price \u2014 but only if the $40.6 million of annual stock compensation is free and the $491.8 million of convertible notes on the balance sheet are not debt. Neither is true.",
+  "base_case_rationale": "Alarm.com's economics are the SaaS and licence line: recurring, high-margin, growing high single digits as dealers add subscribers, with hardware flat to declining and lumpy. Total revenue has compounded about 10% over five years but the recent trajectory is slower, and nine-month net income is down 16% while underlying cash generation is flat. I take 6% five-year FCFF growth on an owner-earnings base that charges stock compensation: roughly SaaS growth less the reinvestment needed to hold the dealer channel, with no credit for hardware recovery. The key judgment is the base, not the growth. The BOX test settles the stock-compensation flag against the company: basic weighted-average shares fell only 0.8% over nine months (49,379,098 against 49,788,187) while roughly $40.6 million a year of stock compensation was issued, so after offsetting dilution the cash cost of holding the count flat is approximately equal to the charge, and the honest base is the expensed $113.4 million rather than the reported $153.9 million.",
+  "key_risks": [
+    "Nine-month net income down 16% and diluted EPS down 11% while the stock sits 23.6% higher than a year ago",
+    "Underlying operating cash flow is DOWN once the $60.5 million working-capital swing the company itself quantifies is removed \u2014 the reported 43% increase is timing",
+    "$40.6 million a year of stock compensation against a share count that fell only 0.8%: the compensation is not being paid for, and the reported cash flow treats it as free",
+    "The 0% 2026 convertible was replaced by 2.25% 2029 paper, a permanent ~$11.3 million a year of interest, and money-market balances halved from $933.0 million to $472.7 million in nine months",
+    "Professionally-installed security faces structural share loss to DIY and to carrier and insurer bundles; the dealer channel is the moat and also the single point of failure",
+    "No company-specific news in the 90-day store, so I am relying wholly on filings for a quarter in which earnings fell"
+  ],
+  "watch_for": [
+    "Basic weighted-average share count in fiscal 2027 against gross repurchase dollars \u2014 a 2-3% annual shrink would overturn the base correction and with it the verdict",
+    "SaaS and licence revenue growth: sustained double digits makes the market's +14.8% requirement reachable",
+    "Whether operating cash flow holds once the accounts-receivable and payable timing reverses, as the company's own MD&A implies it must",
+    "Any refinancing or repurchase of the 2.25% 2029 convertible notes, which would settle the enterprise-value question outright",
+    "Hardware revenue trend \u2014 a return to growth would change the mix argument materially"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000019/alrm-20260930.htm (10-Q, quarter ended 2026-09-30 \u2014 read in full via adhoc-fetch: balance sheet convertible notes lines, cash flow statement, MD&A working-capital attribution, basic and diluted weighted-average shares, convertible notes 2026 and 2029 notes)",
+    "EX-99.1 to the 8-K of 2026-11-05 \u2014 Q3 2026 press release (data/adhoc/ALRM/2026-11-05-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000015/alrm-20260630.htm (10-Q, quarter ended 2026-06-30)",
+    "EX-99.1 to the 8-K of 2026-08-06 \u2014 Q2 2026 press release (data/adhoc/ALRM/2026-08-06-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000005/alrm-20251231.htm (10-K for fiscal 2025, referenced for the three-year cash-flow window)",
+    "Company news: NO company-specific items in the 90-day store for this name \u2014 recorded as a fact about coverage, not about the company"
+  ],
+  "flags": [
+    "stock_comp_is_26%_of_fcff_reported_cash_flow_treats_it_as_free"
+  ]
+}

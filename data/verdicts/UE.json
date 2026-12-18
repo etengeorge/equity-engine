@@ -1,0 +1,60 @@
+{
+  "ticker": "UE",
+  "date": "2026-12-18",
+  "sector": "Real Estate",
+  "name": "URBAN EDGE PROPERTIES",
+  "method": "none",
+  "verdict": "no_model",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 18,
+  "price_at_verdict": 19.799999237060547,
+  "market_implied_growth": null,
+  "cohort_pct": null,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "That 12.9x FFO as Adjusted is not cheap at all for this portfolio, and the quality of the FFO is worse than the headline. Nine-month results carry $8.4 million ($0.06 per share, about 4% of the full-year guide) of NON-RECURRING environmental remediation reimbursements, and the quarter's net income is flattered by a $36 million disposal gain. Headline FFO actually FELL year over year in the quarter. Strip the non-recurring reimbursement and the run-rate multiple is nearer 13.5x, and the growth is being bought with capital recycling \u2014 selling at one cap rate and buying at another \u2014 rather than generated organically, which is finite.",
+    "what_would_prove_it": "Fiscal 2027 FFO as Adjusted guidance stripped of non-recurring items, against the $1.52-$1.54 base; and the conversion schedule of the signed-but-not-open pipeline, which is the entire source of the current same-property NOI growth.",
+    "already_visible": "Partly. The $8.4 million of non-recurring reimbursement and the $36 million disposal gain are both disclosed and both real, so the quality caveat is established rather than speculative. What supports the company is equally visible and harder to argue with: a 27% new lease cash SPREAD is a measured fact about below-market in-place rent, occupancy is flat at 96.6% with a 20 basis point sequential improvement, and same-property NOI growth ACCELERATED from 3.5% year-to-date to 4.5% in the quarter. Guidance was raised, not cut.",
+    "unresolved": "I did not attempt a net asset value, which is the frame a shopping-centre REIT is actually bought and sold on, because I could not obtain the portfolio's in-place cap rate or recent transaction comparables from the documents I read. I therefore cannot say whether 12.9x FFO is cheap or dear against private-market value, only that it is unremarkable against the public comparables this engine has previously looked at. I also could not reconcile the extract's balance sheet, which the engine dates 2026-03-31 and labels a 10-K on a December-year-end filer, to anything in the filings."
+  },
+  "what_changed": "Q3 2026 (reported 2026-10-28) RAISED full-year guidance: net income to $0.86-$0.88 per diluted share, FFO to $1.59-$1.61 and FFO as Adjusted to $1.52-$1.54, with the midpoint of FFO as Adjusted up $0.01. FFO as Adjusted was $50.5 million or $0.38 per share in the quarter, up 6% year over year, while headline FFO FELL to $50.4 million from $52.0 million on lower non-cash revenue from a prior-year below-market lease intangible write-off. Net income attributable to common shareholders was $51.4 million against $14.9 million, driven by a $36 million gain on the disposal of Briarcliff Commons. Capital recycling continued: Briarcliff Commons sold for $60.5 million, The Shops at West Falls Church acquired for $40.4 million, and \u2014 AFTER the quarter end, in October 2026 \u2014 a first entry into Florida with the $90.3 million acquisition of Regency Court in Boca Raton. Nine-month results also carried $8.4 million, or $0.06 per diluted share, of non-recurring reimbursements for previously incurred environmental remediation costs. No company-specific news is in the 90-day store.",
+  "consensus_case": "At $19.80 Urban Edge trades at about 12.9x the midpoint of its own raised fiscal 2026 guidance for FFO as Adjusted of $1.52-$1.54 per diluted share. That is a defensible-to-attractive multiple for a Washington-to-Boston grocery-anchored and street-retail portfolio running 96.6% leased occupancy, same-property NOI growth of 4.5% in the quarter and 3.5% year to date, new lease cash spreads of 27% and net debt at 38% of total market capitalisation. The market's reservation is the balance-sheet one \u2014 the portfolio is smaller and more redevelopment-weighted than the large shopping-centre REITs, and 38% leverage into a higher-for-longer rate environment limits the pace of accretive recycling.",
+  "base_case_rationale": "No DCF base case is supplied. The engine declines to model this name (`status: not_modelled`, `sector_has_no_defensible_free_model`) and that refusal is correct: for a REIT, CFO less capital expenditure is not owner earnings, because redevelopment and acquisition spend run through investing while the depreciation that makes net income meaningless runs through operations. The honest frame is FFO, and on FFO the name is reasonably priced rather than mispriced. What I will NOT do is read the multiples blend, which is unusable for three independent reasons set out below.",
+  "key_risks": [
+    "Nine-month results include $8.4 million ($0.06 per share, ~4% of the full-year FFO as Adjusted guide) of non-recurring environmental remediation reimbursements, and Q3 net income is flattered by a $36 million disposal gain",
+    "Headline FFO per share FELL to $0.38 from $0.40 year over year in the quarter; only FFO as Adjusted grew",
+    "Net debt at 38% of total market capitalisation into a higher-for-longer rate environment constrains the capital recycling that is driving the portfolio upgrade",
+    "Same-property NOI growth is being delivered by rent commencements from the signed-but-not-open pipeline \u2014 a finite, dated source rather than a run rate",
+    "The extract's balance sheet is dated 2026-03-31 and labelled a 10-K on a December-year-end filer, and the $90.3 million Regency Court acquisition closed in October 2026, after it",
+    "`shares_asof` is 2026-04-24 at 126,019,994 shares against roughly 132.7 million diluted implied by the FFO per share arithmetic \u2014 about 5% understated"
+  ],
+  "watch_for": [
+    "Fiscal 2027 FFO as Adjusted guidance stripped of non-recurring items, against the $1.52-$1.54 base",
+    "The conversion schedule and rent commencement timing of the signed-but-not-open pipeline",
+    "New lease cash spreads: a fall from 27% would mean the below-market rent opportunity is closing",
+    "Leased occupancy against 96.6% \u2014 this portfolio has little room to improve and a single anchor vacancy is measurable",
+    "Further capital recycling terms: the spread between disposal and acquisition cap rates is what makes the strategy accretive"
+  ],
+  "sources": [
+    "EX-99.1 to the 8-K of 2026-10-28 \u2014 Q3 2026 earnings release, read in full via adhoc-fetch (data/adhoc/UE/2026-10-28-EX-99.1.txt): the raised full-year guidance ranges, FFO and FFO as Adjusted per diluted share, same-property NOI growth, leased occupancy, new lease cash spreads, net debt to total market capitalisation, the Briarcliff Commons disposal and West Falls Church and Regency Court acquisitions, and the $8.4 million non-recurring environmental reimbursement",
+    "EX-99.2 to the same 8-K \u2014 supplemental disclosure (data/adhoc/UE/2026-10-28-EX-99.2.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1611547/000161154726000070/ue-20260930.htm (10-Q, quarter ended 2026-09-30)",
+    "https://www.sec.gov/Archives/edgar/data/1611547/000161154726000059/ue-20260630.htm (10-Q, quarter ended 2026-06-30)",
+    "https://www.sec.gov/Archives/edgar/data/1611547/000161154726000022/ue-20251231.htm (10-K for fiscal 2025)",
+    "Company news: NO company-specific items in the 90-day store for this name \u2014 recorded as a fact about coverage, not about the company"
+  ],
+  "flags": [
+    "balance_sheet_262d_old_enterprise_value_may_predate_a_financing",
+    "sector_has_no_defensible_free_model"
+  ]
+}

@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ALRM — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Information Technology / ALRM</p><h1>ALRM <span style='color:var(--faint);font-weight:400'>ALARM.COM HOLDINGS</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-rich'>rich</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$64.10</b></div><div>Analyst gap<b>-18%</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>ALRM — ALARM.COM HOLDINGS</h1><p><em>Information Technology · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — RICH (conviction: medium)</h2><ul><li><strong>Verdict:</strong> rich · price $64.10 · fair value $52.63 · gap -17.9%</li><li><strong>Growth:</strong> market implies +4.3%, analyst says +6.0% (delta +1.7%)</li><li><strong>FCFF base overridden</strong> by the analyst to $113.4M</li></ul><p><strong>Scenarios.</strong> Fair value at each growth case, across the discount rate.</p><p>| case | growth | 6.4% | 7.4% | 8.4% | 9.4% | 10.4% | |---|---|---|---|---|---|---| | bear | +2.0% | $62.62 | $52.57 | $45.68 | $40.65 | $36.83 | | base | +6.0% | $73.12 | $60.96 | $52.63 | $46.55 | $41.94 | | bull | +10.0% | $85.27 | $70.65 | $60.64 | $53.35 | $47.81 |</p><p>At the point WACC of 8.4%: bear -28.7%, base -17.9%, bull -5.4% Across the whole grid the gap ranges -42.5% to +33.0% — that spread is the honest precision of this model, not the point estimate.</p><p><strong>The case for the price.</strong> At $64.10 Alarm.com is priced as a durable SaaS platform for professionally-installed security and smart-home, with a dealer channel that is genuinely hard to replicate, high gross retention, and a net-cash balance sheet that just retired $500 million of convertibles in cash. The bull case is that the hardware line masks mid-to-high single-digit SaaS growth and that reported free cash flow of roughly $150 million against a $3.1 billion market capitalisation is a 5% yield on a recurring revenue stream. That is a coherent price — but only if the $40.6 million of annual stock compensation is free and the $491.8 million of convertible notes on the balance sheet are not debt. Neither is true.</p><p><strong>What changed.</strong> Q3 2026 and the nine months to 2026-09-30 (10-Q filed 2026-11-05) show the business going backwards on earnings while cash flow flatters it on timing. Nine-month net income FELL to $81.9 million from $97.0 million, diluted EPS to $1.61 from $1.80. Nine-month operating cash flow rose $50.2 million to $167.6 million — but MD&amp;A quantifies the cause: &#x27;a $60.5 million increase in cash from operating assets and liabilities&#x27;, itself &#x27;primarily due to a $49.5 million change in accounts receivable, accounts payable and other current liabilities primarily due to the timing of disbursements, including payments for taxes, and the collection of receipts&#x27;. Strip the working-capital swing the company itself sizes and underlying operating cash flow is about $107 million against $117.4 million a year earlier — DOWN. Separately, the 0% 2026 convertible notes were repaid in full in cash on 2026-01-14 ($500.0 million), replaced in the capital structure by the 2.25% 2029 notes issued May 2024 — a permanent ~$11.3 million a year of interest the prior structure did not carry — and money-market balances fell from $933.0 million at 2025-12-31 to $472.7 million at 2026-09-30. No company-specific news is in the store for the 90-day window, which lowers my confidence that nothing else happened rather than confirming it.</p><p><strong>Base case.</strong> Alarm.com&#x27;s economics are the SaaS and licence line: recurring, high-margin, growing high single digits as dealers add subscribers, with hardware flat to declining and lumpy. Total revenue has compounded about 10% over five years but the recent trajectory is slower, and nine-month net income is down 16% while underlying cash generation is flat. I take 6% five-year FCFF growth on an owner-earnings base that charges stock compensation: roughly SaaS growth less the reinvestment needed to hold the dealer channel, with no credit for hardware recovery. The key judgment is the base, not the growth. The BOX test settles the stock-compensation flag against the company: basic weighted-average shares fell only 0.8% over nine months (49,379,098 against 49,788,187) while roughly $40.6 million a year of stock compensation was issued, so after offsetting dilution the cash cost of holding the count flat is approximately equal to the charge, and the honest base is the expensed $113.4 million rather than the reported $153.9 million.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: That the base correction is too harsh and the enterprise value correction double-counts. On the engine&#x27;s own base of $153.9 million at a corrected enterprise value of $3,101 million the market requires only +7.4%, which against five-year revenue growth of 10.3% is roughly fair, not rich — so the entire verdict rests on whether stock compensation is charged. And the engine&#x27;s three-year window includes fiscal 2024&#x27;s $196.3 million of cfo-capex; if that is the normal level and fiscal 2025&#x27;s $137.0 million the aberration, the base is too low rather than too high. On the balance sheet, the convertible is not ordinary debt: the 2029 notes carry a 2.25% coupon and roughly 6.8 million shares of conversion value already sit in the diluted count, so adding $491.8 million to enterprise value AND leaving the dilution in the diluted share count arguably charges for it twice.</li><li>What would prove it: Year-over-year basic weighted-average share count through fiscal 2027 together with gross repurchase dollars. If the count starts falling 2-3% a year on repurchases materially above the stock-compensation charge, the compensation is being paid for and the reported base is defensible. On the other side, fiscal 2027 SaaS and licence revenue growth: sustained double digits would make +14.8% reachable.</li><li>Already visible today: Yes, and it decides the question against the company. The share count is the test and it has been run: basic shares fell 0.8% over nine months against $40.6 million a year of stock compensation, so the repurchases are doing little more than offsetting dilution — the expensed end is the honest one. On the convertible, the double-count objection fails on its own terms: the engine&#x27;s enterprise value reconciles EXACTLY to market capitalisation plus $110 million less $534.7 million of cash, so the $491,829 thousand of convertible senior notes on the 2026-09-30 balance sheet is almost entirely absent from enterprise value, while the diluted share count the engine does NOT use is the only place the conversion appears. The engine is therefore counting it neither as debt nor as equity. And underlying cash generation is already falling once the company&#x27;s own quantified working-capital swing is removed.</li><li>Left unresolved: What the engine&#x27;s $110 million of recorded <code>total_debt</code> actually is — I could not match it to any line on the 2026-09-30 balance sheet, which shows only the $491,829 thousand of convertible senior notes plus operating lease liabilities. I therefore corrected enterprise value conservatively to market capitalisation plus the convertible less cash ($3,101 million) rather than adding the $110 million on top ($3,211 million), and the required growth is +14.8% on the former and +15.7% on the latter. I also could not obtain the SaaS-versus-hardware revenue split or subscriber growth for Q3 2026 from the documents I read, so my 6% base case is anchored on total company history rather than on the segment that matters. <code>interest_expense</code> is recorded as None against material debt — the CON form — so the base carries no interest add-back at all; at 2.25% on $500 million that is only about $8 million after tax, which is immaterial here but is the same unfixed defect.</li></ul><p><strong>Key risks.</strong> Nine-month net income down 16% and diluted EPS down 11% while the stock sits 23.6% higher than a year ago; Underlying operating cash flow is DOWN once the $60.5 million working-capital swing the company itself quantifies is removed — the reported 43% increase is timing; $40.6 million a year of stock compensation against a share count that fell only 0.8%: the compensation is not being paid for, and the reported cash flow treats it as free; The 0% 2026 convertible was replaced by 2.25% 2029 paper, a permanent ~$11.3 million a year of interest, and money-market balances halved from $933.0 million to $472.7 million in nine months; Professionally-installed security faces structural share loss to DIY and to carrier and insurer bundles; the dealer channel is the moat and also the single point of failure; No company-specific news in the 90-day store, so I am relying wholly on filings for a quarter in which earnings fell <strong>Watch for.</strong> Basic weighted-average share count in fiscal 2027 against gross repurchase dollars — a 2-3% annual shrink would overturn the base correction and with it the verdict; SaaS and licence revenue growth: sustained double digits makes the market&#x27;s +14.8% requirement reachable; Whether operating cash flow holds once the accounts-receivable and payable timing reverses, as the company&#x27;s own MD&amp;A implies it must; Any refinancing or repurchase of the 2.25% 2029 convertible notes, which would settle the enterprise-value question outright; Hardware revenue trend — a return to growth would change the mix argument materially</p><p><strong>Data quality.</strong> THE TDOC CONVERTIBLE-NOTES BUG, CONFIRMED AND DECISIVE. The 2026-09-30 balance sheet carries &#x27;Convertible senior notes, net, noncurrent $491,829&#x27; thousand — the $500.0 million of 2.25% notes due June 2029 — and the engine&#x27;s enterprise value of $2,719.3 million reconciles EXACTLY to market capitalisation of $3,144.0 million plus <code>total_debt</code> of $110.0 million plus zero preferred and zero minority interest less $534.743 million of cash, so at least $381.8 million and probably the whole $491.8 million is absent. <code>FIELDS[&#x27;total_debt&#x27;]</code> covers the LongTermDebt and Borrowings family and nothing in it touches the <code>ConvertibleNotesPayable</code> or <code>ConvertibleDebt</code> concepts a convertible issuer tags. Direction, exactly as the standing lesson states: missing debt lowers enterprise value, lowers implied growth and manufactures a positive gap, so the recorded +25.2% gap and 77th-percentile cohort rank are a false buy and not noise. Corrected enterprise value is about $3,101 million, 14% higher. A SECOND defect compounds it in the same direction: <code>interest_expense</code> is None against material recorded debt — the CON form — so no flag fired at all (<code>interest_expense_implies_no_debt_found</code> cannot fire on a 0/0 or None/positive pair, the KBH shape), and the base carries no add-back. THIRD, the stock-compensation flag was settled by the BOX test rather than from the two endpoints the brief prints: basic weighted-average shares of 49,379,098 against 49,788,187 for nine months is a 0.8% reduction against roughly $40.6 million a year of stock compensation, so the cash needed merely to hold the count flat is approximately the charge and the honest base is the expensed $113.4 million. FOURTH, the MSGE rule applies and the filer does the arithmetic: MD&amp;A attributes $60.5 million of the $50.2 million nine-month cash-flow increase to working capital, so the apparent improvement is timing. Checks that PASS: the share count of 49,049,132 is the <code>dei</code> cover-page fact dated 2026-10-29 and reconciles to the quarterly weighted average; <code>capex_series</code> [$16.3M, $10.1M, $7.5M] against <code>dep_amort_series</code> [$30.8M, $29.1M, $31.4M] is a 1.9x ratio, well inside the missing-capex threshold; and beta is 0.644 at R-squared 0.218, a genuine regression above the engine&#x27;s gate, so unusually for this engine the discount rate is NOT the escape hatch. BOTH material errors run the same direction — toward cheapness — so pricing the corrected base through the engine&#x27;s understated net debt prints a fair value that is too GENEROUS relative to a <code>rich</code> verdict: the recorded $52.63 (-17.9%) becomes about $44.84 (-30.0%) once the convertible is added to net debt. Per the AGYS rule the number is recorded BECAUSE it understates the call, and the $7.79 per share of overstatement is documented here.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1459200/000145920026000019/alrm-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1459200/000145920026000019/alrm-20260930.htm</a> (10-Q, quarter ended 2026-09-30 — read in full via adhoc-fetch: balance sheet convertible notes lines, cash flow statement, MD&amp;A working-capital attribution, basic and diluted weighted-average shares, convertible notes 2026 and 2029 notes)</li><li>EX-99.1 to the 8-K of 2026-11-05 — Q3 2026 press release (data/adhoc/ALRM/2026-11-05-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1459200/000145920026000015/alrm-20260630.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1459200/000145920026000015/alrm-20260630.htm</a> (10-Q, quarter ended 2026-06-30)</li><li>EX-99.1 to the 8-K of 2026-08-06 — Q2 2026 press release (data/adhoc/ALRM/2026-08-06-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1459200/000145920026000005/alrm-20251231.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1459200/000145920026000005/alrm-20251231.htm</a> (10-K for fiscal 2025, referenced for the three-year cash-flow window)</li><li>Company news: NO company-specific items in the 90-day store for this name — recorded as a fact about coverage, not about the company</li></ul></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Information%20Technology/ALRM.md'>research/Information Technology/ALRM.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>MLKN — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Industrials / MLKN</p><h1>MLKN <span style='color:var(--faint);font-weight:400'>MILLERKNOLL</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$13.00</b></div><div>Analyst gap<b>+10%</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>MLKN — MILLERKNOLL</h1><p><em>Industrials · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — NO_EDGE (conviction: medium)</h2><ul><li><strong>Verdict:</strong> no_edge · price $13.00 · fair value $14.27 · gap +9.8%</li><li><strong>Growth:</strong> market implies -7.1%, analyst says +1.0% (delta +8.1%)</li><li><strong>FCFF base overridden</strong> by the analyst to $150.0M</li></ul><p><strong>Scenarios.</strong> Fair value at each growth case, across the discount rate.</p><p>| case | growth | 7.0% | 8.0% | 9.0% | 10.0% | 11.0% | |---|---|---|---|---|---|---| | bear | -4.0% | $17.74 | $12.19 | $8.22 | $5.25 | $2.94 | | base | +1.0% | $26.50 | $19.36 | $14.27 | $10.46 | $7.49 | | bull | +5.0% | $34.81 | $26.15 | $19.99 | $15.37 | $11.78 |</p><p>At the point WACC of 9.0%: bear -36.7%, base +9.8%, bull +53.7% Across the whole grid the gap ranges -77.4% to +167.7% — that spread is the honest precision of this model, not the point estimate.</p><p><strong>The case for the price.</strong> At $13.00 — the exact 52-week low after a 28% five-day fall — the market is paying roughly 5.8x EV/EBITDA and 0.52x EV/sales for a business whose fiscal 2027 guidance was just cut twice over (net sales to $3.76-3.86bn from $3.88-4.03bn, adjusted EPS to $1.65-1.85 from $1.85-2.15), whose gross margin is being eaten by steel and inflation (down 80bp adjusted), and whose net debt sits at 2.84x credit-facility EBITDA, above management&#x27;s own target. On a corrected cash-flow base the market requires roughly zero five-year FCFF growth, which is a coherent price for an office-furniture and design-retail cyclical with secular hybrid-work exposure, not an obvious error.</p><p><strong>What changed.</strong> Fiscal Q2 2027 (quarter ended 2026-11-28) reported 2026-12-16, three days inside the price window, and is the whole reason this name took an opportunistic slot. Net sales $940.1M, down 1.6% reported and 1.2% organic; gross margin 38.1% against 39.0%; adjusted operating margin EXPANDED to 6.2% from 5.9% on a 4.8% cut in adjusted operating expenses; diluted EPS $0.30 against $0.35, adjusted $0.43 flat. Full-year fiscal 2027 guidance cut at both ends on sales and adjusted EPS, with Q3 guided to $0.28-0.34. Offsetting that: ORDERS GREW — $976.5M, up 0.4% reported and 0.9% organic, with North America Contract orders +0.9% and International Contract +4.6% organic; Global Retail orders were the weak spot at -1.9%. Management named approximately $20 million of annualised cost savings already reflected in the second-half outlook, and liquidity is $549.7M with near-term maturities of only $14.0M (FY27), $25.8M (FY28) and $69.6M (FY29). H1 operating cash flow was $108.9M against $74.0M a year earlier.</p><p><strong>Base case.</strong> MillerKnoll is a low-growth, cost-driven cyclical and the five-year FCFF question is whether the office-contract cycle normalises before hybrid working permanently resets demand. Orders are the leading indicator and they are flat-to-slightly-positive in both contract segments, which argues the revenue decline is a cycle rather than a collapse; against that, Global Retail orders are falling, the company is still opening 7-9 new stores into a soft consumer, and gross margin is losing 80bp a year to input costs with only price realisation offsetting. The $20M of annualised savings is real and in the guide. I take roughly 1% through-cycle FCFF growth: modest real decline in contract volumes offset by cost transformation and price, with no credit for a work-from-office reversal I cannot date. Where I differ from the naive baseline is total: the +9.3% five-year revenue CAGR it uses is measured from fiscal 2021&#x27;s ~$2,465M to fiscal 2026&#x27;s $3,841.7M and is ENTIRELY the July 2021 Knoll acquisition — bought revenue, the EFOR/PATK artifact — and that single input produces the whole +234% gap and the 96th-percentile cohort rank.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: That I have cut the base too far and am anchoring on a cyclical trough. The engine&#x27;s $206.6M is the three-year mean; I cut it to $150M on the fiscal 2026 actual and the fiscal 2027 first half. But H1 fiscal 2027 operating cash flow is $108.9M against $74.0M a year earlier — UP 47% — and if the full year lands near $229M of CFO against $130M of guided capex, cfo-capex is ~$99M and the base with the after-tax interest add-back is ~$151M, which is what I used; push working capital to neutral and the guidance-derived figure is nearer $175M, at which the market requires MINUS 3.5% and the stock is cheap rather than fair. The second counter is the tape itself: a 28% fall in five days on a guidance cut of about 15% at the adjusted-EPS line is a larger price reaction than the news, and orders are growing.</li><li>What would prove it: Fiscal 2027 full-year operating cash flow against the $125-135M capex guide. Above roughly $230M of CFO — i.e. cfo-capex near $100M before the interest add-back — the $150M base is right or conservative and the name is fair to cheap. Below $200M of CFO it is generous. Separately, Q3 and Q4 order growth: two more quarters of positive contract orders while shipments fall would mean the backlog is building and the shipment decline is timing.</li><li>Already visible today: Partly, and it cuts for the bull. H1 CFO of $108.9M against $74.0M is already a 47% improvement, and orders are already positive in both contract segments. What is NOT visible is any sign the gross-margin erosion stops: adjusted gross margin fell 80bp this quarter and the Q3 guide of 37.5-38.5% is below the 38.1% just reported, so the cost transformation is running to stand still. Also visible and against the company: the full-year adjusted EPS guide of $1.65-1.85 against H1 actual of $0.96 implies H2 of $0.69-0.89, i.e. management guided the second half DOWN off the first — the DORM tell.</li><li>Left unresolved: The maintenance-versus-growth split inside the $125-135M capex guide. The company says it is &#x27;primarily related to investments in the Company&#x27;s facilities (including manufacturing, showrooms, and retail stores) and equipment&#x27; and gives no split, so I cannot separate the 7-9 new retail stores from sustaining spend. Total capex of $122.3M sits BELOW depreciation and amortisation of $148.3M, which by the standing rule means no material growth-capex add-back is available and all of it should be treated as sustaining — that is the treatment I used, and it is the conservative one. I also could not reconcile the credit facility&#x27;s 2.84x net-leverage definition to the extract&#x27;s $1,120M of net debt against $346.6M of EBITDA (2.84x implies ~$984M), so the covenant EBITDA add-backs are unquantified.</li></ul><p><strong>Key risks.</strong> Three consecutive guidance reductions on this name (fiscal 2027 trimmed 2026-09-22, cut 2026-12-16) and a Q3 guide below the quarter just reported — the cuts have not stopped; Net debt at 2.84x credit-facility EBITDA, above management&#x27;s stated target, against a 59% debt weight in the WACC: a 5% volume decline is a covenant conversation, not a margin conversation; Adjusted gross margin fell 80bp on inflationary input cost with only price realisation offsetting; steel costs are rising into a falling-volume environment; Global Retail orders -1.9% while the company opens 7-9 new stores in the second half, so new-store expense lands into a weakening consumer; Basic weighted-average shares ROSE 1.6% year over year (69,784,916 against 68,706,216), so roughly $35M a year of stock compensation is NOT being paid for and the reported cash flow treats it as free; Hybrid working is a secular, not cyclical, headwind to office contract furniture and no order figure yet distinguishes the two <strong>Watch for.</strong> Fiscal 2027 full-year operating cash flow against $125-135M of capex: CFO above ~$230M validates the $150M base, below ~$200M means it is too generous; Q3 and Q4 fiscal 2027 order growth by segment — a second and third consecutive quarter of positive contract orders while shipments fall means backlog is building; Whether the $20M of annualised cost savings shows up as adjusted operating margin above 6.5% in H2, or is absorbed by input cost; Net debt-to-adjusted-EBITDA against the 2.84x reported: a move through 3.25x on falling EBITDA puts the $0.1875 quarterly dividend at risk; Any fourth guidance cut with the Q3 release — that would end the cycle thesis and make the secular reading the right one</p><p><strong>Data quality.</strong> Two flags raised and I resolved both against the model. (1) <code>possible_trough_cycle_base_newest_fcf_0.28x_oldest_growth_applied_to_a_trough_understates_value</code> READS BACKWARDS, as the standing lesson on this flag predicts. The series of cfo-capex is [$77.6M, $101.7M, $273.9M] newest first, and the oldest year is the anomaly, not the newest: fiscal 2024 was CFO of $352.3M against capex of only $78.4M — a post-pandemic working-capital release paired with a capex trough — against fiscal 2026&#x27;s CFO $199.9M on capex $122.3M. All three figures verified against the fiscal 2026 10-K cash flow statement. The flag&#x27;s advisory sentence would have moved me toward cheap; the correct response is to CUT the base from $206.6M to about $150M, which I did through <code>fcff_base_override</code>. (2) <code>volume_3.6x_its_60d_average</code> is the earnings reaction and is information, not a defect. UNFLAGGED and more important than either: the +9.3% five-year revenue CAGR baseline that produces the entire +234% gap is the Knoll acquisition of July 2021 sitting inside the five-year window — fiscal 2021 revenue of ~$2,465M is Herman Miller standalone and fiscal 2026&#x27;s $3,841.7M is the merged company. Checks that PASS and are worth recording as controls: <code>interest_expense</code> of $74.0M against $1,298.8M of debt is an implied 5.70%, consistent with the stated maturities and with H1 other expenses of $34.5M, so no sign or staleness defect; the share count of 68,799,795 is the <code>dei</code> cover-page fact dated 2026-09-25 and reconciles to the 69.78M quarterly weighted average; beta is 1.269 at R-squared 0.238, a genuine regression well above the engine&#x27;s gate, so for once the discount rate is a measurement and the verdict does not rest on it; and <code>equity_now</code>/<code>equity_series[0]</code> is 1.01x, nowhere near the CECO screen. One open item: <code>net_income_common_series</code> holds only two observations ([$68.2M, $75.2M]) and disagrees with <code>net_income_series</code> ([$91.5M, -$36.9M, $82.3M]) — the AX numerator corruption is present in the data but a book-method path never reads it on this name, so it costs nothing here. Enterprise value is dated 2026-08-29 and therefore predates the Q2 debt reduction, which makes it slightly too high and the correction conservative.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn-20261216.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn-20261216.htm</a> (8-K 2026-12-16, items 2.02/9.01)</li><li>EX-99.1 to that 8-K — Q2 fiscal 2027 press release with the Q3 and full-year outlook (read in full via adhoc-fetch: data/adhoc/MLKN/2026-12-16-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/66382/000006638226000092/mlkn-20260530.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/66382/000006638226000092/mlkn-20260530.htm</a> (fiscal 2026 10-K — cash flow statement, segment D&amp;A and capex, capex guidance)</li><li><a href="https://www.sec.gov/Archives/edgar/data/66382/000006638226000156/mlkn-20260829.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/66382/000006638226000156/mlkn-20260829.htm</a> (10-Q for Q1 fiscal 2027)</li><li>EX-99.1 to the 8-K of 2026-09-22 — Q1 fiscal 2027 release (data/adhoc/MLKN/2026-09-22-EX-99.1.txt)</li><li>Company news feed in the brief: 23 items held, newest 2026-12-17, covering the guidance cut and earnings call</li></ul></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Industrials/MLKN.md'>research/Industrials/MLKN.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

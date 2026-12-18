@@ -1,38 +1,38 @@
 {
   "ticker": "JILL",
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "sector": "Consumer Discretionary",
   "name": "J JILL INC",
   "method": "fcff",
   "verdict": "no_edge",
   "conviction": "medium",
   "final_growth": -0.085,
-  "bear_growth": -0.18,
-  "bull_growth": 0.04,
+  "bear_growth": -0.15,
+  "bull_growth": -0.02,
   "rotce_override": null,
   "horizon_months": 18,
-  "price_at_verdict": 11.960000038146973,
-  "market_implied_growth": -0.3000672575442668,
-  "cohort_pct": 96.7,
+  "price_at_verdict": 11.949999809265137,
+  "market_implied_growth": -0.2942304089336357,
+  "cohort_pct": 95.8,
   "priced": {
     "ok": true,
     "method": "fcff",
     "analyst_growth": -0.085,
-    "market_implied_growth": -0.3000672575442668,
-    "growth_delta": 0.21506725754426675,
-    "fair_value": 12.770847248411245,
-    "price": 11.960000038146973,
-    "gap": 0.06779658927073906,
+    "market_implied_growth": -0.2942304089336357,
+    "growth_delta": 0.2092304089336357,
+    "fair_value": 12.316075415160732,
+    "price": 11.949999809265137,
+    "gap": 0.030633942404900028,
     "fair_value_band": {
-      "low": 11.488088429145291,
-      "point": 12.770847248411245,
-      "high": 14.433328059509957
+      "low": 11.129407655600192,
+      "point": 12.316075415160732,
+      "high": 13.837377974447657
     },
     "fcff_base_used": 21000000,
     "base_overridden": true,
     "scenarios": {
       "ok": true,
-      "wacc_point": 0.09682525056296432,
+      "wacc_point": 0.10009856161930517,
       "wacc_steps": [
         -0.02,
         -0.01,
@@ -41,150 +41,152 @@
         0.02
       ],
       "fcff_base_used": 21000000,
-      "price": 11.960000038146973,
+      "price": 11.949999809265137,
       "grid": [
         {
           "case": "bear",
-          "growth": -0.18,
+          "growth": -0.15,
           "cells": [
             {
-              "wacc": 0.07682525056296431,
-              "fair_value": 10.785346808970239,
-              "gap": -0.09821515262793667
+              "wacc": 0.08009856161930516,
+              "fair_value": 11.82727171200316,
+              "gap": -0.010270133826012495
             },
             {
-              "wacc": 0.08682525056296432,
-              "fair_value": 9.476118110643872,
-              "gap": -0.20768243474754555
+              "wacc": 0.09009856161930517,
+              "fair_value": 10.418064225940654,
+              "gap": -0.1281954483494413
             },
             {
-              "wacc": 0.09682525056296432,
-              "fair_value": 8.50251499616021,
-              "gap": -0.28908737717048116
+              "wacc": 0.10009856161930517,
+              "fair_value": 9.356064256217108,
+              "gap": -0.21706574012134172
             },
             {
-              "wacc": 0.10682525056296431,
-              "fair_value": 7.748777779454858,
-              "gap": -0.3521088833829621
+              "wacc": 0.11009856161930516,
+              "fair_value": 8.525848604152669,
+              "gap": -0.286539854373691
             },
             {
-              "wacc": 0.11682525056296432,
-              "fair_value": 7.146958736466422,
-              "gap": -0.4024282011980881
+              "wacc": 0.12009856161930517,
+              "fair_value": 7.858108691735259,
+              "gap": -0.34241767220425656
             }
           ],
-          "fair_value_at_point_wacc": 8.50251499616021,
-          "gap_at_point_wacc": -0.28908737717048116
+          "fair_value_at_point_wacc": 9.356064256217108,
+          "gap_at_point_wacc": -0.21706574012134172
         },
         {
           "case": "base",
           "growth": -0.085,
           "cells": [
             {
-              "wacc": 0.07682525056296431,
-              "fair_value": 16.67576331572519,
-              "gap": 0.3942945871686516
+              "wacc": 0.08009856161930516,
+              "fair_value": 15.860139509527572,
+              "gap": 0.3272083483407928
             },
             {
-              "wacc": 0.08682525056296432,
-              "fair_value": 14.433328059509957,
-              "gap": 0.20680000112660468
+              "wacc": 0.09009856161930517,
+              "fair_value": 13.837377974447657,
+              "gap": 0.1579395979336491
             },
             {
-              "wacc": 0.09682525056296432,
-              "fair_value": 12.770847248411245,
-              "gap": 0.06779658927073906
+              "wacc": 0.10009856161930517,
+              "fair_value": 12.316075415160732,
+              "gap": 0.030633942404900028
             },
             {
-              "wacc": 0.10682525056296431,
-              "fair_value": 11.488088429145291,
-              "gap": -0.039457492265593475
+              "wacc": 0.11009856161930516,
+              "fair_value": 11.129407655600192,
+              "gap": -0.06866880056589786
             },
             {
-              "wacc": 0.11682525056296432,
-              "fair_value": 10.46753055846821,
-              "gap": -0.12478841763532289
+              "wacc": 0.12009856161930517,
+              "fair_value": 10.177207203318376,
+              "gap": -0.14835084805376053
             }
           ],
-          "fair_value_at_point_wacc": 12.770847248411245,
-          "gap_at_point_wacc": 0.06779658927073906
+          "fair_value_at_point_wacc": 12.316075415160732,
+          "gap_at_point_wacc": 0.030633942404900028
         },
         {
           "case": "bull",
-          "growth": 0.04,
+          "growth": -0.02,
           "cells": [
             {
-              "wacc": 0.07682525056296431,
-              "fair_value": 28.789925148614522,
-              "gap": 1.4071843692966324
+              "wacc": 0.08009856161930516,
+              "fair_value": 21.105902740893033,
+              "gap": 0.7661843579720473
             },
             {
-              "wacc": 0.08682525056296432,
-              "fair_value": 24.57239465397307,
-              "gap": 1.0545480414379833
+              "wacc": 0.09009856161930517,
+              "fair_value": 18.27049776178432,
+              "gap": 0.5289119709959109
             },
             {
-              "wacc": 0.09682525056296432,
-              "fair_value": 21.45390935990428,
-              "gap": 0.793805124705355
+              "wacc": 0.10009856161930517,
+              "fair_value": 16.1413670984828,
+              "gap": 0.3507420381687363
             },
             {
-              "wacc": 0.10682525056296431,
-              "fair_value": 19.054680410196905,
-              "gap": 0.5932006981121338
+              "wacc": 0.11009856161930516,
+              "fair_value": 14.483413257357586,
+              "gap": 0.21200112874715105
             },
             {
-              "wacc": 0.11682525056296432,
-              "fair_value": 17.151817840737433,
-              "gap": 0.4340984770928862
+              "wacc": 0.12009856161930517,
+              "fair_value": 13.15548164087436,
+              "gap": 0.10087714233054479
             }
           ],
-          "fair_value_at_point_wacc": 21.45390935990428,
-          "gap_at_point_wacc": 0.793805124705355
+          "fair_value_at_point_wacc": 16.1413670984828,
+          "gap_at_point_wacc": 0.3507420381687363
         }
       ],
       "summary": {
-        "bear": -0.28908737717048116,
-        "base": 0.06779658927073906,
-        "bull": 0.793805124705355
+        "bear": -0.21706574012134172,
+        "base": 0.030633942404900028,
+        "bull": 0.3507420381687363
       },
-      "downside": -0.4024282011980881,
-      "upside": 1.4071843692966324
+      "downside": -0.34241767220425656,
+      "upside": 0.7661843579720473
     },
     "fundamentals_source": "store",
     "flags": []
   },
   "parse_notes": [],
   "devils_advocate": {
-    "strongest_counter": "My corrected base is itself the trough, and I am capitalising it. The honest sequence is: the screen says +242% cheap, I show the base is an artifact, and the natural next step is to call the name RICH because at the ex-refund base of ~$10.7M the market requires POSITIVE 5.8% growth from a retailer guiding -6% to -8% comps and a negative-EBITDA quarter. The counter to my no_edge is that I have split the difference between a stale base that is far too high and a trough base that is probably right, and that splitting the difference is how an analyst avoids a conclusion. Against that, the case for CHEAP is also live and I should not pretend otherwise: J.Jill has net cash of $12.4M, 71.3% gross margins, a $25.0M repurchase authorisation equal to 14% of market capitalisation on a stock at $11.96, a 3.0% dividend held through the downgrade, and $450M of annual sales capitalised at $176M of equity \u2014 0.30x sales. If ex-refund EBITDA merely holds near $54M, the stock is worth far more than this.",
-    "what_would_prove_it": "Q4 FY2026 actual adjusted EBITDA against the guided negative $1-3M, and the Q4 comparable-sales print against the guided -6% to -8%. Then, decisively, the FY2027 guidance given with the Q4 release in roughly March 2027: adjusted EBITDA guidance at or below $50M would confirm that the ex-refund level is the run rate and that the business laps the refund with no offset, and my base is then too high. Adjusted EBITDA guidance above $60M with comps guided to flat or better would confirm the bull case. Also whether the company actually executes the $25M repurchase: at 14% of capitalisation it is the cheapest available statement of management's own confidence.",
-    "already_visible": "Partly, and it cuts against the bull. The deterioration is already sequentially accelerating within the fiscal year \u2014 comps -3.3% for thirty-nine weeks becoming -6% to -8% guided for Q4 \u2014 and the Q4 EBITDA loss is management's own number, not an estimate. The thirty-nine-week ex-refund gross margin of 68.9% against 70.4% confirms that the underlying margin is deteriorating and that the headline expansion is the refund, which is exactly what the 2026-09-10 pass on this name predicted would happen. What is NOT yet visible is any evidence the marketing spend converts: the customer-file inflection is asserted in the CEO's commentary and is not quantified anywhere in the release.",
-    "unresolved": "I could not separate how much of the $19.8M of refund cash was spent rather than banked. The guidance states explicitly that it 'includes net tariff refunds as well as the deployment of these refunds toward investments primarily focused on marketing', so the refund and its reinvestment are netted inside one number and the company does not size the reinvestment. That is the single largest uncertainty in my base: if the reinvestment is $10M-plus and discretionary, normalised EBITDA is nearer $64M than $54M and the name is cheap; if it is now structural spend required to hold the customer file, $54M is right and falling. I also could not obtain fiscal 2025 full-year adjusted EBITDA from the documents I read, so I sized the two-year decline from the thirty-nine-week comparison rather than the annual one."
+    "strongest_counter": "That the TowerBrook agreement is a genuine positive I am under-weighting. It removes the structural obstacle to executing a $25 million buyback \u2014 at 14% of market capitalisation the largest available statement of the board's own confidence \u2014 because without it open-market repurchases would push a 49%-plus sponsor through 50% and into control-company consequences. TowerBrook also voluntarily came DOWN to 49.0% before the agreement took effect, and a special committee of disinterested directors negotiated it. On a stock down 50% in 63 days, a sponsor agreeing to sell alongside the company at the company's own VWAP rather than dumping into the market is an orderly de-control, not an exit.",
+    "what_would_prove_it": "Actual repurchases. The agreement obliges nothing \u2014 'the Company retains sole discretion over whether, when, and in what amounts to repurchase shares and has no obligation to make any such purchases'. So the test is dollars executed against the $25 million authorisation, disclosed in the Q4 10-K. Beyond that, the prior pass's numeric kill criteria stand: fiscal 2027 adjusted EBITDA guidance at or below $50 million confirms the ex-refund level is the run rate; above $60 million confirms the bull.",
+    "already_visible": "No, and that is the point. Seven days have produced an enabling mechanism and zero executed dollars. The bear reading is equally available and equally unproven: a private-equity holder obtaining liquidity at the company's own VWAP, funded by a balance sheet whose owner has just guided the current quarter to an adjusted EBITDA LOSS and whose ex-refund free cash flow is near $5 million. I cannot distinguish 'board buying a cheap stock' from 'sponsor getting out through the company's cash' from the document, and I record that rather than choosing the flattering reading.",
+    "unresolved": "Everything the prior pass left open remains open after seven days: how much of the $19.8 million of refund cash was spent rather than banked (guidance nets the refund and its reinvestment inside one number and does not size the reinvestment), and whether the marketing spend is discretionary or now structural. New and unresolved: whether any shares have actually been repurchased under the programme, and whether TowerBrook's reduction to 49.0% was achieved by selling into the market \u2014 which would explain part of the 21-day decline and would mean the overhang is being worked rather than removed."
   },
-  "what_changed": "Q3 FY2026 (quarter ended 2026-10-31) reported 2026-12-09, three days after the screen's cash-flow window closes and the direct cause of the -38% five-day and -47% twenty-one-day moves. Net sales +0.3% to $151.0M but comparable sales -1.4%; gross margin 71.3% including a $1.8M tariff refund, so 70.2% ex-refund against 70.9%; operating income DOWN to $13.4M from $14.9M; adjusted EBITDA $21.5M against $24.3M (-11.5%) at a 14.2% margin against 16.1%. The decisive item is the guidance: Q4 FY2026 net sales down 4-6%, comparable sales down 6-8%, and ADJUSTED EBITDA OF NEGATIVE $1 MILLION TO NEGATIVE $3 MILLION, against full-year adjusted EBITDA of $68-70M on thirty-nine weeks already at $71.0M. Full-year free cash flow is guided to approximately $25M on capex of approximately $20M. The CEO attributes the quarter to 'a challenging environment, a too quick transition into fall, and higher returns' and says 'the path forward is not always linear'. A new $25.0M repurchase authorisation was approved 2026-12-08 (14% of market capitalisation) replacing one that expired 2026-12-05 with $8.1M unused; 318,401 shares were bought for $6.0M over thirty-nine weeks. Quarterly dividend held at $0.09.",
-  "consensus_case": "The market is paying $163.7M of enterprise value for a 257-store women's apparel retailer whose comparable sales are accelerating DOWNWARD and whose seasonally important fourth quarter is now guided to an adjusted EBITDA LOSS. The -30.0% five-year FCFF growth the reverse DCF reports is not pessimism, it is arithmetic on the company's own guidance: J.Jill guides FY2026 free cash flow to approximately $25 million against the engine's $54.9M base, and that $25M INCLUDES $19.8M of gross IEEPA tariff refunds received in the first thirty-nine weeks. Ex-refund free cash flow this year is therefore roughly $5 million. The comp trajectory is -1.4% in Q3, -3.3% for thirty-nine weeks, and guided -6% to -8% in Q4; net sales are guided down 2-3% for the year; and the thirty-nine-week gross margin of 72.3% becomes 68.9% ex-refund against 70.4% a year earlier, i.e. the headline 150bp of margin expansion is entirely the refund and the underlying margin fell about 150bp. A holder also owns $102.4M of operating lease liability that sits outside this enterprise value and equals 63% of it. Pricing five years of mid-teens-to-twenties cash-flow decline off a stale three-year mean is a coherent answer, not a mistake.",
-  "base_case_rationale": "I replace the engine's $54.9M base, which is the mean of fiscal years ending January 2024, 2025 and 2026 and is 2.2x the company's own guidance for the year now ending. The three-year series is a monotonic decline ($65.2M, $50.8M, $25.2M newest last) and the forward year is lower again: ex-refund FY2026 free cash flow is about $5M, and on the engine's convention (CFO less capex plus after-tax interest) that is roughly $10.7M. But a single trough year is not earning power either. My base is an FY2027 build: ex-refund FY2026 adjusted EBITDA of about $54M (the $68-70M guide less the $15.0M net refund benefit), held roughly flat at $50M as a stabilising customer file offsets a negative comp, less $20M of capex and $4.5M of net cash interest, taxed at 29%, plus the after-tax interest add-back the engine's convention requires \u2014 about $21 million. At that base the market requires about -9% a year, and -8.5% is my own estimate of a 71%-gross-margin retailer whose store count is still growing slightly while comps run negative and whose marketing reinvestment is now permanently in the cost base. I differ from the naive -2.9% revenue CAGR baseline because revenue is the wrong variable: the operating leverage on a 62% SG&A ratio means a 3% sales decline takes far more than 3% out of cash flow, which is precisely what the negative Q4 demonstrates.",
+  "what_changed": "ONE new fact since this engine's pass of 2026-12-11, seven days ago, and it is not a cash flow. On 2026-12-16, disclosed in an 8-K filed 2026-12-17 under items 1.01 and 9.01, J.Jill entered a SHARE REPURCHASE AGREEMENT with TI IV JJill Holdings, LP \u2014 its largest stockholder and a TowerBrook affiliate \u2014 negotiated and approved by a special committee of independent, disinterested directors. Before the agreement took effect TowerBrook and its affiliated funds reduced their aggregate ownership to not more than 49.0%. Under the agreement, for each period of up to five consecutive business days in which the company repurchases stock in the open market under its $25 million programme, TowerBrook sells it a proportionate number of shares at the volume-weighted average price the company paid, counting toward the programme's authorised amount, so that TowerBrook's stake stays at not more than 49.0%; the company will not repurchase if doing so would push TowerBrook above 49.9%. The agreement runs to no later than 2028-12-07 and the company retains sole discretion over whether to buy at all. Nothing else is new: the Q3 10-Q and release of 2026-12-09, the Q4 and full-year outlook, and the 2026-12-02 item 8.01 release were all read in the prior pass.",
+  "consensus_case": "At $11.95 \u2014 down 44.8% in 21 days and 49.9% in 63 \u2014 the market is pricing J.Jill as a women's apparel retailer whose fiscal 2026 earnings were manufactured by an IEEPA tariff refund that fiscal 2027 laps with no offset, and whose Q4 is guided by management itself to an adjusted EBITDA LOSS of $1-3 million on comparable sales of minus 6% to minus 8%. At a corrected, ex-refund cash-flow base of about $21 million the market requires roughly minus 9% five-year FCFF growth. Given a 62.4% SG&A ratio, comparable sales accelerating downward through the year, and $102.4 million of operating lease liability sitting outside a $163.5 million enterprise value, that is close to a fair assessment rather than a pessimistic one.",
+  "base_case_rationale": "Unchanged from the pass of 2026-12-11, because nothing in the intervening week bears on it. The engine's $54.9 million base is the three-year mean of cfo-capex for a company whose fiscal 2026 cash flow contains roughly $19.8 million of IEEPA tariff refund, and whose thirty-nine-week ex-refund gross margin was 68.9% against 70.4% \u2014 down 150 basis points, so the headline margin expansion IS the refund. Management guides Q4 adjusted EBITDA to minus $1-3 million against comparable sales of minus 6% to minus 8%, which on a 62.4% SG&A ratio is severe operating deleverage in both directions. I therefore hold an ex-refund owner-earnings base near $21 million and a five-year FCFF growth rate of MINUS 8.5%: continued mid-single-digit comparable declines against a store count that is still growing, partly offset by the marketing reinvestment holding the customer file. At that base the market requires minus 9.3%, so my assumption and the market's are within a point of each other.",
   "key_risks": [
-    "Fiscal 2027 laps $15-20M of IEEPA tariff refund with no offset while the marketing spend funded by it stays in the cost base \u2014 a dated, mechanical earnings headwind the model cannot see",
-    "Comparable sales are accelerating downward (-1.4% Q3, -3.3% thirty-nine weeks, -6% to -8% guided Q4) against a store count that is still growing, so sales per store are falling faster than the headline",
-    "At a 62.4% SG&A ratio the operating leverage is severe in both directions: a guided 4-6% sales decline turns a $21.5M EBITDA quarter into a loss",
-    "$102.4M of operating lease liability sits outside the $163.7M enterprise value and equals 63% of it; on a capitalised-lease basis the required growth is materially higher than any figure in this record",
-    "Market capitalisation of $176M with $5.0M of average daily dollar volume \u2014 the position cannot be exited quickly and the stock has already fallen 50% in 63 days"
+    "Fiscal 2027 laps $15-20 million of IEEPA tariff refund with no offset while the marketing spend it funded stays in the cost base \u2014 a dated, mechanical earnings headwind the model cannot see",
+    "Comparable sales are accelerating downward: minus 1.4% in Q3, minus 3.3% for thirty-nine weeks, minus 6% to minus 8% guided for Q4, against a store count still growing",
+    "Management's own Q4 adjusted EBITDA guide is NEGATIVE $1-3 million; at a 62.4% SG&A ratio the operating leverage is severe in both directions",
+    "$102.4 million of operating lease liability sits outside the $163.5 million enterprise value and equals 63% of it; on a capitalised-lease basis the required growth is materially higher than any figure here",
+    "A $176 million market capitalisation on $5.2 million of average daily dollar volume \u2014 the position cannot be exited quickly and the stock has already halved in 63 days",
+    "A 49%-holding private-equity sponsor now has a contractual channel to sell into the company's own buyback, and the balance sheet funding it generates roughly $5 million of ex-refund free cash flow"
   ],
   "watch_for": [
-    "Q4 FY2026 adjusted EBITDA against the guided negative $1M to negative $3M, and Q4 comps against the guided -6% to -8%",
-    "FY2027 adjusted EBITDA guidance with the Q4 release: at or below $50M confirms the ex-refund level is the run rate and my $21M base is too high; above $60M confirms the bull case",
-    "Whether the $25.0M repurchase authorisation is actually executed, and at what pace, against $8.1M left unused on the expired program",
+    "Dollars actually repurchased under the $25 million authorisation, and how many of them were bought from TowerBrook rather than in the market",
+    "Q4 fiscal 2026 adjusted EBITDA against the guided negative $1-3 million and Q4 comparable sales against minus 6% to minus 8%",
+    "Fiscal 2027 adjusted EBITDA guidance with the Q4 release: at or below $50 million confirms the ex-refund level is the run rate and this base is right; above $60 million confirms the bull case",
     "Any quantification of the customer-file growth management asserts, and whether the marketing reinvestment is disclosed as discretionary or structural",
-    "The dividend: a cut would confirm that ex-refund free cash flow near $5M cannot fund the current capital return"
+    "The dividend: a cut would confirm that ex-refund free cash flow near $5 million cannot fund the current capital return"
   ],
   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1687932/000119312526491533/jill-20261208.htm (8-K 2026-12-09, items 2.02/8.01/9.01)",
-    "EX-99.1 to that 8-K \u2014 Q3 FY2026 press release with the Q4 and FY26 outlook (read in full via adhoc-fetch: data/adhoc/JILL/2026-12-09-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1687932/000119312526500288/d158684d8k.htm (8-K filed 2026-12-17, items 1.01/9.01 \u2014 the TowerBrook Share Repurchase Agreement, read in full via adhoc-fetch: the 49.0% and 49.9% thresholds, the VWAP pricing mechanic, the 2028-12-07 termination date and the no-obligation clause)",
     "https://www.sec.gov/Archives/edgar/data/1687932/000119312526492070/jill-20261031.htm (10-Q filed 2026-12-09, quarter ended 2026-10-31)",
+    "EX-99.1 to the 8-K of 2026-12-09 \u2014 Q3 fiscal 2026 press release with the Q4 and full-year outlook (data/adhoc/JILL/2026-12-09-EX-99.1.txt)",
+    "EX-99.1 to the 8-K of 2026-12-02, item 8.01 (data/adhoc/JILL/2026-12-02-EX-99.1.txt)",
     "https://www.sec.gov/Archives/edgar/data/1687932/000119312526386569/jill-20260801.htm (10-Q filed 2026-09-09, for the prior-quarter comparison)",
-    "Company news feed in the brief: 10 items in the five days to 2026-12-11 (headlines and summaries only)",
-    "research/Consumer Discretionary/JILL.md \u2014 this engine's prior pass on the name (2026-09-10)"
+    "research/Consumer Discretionary/JILL.md \u2014 this engine's prior passes on the name (2026-09-10 and 2026-12-11)",
+    "Company news feed in the brief: 2 items in the five days to 2026-12-18 (headlines and summaries only)"
   ],
   "flags": [
     "possible_trough_cycle_base_newest_fcf_0.39x_oldest_growth_applied_to_a_trough_understates_value",

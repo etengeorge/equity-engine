@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>RRR — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Consumer Discretionary / RRR</p><h1>RRR <span style='color:var(--faint);font-weight:400'>RED ROCK RESORTS ORS CLASS A</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$47.41</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>RRR — RED ROCK RESORTS ORS CLASS A</h1><p><em>Consumer Discretionary · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $47.41</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $47.41 — down 21.7% over twelve months — Red Rock Resorts is priced at about 10.8x enterprise value to EBITDA for a Las Vegas locals operator with an irreplaceable land bank, a near-duopoly position in the fastest-growing US metropolitan market, and a development pipeline it funds from operating cash flow. The market&#x27;s case is that 10.8x is already a full multiple for a regional casino against peers at 7-9x, that Las Vegas locals revenue is growing only low single digits (net revenues +2.8% in Q3), and that the company has been reinvesting a quarter of revenue every year for a decade with no sign of stopping — so the free cash flow an owner actually receives is far below the EBITDA the multiple is struck on.</p><p><strong>What changed.</strong> Q3 2026 (reported 2026-11-03): net revenues $488.7 million, up 2.8%; Adjusted EBITDA $182.6 million; and a NET LOSS of $17.7 million against net income of $76.9 million, caused by $79.1 million of share-based compensation on 50th-anniversary stock awards issued in the quarter plus $6.9 million of one-time anniversary expenses. That is a one-off compensation charge roughly equal to a third of a year&#x27;s Adjusted EBITDA and it is not in the engine&#x27;s three-year window. More materially for the valuation: on 2026-10-21 — three weeks AFTER the 2026-09-30 balance sheet every engine input is struck on — Station Casinos LLC closed a $500 MILLION incremental Term B loan, fungible with its existing term loans, under an 8-K carrying items 1.01, 2.03, 7.01 and 9.01. Capital expenditure is accelerating hard: nine-month 2026 cash capital expenditure was $456.1 million against $240.1 million a year earlier, &#x27;primarily related to various renovation and expansion projects, as well as entitlement work related to a development project&#x27;, with a further $95-115 million guided for the remainder of 2026 — roughly $551-571 million for the year against depreciation and amortisation of about $197 million.</p><p><strong>Base case.</strong> I decline to supply a growth rate because two large errors run in opposite directions and the corrected answer spans a factor of two and a half. The engine&#x27;s base of $268.0 million is CFO less TOTAL capital expenditure, which charges Red Rock the full cost of building Durango, North Fork and the Inspirada entitlement and then asks for growth on the remainder — and the series shows it: cfo-capex of [$290.5M, $264.4M, -$205.2M] newest first, where the minus $205.2 million year is Durango construction. On that base the market requires +19.0%, which is not a statement about a business growing revenue 2.8%. Against that, enterprise value is understated by up to $500 million by the October incremental term loan, which pushes the requirement the other way. Charging depreciation-level sustaining capital — the conservative construction the standing rule permits when a filer gives no maintenance split — gives a base of about $563 million and a requirement of +2.3% at the corrected enterprise value, i.e. fair against 2.8% revenue growth. The band across those constructions runs from minus 1.3% to +20.4%.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: That the growth-capital correction is the whole bull case and I should take it. Capital expenditure of roughly $560 million is about 2.8x depreciation of $197 million, so unlike a company spending below its own depreciation this one plainly IS building, and charging it the full cost of expansion while applying a growth rate to the remainder counts the same dollar twice. On a full sustaining construction — maintenance capital at roughly 5% of revenue, about $100 million — the base is near $661 million, the market requires MINUS 1.3% to minus 2.6%, and the fair value exceeds the price. On that reading the 19% implied growth is pure artifact and the name is cheap.</li><li>What would prove it: A disclosed maintenance-versus-growth capital split, which Red Rock gives only as a passing reference to &#x27;maintenance capital expenditures&#x27; in a risk factor. Failing that: Adjusted EBITDA in the first full year after the current development cycle completes, against the capital deployed — and whether capital expenditure actually falls back toward depreciation once the entitlement work is done, or whether a new project replaces it.</li><li>Already visible today: The decisive evidence against taking the full growth-capital rescue is the ten-year record, and it is visible: capital expenditure was $699.5 million in fiscal 2023 (Durango), $283.9 million in 2024, $319.0 million in 2025 and is running at $551-571 million in 2026. A company that has reinvested at that rate continuously, and that is doing &#x27;entitlement work related to a development project&#x27; right now, is not going to stop and hand the cash to owners — so a base that assumes it does is not an owner-earnings figure. Also visible and new: the $500 million incremental term loan of 2026-10-21, which is how the current cycle is being funded and which no engine input contains.</li><li>Left unresolved: How much of the $500 million incremental term loan was still in cash at the price date. If the proceeds are unspent, net debt is unchanged and enterprise value is correct; if spent, enterprise value is understated by the full $500 million. Given $456.1 million of nine-month capital expenditure plus $95-115 million guided for Q4, plus $15.5 million of December dividends and $11.9 million of non-controlling distributions, it is being spent — but I could not establish the closing cash position after 2026-09-30 and the difference is about 6% of enterprise value. I also could not find a maintenance capital figure anywhere in the 10-Q or the release.</li></ul><p><strong>Key risks.</strong> A $500 million incremental Term B loan closed 2026-10-21, three weeks after the balance sheet every engine input uses, so enterprise value is understated by up to $500 million — about 6%; Capital expenditure of roughly $551-571 million in 2026 against depreciation of $197 million and Adjusted EBITDA of about $795 million: the company reinvests a quarter of revenue a year and has done so for a decade; Net revenues growing only 2.8% while the valuation requires growth at a multiple of that on any total-capex construction; $79.1 million of one-off share-based compensation for 50th-anniversary awards turned Q3 into a net loss and is not in the three-year window — fiscal 2026 stock compensation is far above the 24% of base the brief shows; Total debt of $3.72 billion against $164.6 million of book equity: an Up-C whose economics are a levered bet on Las Vegas locals employment; <code>shares_source</code> and <code>shares_asof</code> are both NULL, so the 102,595,000 count rests on reconciliation rather than on a cover-page fact <strong>Watch for.</strong> The use of proceeds and closing cash position after the $500 million incremental Term B loan — this alone is 6% of enterprise value; Any disclosed maintenance-versus-growth capital split, which would collapse a factor-of-two-and-a-half range to one construction; Whether 2027 capital expenditure falls back toward depreciation once the entitlement work completes, or a new project replaces it; Adjusted EBITDA trajectory against the roughly $795 million run rate — Q3&#x27;s $182.6 million annualises below it; Las Vegas locals gaming revenue and Nevada employment growth, which are the demand variable the whole land bank depends on</p><p><strong>Data quality.</strong> Three flags raised; the material defects are both unflagged and they run in OPPOSITE directions, which is why no number is recorded. (1) ENTERPRISE VALUE IS UNDERSTATED by up to $500 million: Station Casinos LLC closed a $500 million incremental Term B loan on 2026-10-21, three weeks after the 2026-09-30 balance sheet the extract uses — the MCFT and PRGS detector, an item 1.01/2.03 8-K dated after <code>balance_sheet_asof</code>, firing exactly as predicted. Corrected enterprise value is about $9,076 million against the recorded $8,576 million, and the error makes the name look CHEAPER than it is. (2) THE BASE IS UNDERSTATED by the AROC growth-capital condition: <code>capex_series</code> of [$319.0M, $283.9M, $699.5M] against <code>dep_amort_series</code> of [$197.4M, $187.1M, $132.5M] means capital expenditure runs at roughly 2.8x depreciation, so CFO-less-TOTAL-capex charges the company the full cost of building Durango and the current pipeline. The fiscal 2023 year of MINUS $205.2 million is Durango construction, not a cash-flow collapse. Red Rock does NOT disclose a maintenance split — only a passing risk-factor reference — so the AROC rescue is unavailable as a matter of disclosure, and <code>negative_fcf_year_in_window</code> plus <code>lumpy_fcff_spread_4.3x_of_mean</code> name the symptom while pointing at nothing. The grid: at the engine&#x27;s base and corrected enterprise value the market requires +20.4%; at a depreciation-based sustaining base of about $563 million it requires +2.3%; at a 5%-of-revenue maintenance base of about $661 million it requires minus 1.3%. Per the SM rule, two large errors in opposite directions give no_edge and the range, not the average, and because <code>forward_dcf</code> derives equity as enterprise value less the EXTRACT&#x27;s net debt, any supplied growth would print a fair value up to $4.87 a share too high with no conservative direction to justify it at no_edge. Checks that PASS: <code>interest_expense</code> of $201,876 thousand against <code>total_debt</code> of $3,721,973 thousand is an implied 5.42%, plausible and positively signed, so none of the interest-expense family of defects is present; <code>shares_source</code> and <code>shares_asof</code> are both NULL — the SAH gate — but the 102,595,000 figure RECONCILES, being 59,636,493 Class A from the 2026-10-30 cover page plus roughly 42.96 million Class B shares accompanying Station Holdco LLC Units, which is the correct fully-exchanged economic count for an Up-C, so this is a negative result worth recording; and beta of 0.834 at R-squared 0.233 is a genuine regression, so the discount rate is not the escape hatch here. Noted and not used: <code>net_income_common_series</code> is empty.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1653653/000165365326000017/rrr-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1653653/000165365326000017/rrr-20260930.htm</a> (10-Q, quarter ended 2026-09-30 — read in full via adhoc-fetch: cover-page Class A count, nine-month capital expenditure and its description, the remainder-of-2026 capital and distribution plan, the Station Holdco non-controlling-interest and LLC Unit exchange mechanics, and the Q3 net-loss EPS note)</li><li>EX-99.1 to the 8-K of 2026-11-03 — Q3 2026 press release, including the $79.1 million 50th-anniversary share-based compensation charge (data/adhoc/RRR/2026-11-03-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1653653/000119312526427970/d77825d8k.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1653653/000119312526427970/d77825d8k.htm</a> and EX-99.1 — 8-K 2026-10-21, items 1.01/2.03/7.01/9.01, the $500 million incremental Term B loan closing (data/adhoc/RRR/2026-10-21-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1653653/000165365326000013/rrr-20260630.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1653653/000165365326000013/rrr-20260630.htm</a> (10-Q, quarter ended 2026-06-30)</li><li>EX-99.1 to the 8-K of 2026-08-04 — Q2 2026 press release (data/adhoc/RRR/2026-08-04-EX-99.1.txt)</li><li>Company news: NO company-specific items in the 90-day store for this name — recorded as a fact about coverage, not about the company</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Consumer%20Discretionary/RRR.md'>research/Consumer Discretionary/RRR.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

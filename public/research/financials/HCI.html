@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>HCI — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Financials / HCI</p><h1>HCI <span style='color:var(--faint);font-weight:400'>HCI GROUP INC</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$180.83</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>HCI — HCI GROUP INC</h1><p><em>Financials · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — NO_EDGE (conviction: medium)</h2><ul><li><strong>Verdict:</strong> no_edge · price $180.83</li></ul><p><strong>The case for the price.</strong> At $180.83 against a corrected tangible book of $90.04, HCI trades at 2.01x tangible book — which is exactly a 13.5% cost of equity applied to its reported 25.1% return on tangible common equity. For a Florida-only homeowners underwriter whose entire earnings stream depends on no major landfall and on a reinsurance programme repriced every June, 13.5% is a defensible number and arguably the right one. The market is not disputing HCI&#x27;s return; it is charging a catastrophe-risk premium that a 104-week weekly-return regression cannot see. On any discount rate a reasonable person would use for a single-state cat writer, the +96% gap disappears.</p><p><strong>What changed.</strong> Q3 2026 (reported 2026-11-04) was exceptionally strong and the engine&#x27;s three-year window does not contain it. Pre-tax income $116 million against $91 million; net income after non-controlling interests $83 million against $66 million; diluted EPS $6.45 against $4.90; gross loss ratio 20.7% for the quarter and 21.0% for nine months. Gross premiums earned grew 5% in the quarter and 7% for nine months, driven entirely by policy count with average premium per policy &#x27;relatively consistent&#x27; — i.e. rate is no longer rising. Premiums ceded FELL to $97 million from $106 million on cheaper 2026-2027 catastrophe reinsurance effective 1 June 2026. Book value per share reached $90.15 at 2026-09-30 against $63.41 a year earlier, a 42% increase. The $80 million repurchase programme was COMPLETED on 2026-07-17 (504,330 shares). Two 8-Ks postdate the quarter and neither is a cash-flow event: 2026-11-23 items 1.01/1.02/2.03 (a refinancing) and 2026-12-16 item 5.02 (an officer or director change) — the latter is what won the opportunistic slot on &#x27;filed an 8-K in the last few sessions&#x27;.</p><p><strong>Base case.</strong> I decline to supply a sustainable ROTCE. Not because the frame is wrong — it is right: HCI is a regulated homeowners underwriter whose tangible equity IS the capital constraint on how much business it can write, which is the separator that distinguishes a genuine insurer from the payments and advisory names where price-to-tangible-book is a category error. The reason is that the output is set entirely by a cost of equity the schema cannot reach. The engine&#x27;s 7.44% comes from a beta of 0.449 at R-squared 0.061 — a failed regression — and in the Gordon form (ROTCE - g)/(CoE - g) with g fixed at 2%, that leaves only 5.44 points in the denominator and turns an ordinary insurance return into a 4.25x justified multiple. Supplying even a correct, conservative through-cycle ROTCE through that discount rate publishes a fair value tens of per cent too high, which is the standing discipline on this whole population.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: That I am dismissing a genuinely exceptional business as a statistical artifact. Book value per share compounded 42% in one year, the company earned $17.48 of nine-month diluted EPS against a $180.83 price — under 8x annualised earnings — and it bought back $80 million of stock. Crucially, my first objection was that 25.1% is a no-landfall-year return; that objection is WEAK, because the engine&#x27;s three-year ROTCE window spans 2023, 2024 and 2025, a period containing Idalia, Helene and Milton. A 25% average return THROUGH two active Florida seasons is a far better claim to sustainability than one cat-free year, and it is evidence the post-reform loss environment plus the reinsurance structure genuinely changed the economics. Reinsurance cost is FALLING, not rising. At a 12% cost of equity and the reported return, the name is still +15% cheap.</li><li>What would prove it: The 2027-2028 June reinsurance renewal cost per dollar of limit, and the gross loss ratio across a season with a landfall. More immediately: whether average premium per policy starts to fall, which is the first sign rate adequacy is eroding as capital returns to Florida.</li><li>Already visible today: The reserve-release detector was run against the filing and EXONERATES the company, which is worth recording because this detector fires on most insurers. The Q3 release discloses only &#x27;a small amount of favorable prior year development&#x27; and the nine-month gross loss ratio is 21.0% against 21.0% a year earlier — flat, so the return is not a release cycle. Tangible book reconciles to the company&#x27;s own reported figure and the numerator and denominator of the ROTCE are consistent (net income after non-controlling interests against parent-only equity). Four refutations I expected to find are unavailable. What IS visible against the company is narrower: growth is now entirely policy count, with average premium per policy flat, which is the first symptom of a hard market ending.</li><li>Left unresolved: Whether 13.5% or 10% is the right cost of equity for this risk — that is the whole valuation and I cannot settle it from any filing. A single-state catastrophe writer&#x27;s risk is a fat left tail realised once a decade, and both a weekly-return regression and the three-year realised ROTCE are measured on the quiet side of it. I also could not obtain the 2026-2027 reinsurance programme&#x27;s retention and limit structure from the documents I read, so I cannot say how much of the 42% book growth is durable underwriting and how much is a cheap-reinsurance window.</li></ul><p><strong>Key risks.</strong> A 7.44% cost of equity from a beta of 0.449 at R-squared 0.061 is not a measurement, and in the Gordon form with terminal growth fixed at 2% it is the entire +96% gap — the schema has no field to correct it; Single-state Florida concentration: the loss distribution is bimodal and both the regression beta and the three-year realised return are measured on the quiet half of it; Growth is now entirely policy count with average premium per policy flat — the first symptom of rate adequacy eroding as capital returns to Florida; The reinsurance programme reprices every 1 June; the 2026-2027 renewal was cheaper, and a loss year reverses that at exactly the moment it is least affordable; Book value per share rose 42% in twelve months, so any price-to-tangible-book comparison is period-sensitive and the engine&#x27;s own figure is three quarters stale; A 2026-12-16 item 5.02 officer or director change, unexplained in the documents I read, is what bought this name its opportunistic slot <strong>Watch for.</strong> The 1 June 2027 reinsurance renewal cost per dollar of limit — a step up reverses the main driver of the 2026 margin; Average premium per policy: a decline confirms the hard market is ending while policy count still grows; Gross loss ratio in any quarter containing a Florida landfall, against the 20.7% just reported; Prior-year development as a share of the combined ratio — it is currently immaterial and the thesis changes if it becomes a crutch; What the 2026-12-16 item 5.02 filing actually discloses, and whether the 2026-11-23 refinancing changes the holding company&#x27;s debt cost</p><p><strong>Data quality.</strong> The brief raised NO flags and the extract is the cleanest of today&#x27;s ten — which is why the verdict rests on an input no flag can see. One real defect, and it runs TOWARD the company. <code>justified_pb</code> prices today&#x27;s share price against <code>equity_series[0]</code>, the 2025-12-31 parent equity of $1,041,077 thousand, giving tangible book of $83.59 per share (the engine prints $83.52), while <code>equity_now</code> of $1,121,280 thousand at 2026-09-30 gives $90.04 and the company&#x27;s own release reports book value per share of $90.15. Equity grew 7.7% in nine months, so the stale denominator OVERSTATES actual price-to-tangible-book: the true figure is 2.008x, not the printed 2.165x, and correcting it makes the gap LARGER, not smaller. That is the majority direction identified in the 286-of-400 scan and it is the minority case among this engine&#x27;s published verdicts. Three standing cross-checks PASS and are worth recording as controls. (1) The AX numerator bug is ABSENT: <code>net_income_common_series</code> [$286,964k, $105,843k, $76,409k] differs from <code>net_income_series</code> [$299,005k, $109,953k, $79,034k] by $12.0M, $4.1M and $2.6M, which reconciles to the non-controlling interest (Q3 alone: net income $86M against $83M after NCI), so the disagreement is legitimate — the detector must be read as &#x27;equal when PREFERRED is negligible&#x27;, and here preferred is zero but NCI is material. (2) Numerator and denominator are CONSISTENT: <code>equity_concept</code> is <code>StockholdersEquity</code>, parent-only, so the $96,343k of non-controlling interests is already excluded from the denominator and the numerator is net income after NCI. (3) The AMSF reserve-release detector PASSES CLEAN against the filing — only &#x27;a small amount of favorable prior year development&#x27; and a flat 21.0% nine-month gross loss ratio. The share count of 12,430,682 is the <code>dei</code> cover-page fact dated 2026-11-03 and reconciles to the 12,437,958 shares the release reports. So the sole unresolved input is the cost of equity, and per the standing rule on this population no <code>rotce_override</code> is supplied: at the reported 25.1% return the cost of equity that equalises the corrected 2.008x multiple is 13.50%, and the grid runs +111% at the engine&#x27;s 7.44%, +43.8% at 10%, +15.0% at 12%, 0.0% at 13.5% and -11.5% at 15%.</p><p><em>Horizon: 18 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1400810/000119312526447353/hci-20261104.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1400810/000119312526447353/hci-20261104.htm</a> (8-K 2026-11-04, items 2.02/9.01)</li><li>EX-99.1 to that 8-K — Q3 2026 press release, read in full via adhoc-fetch (data/adhoc/HCI/2026-11-04-EX-99.1.txt): loss ratios, prior-year development language, ceded premiums, book value per share and shares outstanding</li><li><a href="https://www.sec.gov/Archives/edgar/data/1400810/000119312526449880/hci-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1400810/000119312526449880/hci-20260930.htm</a> (10-Q, quarter ended 2026-09-30 — equity, non-controlling interests, AOCI)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1400810/000119312526340280/hci-20260630.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1400810/000119312526340280/hci-20260630.htm</a> (10-Q, quarter ended 2026-06-30)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1400810/000119312526472405/hci-20261118.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1400810/000119312526472405/hci-20261118.htm</a> (8-K 2026-11-23, items 1.01/1.02/2.03 — refinancing)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1400810/000119312526499537/hci-20261215.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1400810/000119312526499537/hci-20261215.htm</a> (8-K 2026-12-16, item 5.02 — the filing that triggered selection)</li><li>Company news feed in the brief: 4 items in the five days to 2026-12-18 (headlines and summaries only)</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Financials/HCI.md'>research/Financials/HCI.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

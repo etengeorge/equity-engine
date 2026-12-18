@@ -54,6 +54,11 @@
     "last_visit": "2026-08-31",
     "verdict": "no_edge"
   },
+  "ALRM": {
+    "conviction": "medium",
+    "last_visit": "2026-12-18",
+    "verdict": "rich"
+  },
   "ALTG": {
     "conviction": "low",
     "last_visit": "2026-11-27",
@@ -209,6 +214,11 @@
     "last_visit": "2026-11-27",
     "verdict": "no_model"
   },
+  "CARG": {
+    "conviction": "low",
+    "last_visit": "2026-12-18",
+    "verdict": "no_edge"
+  },
   "CARS": {
     "conviction": "medium",
     "last_visit": "2026-10-02",
@@ -361,7 +371,7 @@
   },
   "CVI": {
     "conviction": "high",
-    "last_visit": "2026-11-20",
+    "last_visit": "2026-12-18",
     "verdict": "no_model"
   },
   "CVLT": {
@@ -579,6 +589,11 @@
     "last_visit": "2026-09-09",
     "verdict": "no_edge"
   },
+  "HCI": {
+    "conviction": "medium",
+    "last_visit": "2026-12-18",
+    "verdict": "no_edge"
+  },
   "HNGE": {
     "conviction": "low",
     "last_visit": "2026-10-02",
@@ -711,7 +726,7 @@
   },
   "JILL": {
     "conviction": "medium",
-    "last_visit": "2026-12-11",
+    "last_visit": "2026-12-18",
     "verdict": "no_edge"
   },
   "JOBY": {
@@ -837,6 +852,11 @@
   "MITT": {
     "conviction": "low",
     "last_visit": "2026-11-20",
+    "verdict": "no_edge"
+  },
+  "MLKN": {
+    "conviction": "medium",
+    "last_visit": "2026-12-18",
     "verdict": "no_edge"
   },
   "MMSI": {
@@ -1064,6 +1084,11 @@
     "last_visit": "2026-09-17",
     "verdict": "no_edge"
   },
+  "RRR": {
+    "conviction": "low",
+    "last_visit": "2026-12-18",
+    "verdict": "no_edge"
+  },
   "RWT": {
     "conviction": "medium",
     "last_visit": "2026-09-11",
@@ -1097,6 +1122,11 @@
   "SFNC": {
     "conviction": "low",
     "last_visit": "2026-11-06",
+    "verdict": "no_edge"
+  },
+  "SHAK": {
+    "conviction": "low",
+    "last_visit": "2026-12-18",
     "verdict": "no_edge"
   },
   "SHOE": {
@@ -1189,6 +1219,11 @@
     "last_visit": "2026-09-18",
     "verdict": "no_edge"
   },
+  "TDC": {
+    "conviction": "low",
+    "last_visit": "2026-12-18",
+    "verdict": "no_edge"
+  },
   "TDOC": {
     "conviction": "low",
     "last_visit": "2026-09-01",
@@ -1248,6 +1283,11 @@
     "conviction": "medium",
     "last_visit": "2026-09-23",
     "verdict": "no_edge"
+  },
+  "UE": {
+    "conviction": "medium",
+    "last_visit": "2026-12-18",
+    "verdict": "no_model"
   },
   "UEC": {
     "conviction": "medium",

@@ -1,0 +1,60 @@
+{
+  "ticker": "CARG",
+  "date": "2026-12-18",
+  "sector": "Communication",
+  "name": "CARGURUS CLASS A",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "low",
+  "final_growth": null,
+  "bear_growth": -0.05,
+  "bull_growth": 0.1,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 31.9950008392334,
+  "market_implied_growth": 0.06525031195904851,
+  "cohort_pct": 51.6,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "This is the pass where the red team overturned my answer, and the mechanism is the discount rate. I had the name at CHEAP: on the corrected share count the fair value at my +4% base case is $39.84 against $32.00, a +24.5% gap, and the gap survives the mechanical noise test \u2014 across a plus-or-minus 15% band on the base ($200M to $270M) the market's requirement runs +2.3% to -4.6%, so my +4% case stays above the top of the band and the sign does not flip. What kills it is beta 0.856 at R-SQUARED 0.144, just below the threshold at which this engine's own evidence says to treat a positive gap as the failed-beta bias until proven otherwise. CarGurus is 100% equity-funded, so the cost of equity IS the WACC, and the correction is not cosmetic: at beta 1.0 the fair value is $36.26, at beta 1.1 it is $34.14, at beta 1.2 it is $32.26 against a $32.00 price, and at beta 1.3 it is $30.59. A consumer-facing auto marketplace is not a 0.86-beta security. The gap closes almost exactly on an input the schema cannot reach.",
+    "what_would_prove_it": "Revenue per dealer and marketplace revenue growth in fiscal 2027, which is where disintermediation would show up first \u2014 dealer count can hold while pricing power goes. Also the pace of the $250 million buyback against free cash flow: continued 9% annual share shrink is the one lever that makes a 0%-growth business work for an owner.",
+    "already_visible": "No, and that is the honest statement. Nothing in the numbers shows disintermediation: revenue grew 12%, Adjusted EBITDA was near the high end of guidance, net U.S. dealer additions were the best of the year, and the September share-price falls were a sector-wide sentiment event triggered by a competitor's product launch rather than by anything CarGurus reported. What IS visible and cuts against the bull is the Q4 guide of $258.5-263.5 million against $258.4 million in Q3 \u2014 essentially flat sequentially, decelerating from 12%.",
+    "unresolved": "Whether AI-assistant discovery displaces the automotive shopping funnel over five years. I cannot answer that from any free source, and it is precisely the question `forward_dcf` suppresses by capitalising year five at a fixed 2% perpetuity \u2014 on this enterprise value the terminal value is roughly 70% of the total. I also could not reconcile the engine's `capex_series` of [$6.4M, $75.2M, $24.6M] to the filings: the nine-month 2026 cash flow statement shows only $1,949 thousand of property and equipment plus $18,596 thousand of capitalised website development, so I cannot explain the $75.2 million middle year and the series may be mixing an acquisition or a CarOffer settlement into capital expenditure."
+  },
+  "what_changed": "Q3 2026 (reported 2026-11-05) was strong on every near-term measure. Revenue grew 12% year over year to $258.4 million, at the high end of guidance; GAAP net income from continuing operations $52.8 million, up 2%; non-GAAP Adjusted EBITDA from continuing operations $89.7 million, near the high end; operating cash flow $80.8 million in the quarter and non-GAAP free cash flow $73.9 million. The board authorised a NEW $250 million share repurchase programme \u2014 roughly 8% of market capitalisation \u2014 on top of a buyback that has already cut basic weighted-average shares 9.0% year over year. Management reported its best quarter of net U.S. dealer additions this year and launched StockVantage; the earnings-call coverage reports dealers cutting discounting about 10% per unit using VINMAX and PriceVantage. Q4 revenue is guided to $258.5-263.5 million, roughly flat sequentially. Nine-month operating cash flow was $245.3 million against $212.2 million, with working capital roughly neutral and $20.2 million of impairments among the add-backs. A 2026-09-03 8-K under items 5.02/7.01/9.01 reports an officer or director change.",
+  "consensus_case": "At $32.00 \u2014 down 16.2% over twelve months \u2014 CarGurus is priced as a marketplace whose traffic moat is in question. The strongest argument for the price is dated and specific: on 2026-09-22 and 2026-09-23 CARG, Cars.com, EverQuote, Expedia and Booking all fell on the adoption of Meta's autonomous AI assistant, on concern over 'structural disruption to digital marketplaces'. CarGurus monetises being the most-visited automotive shopping site; if discovery moves to AI assistants, the asset is intermediated away. The CEO's own framing concedes the channel shift \u2014 'we are meeting shoppers in the AI tools they already use as we work toward becoming the expert guide for car shopping in an AI-led world'. A business facing that question should not be capitalised at a 2% perpetuity, and a market requiring roughly zero five-year growth from a company currently growing 12% is pricing the terminal value, not the next year.",
+  "base_case_rationale": "CarGurus' marketplace is growing revenue about 12% with a 35% Adjusted EBITDA margin, net cash of $164.9 million and a buyback retiring 9% of the shares a year. On the corrected inputs \u2014 the cover-page share count rather than the engine's, and capex including capitalised website development \u2014 the owner-earnings base is roughly $235 million after charging the cash cost of holding the share count flat, against an enterprise value of about $2,695 million. On that footing the market requires about MINUS 1.4% five-year FCFF growth. I take +4%: high single-digit near-term growth in marketplace revenue and dealer count, haircut hard for the probability that AI-assistant discovery erodes the traffic funnel in years three to five. I differ from the naive +10.5% revenue CAGR baseline because it is measured across the CarOffer wholesale business that has since been wound down \u2014 the prior-year comparative in this very 10-Q is a net LOSS per share, and the current statements are presented on a continuing-operations basis.",
+  "key_risks": [
+    "AI-assistant disintermediation of the car-shopping discovery funnel \u2014 a terminal-value question the fixed 2% perpetual growth cannot express, on an enterprise value where the terminal is ~70% of the total",
+    "Beta of 0.856 at R-squared 0.144 on a 100%-equity-funded consumer marketplace decides the sign of the answer, and the schema has no cost-of-equity field",
+    "Q4 revenue guided roughly flat sequentially against 12% year-over-year growth in Q3 \u2014 the deceleration is already in the guide",
+    "$20.2 million of impairments sit inside nine-month operating cash flow add-backs, and the CarOffer wholesale wind-down makes the prior-year comparatives non-comparable",
+    "The engine's share count of 100,410,297 has no source and no as-of date against a cover page of 89,395,984 \u2014 every per-share figure on the brief is 12.3% understated, and on a name retiring 9% of its stock a year the error widens every quarter",
+    "Dealer spending is exposed to vehicle affordability and dealer margin, both of which management named as continuing pressures"
+  ],
+  "watch_for": [
+    "Marketplace revenue per dealer in fiscal 2027 \u2014 the first place disintermediation would appear, ahead of dealer count",
+    "Pace of the $250 million repurchase against free cash flow: sustained 9% annual share shrink is what makes a low-growth marketplace work",
+    "Any quantified disclosure of traffic sourced from AI assistants versus organic search",
+    "Fiscal 2027 revenue guidance: mid-single digits or below would confirm the market's roughly-zero requirement is right",
+    "Whether the engine's share count is repaired \u2014 if it is not, this name will keep ranking on a market capitalisation 12% too high"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1494259/000119312526449875/carg-20260930.htm (10-Q, quarter ended 2026-09-30 \u2014 read in full via adhoc-fetch: cover-page Class A and Class B share counts, cash flow statement including capitalised website development, basic and diluted weighted-average shares for both continuing and prior-period presentations)",
+    "EX-99.1 to the 8-K of 2026-11-05 \u2014 Q3 2026 press release with the Q4 guide and the $250 million repurchase authorisation (data/adhoc/CARG/2026-11-05-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/1494259/000119312526338067/carg-20260630.htm (10-Q, quarter ended 2026-06-30)",
+    "EX-99.1 to the 8-K of 2026-09-03 (data/adhoc/CARG/2026-09-03-EX-99.1.txt \u2014 officer or director change)",
+    "https://www.sec.gov/Archives/edgar/data/1494259/000119312526059435/carg-20260630.htm (10-K for fiscal 2025, referenced for the cash-flow window)",
+    "Company news feed in the brief: 15 items held, newest 2026-11-06 \u2014 including the 2026-09-22 and 2026-09-23 StockStory reports of the AI-disintermediation selloff across CARS, EverQuote, Expedia, Booking and CARG, and the Q3 earnings-call coverage"
+  ],
+  "flags": [
+    "possible_peak_cycle_base_newest_fcf_2.9x_oldest_growth_applied_to_a_peak_overstates_value",
+    "stock_comp_is_31%_of_fcff_reported_cash_flow_treats_it_as_free"
+  ]
+}

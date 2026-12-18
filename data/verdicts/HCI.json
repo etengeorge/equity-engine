@@ -1,0 +1,58 @@
+{
+  "ticker": "HCI",
+  "date": "2026-12-18",
+  "sector": "Financials",
+  "name": "HCI GROUP INC",
+  "method": "book",
+  "verdict": "no_edge",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": null,
+  "bull_growth": null,
+  "rotce_override": null,
+  "horizon_months": 18,
+  "price_at_verdict": 180.8300018310547,
+  "market_implied_growth": null,
+  "cohort_pct": 94.2,
+  "priced": {
+    "ok": false,
+    "reason": "book method needs rotce_override or final_growth"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "That I am dismissing a genuinely exceptional business as a statistical artifact. Book value per share compounded 42% in one year, the company earned $17.48 of nine-month diluted EPS against a $180.83 price \u2014 under 8x annualised earnings \u2014 and it bought back $80 million of stock. Crucially, my first objection was that 25.1% is a no-landfall-year return; that objection is WEAK, because the engine's three-year ROTCE window spans 2023, 2024 and 2025, a period containing Idalia, Helene and Milton. A 25% average return THROUGH two active Florida seasons is a far better claim to sustainability than one cat-free year, and it is evidence the post-reform loss environment plus the reinsurance structure genuinely changed the economics. Reinsurance cost is FALLING, not rising. At a 12% cost of equity and the reported return, the name is still +15% cheap.",
+    "what_would_prove_it": "The 2027-2028 June reinsurance renewal cost per dollar of limit, and the gross loss ratio across a season with a landfall. More immediately: whether average premium per policy starts to fall, which is the first sign rate adequacy is eroding as capital returns to Florida.",
+    "already_visible": "The reserve-release detector was run against the filing and EXONERATES the company, which is worth recording because this detector fires on most insurers. The Q3 release discloses only 'a small amount of favorable prior year development' and the nine-month gross loss ratio is 21.0% against 21.0% a year earlier \u2014 flat, so the return is not a release cycle. Tangible book reconciles to the company's own reported figure and the numerator and denominator of the ROTCE are consistent (net income after non-controlling interests against parent-only equity). Four refutations I expected to find are unavailable. What IS visible against the company is narrower: growth is now entirely policy count, with average premium per policy flat, which is the first symptom of a hard market ending.",
+    "unresolved": "Whether 13.5% or 10% is the right cost of equity for this risk \u2014 that is the whole valuation and I cannot settle it from any filing. A single-state catastrophe writer's risk is a fat left tail realised once a decade, and both a weekly-return regression and the three-year realised ROTCE are measured on the quiet side of it. I also could not obtain the 2026-2027 reinsurance programme's retention and limit structure from the documents I read, so I cannot say how much of the 42% book growth is durable underwriting and how much is a cheap-reinsurance window."
+  },
+  "what_changed": "Q3 2026 (reported 2026-11-04) was exceptionally strong and the engine's three-year window does not contain it. Pre-tax income $116 million against $91 million; net income after non-controlling interests $83 million against $66 million; diluted EPS $6.45 against $4.90; gross loss ratio 20.7% for the quarter and 21.0% for nine months. Gross premiums earned grew 5% in the quarter and 7% for nine months, driven entirely by policy count with average premium per policy 'relatively consistent' \u2014 i.e. rate is no longer rising. Premiums ceded FELL to $97 million from $106 million on cheaper 2026-2027 catastrophe reinsurance effective 1 June 2026. Book value per share reached $90.15 at 2026-09-30 against $63.41 a year earlier, a 42% increase. The $80 million repurchase programme was COMPLETED on 2026-07-17 (504,330 shares). Two 8-Ks postdate the quarter and neither is a cash-flow event: 2026-11-23 items 1.01/1.02/2.03 (a refinancing) and 2026-12-16 item 5.02 (an officer or director change) \u2014 the latter is what won the opportunistic slot on 'filed an 8-K in the last few sessions'.",
+  "consensus_case": "At $180.83 against a corrected tangible book of $90.04, HCI trades at 2.01x tangible book \u2014 which is exactly a 13.5% cost of equity applied to its reported 25.1% return on tangible common equity. For a Florida-only homeowners underwriter whose entire earnings stream depends on no major landfall and on a reinsurance programme repriced every June, 13.5% is a defensible number and arguably the right one. The market is not disputing HCI's return; it is charging a catastrophe-risk premium that a 104-week weekly-return regression cannot see. On any discount rate a reasonable person would use for a single-state cat writer, the +96% gap disappears.",
+  "base_case_rationale": "I decline to supply a sustainable ROTCE. Not because the frame is wrong \u2014 it is right: HCI is a regulated homeowners underwriter whose tangible equity IS the capital constraint on how much business it can write, which is the separator that distinguishes a genuine insurer from the payments and advisory names where price-to-tangible-book is a category error. The reason is that the output is set entirely by a cost of equity the schema cannot reach. The engine's 7.44% comes from a beta of 0.449 at R-squared 0.061 \u2014 a failed regression \u2014 and in the Gordon form (ROTCE - g)/(CoE - g) with g fixed at 2%, that leaves only 5.44 points in the denominator and turns an ordinary insurance return into a 4.25x justified multiple. Supplying even a correct, conservative through-cycle ROTCE through that discount rate publishes a fair value tens of per cent too high, which is the standing discipline on this whole population.",
+  "key_risks": [
+    "A 7.44% cost of equity from a beta of 0.449 at R-squared 0.061 is not a measurement, and in the Gordon form with terminal growth fixed at 2% it is the entire +96% gap \u2014 the schema has no field to correct it",
+    "Single-state Florida concentration: the loss distribution is bimodal and both the regression beta and the three-year realised return are measured on the quiet half of it",
+    "Growth is now entirely policy count with average premium per policy flat \u2014 the first symptom of rate adequacy eroding as capital returns to Florida",
+    "The reinsurance programme reprices every 1 June; the 2026-2027 renewal was cheaper, and a loss year reverses that at exactly the moment it is least affordable",
+    "Book value per share rose 42% in twelve months, so any price-to-tangible-book comparison is period-sensitive and the engine's own figure is three quarters stale",
+    "A 2026-12-16 item 5.02 officer or director change, unexplained in the documents I read, is what bought this name its opportunistic slot"
+  ],
+  "watch_for": [
+    "The 1 June 2027 reinsurance renewal cost per dollar of limit \u2014 a step up reverses the main driver of the 2026 margin",
+    "Average premium per policy: a decline confirms the hard market is ending while policy count still grows",
+    "Gross loss ratio in any quarter containing a Florida landfall, against the 20.7% just reported",
+    "Prior-year development as a share of the combined ratio \u2014 it is currently immaterial and the thesis changes if it becomes a crutch",
+    "What the 2026-12-16 item 5.02 filing actually discloses, and whether the 2026-11-23 refinancing changes the holding company's debt cost"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1400810/000119312526447353/hci-20261104.htm (8-K 2026-11-04, items 2.02/9.01)",
+    "EX-99.1 to that 8-K \u2014 Q3 2026 press release, read in full via adhoc-fetch (data/adhoc/HCI/2026-11-04-EX-99.1.txt): loss ratios, prior-year development language, ceded premiums, book value per share and shares outstanding",
+    "https://www.sec.gov/Archives/edgar/data/1400810/000119312526449880/hci-20260930.htm (10-Q, quarter ended 2026-09-30 \u2014 equity, non-controlling interests, AOCI)",
+    "https://www.sec.gov/Archives/edgar/data/1400810/000119312526340280/hci-20260630.htm (10-Q, quarter ended 2026-06-30)",
+    "https://www.sec.gov/Archives/edgar/data/1400810/000119312526472405/hci-20261118.htm (8-K 2026-11-23, items 1.01/1.02/2.03 \u2014 refinancing)",
+    "https://www.sec.gov/Archives/edgar/data/1400810/000119312526499537/hci-20261215.htm (8-K 2026-12-16, item 5.02 \u2014 the filing that triggered selection)",
+    "Company news feed in the brief: 4 items in the five days to 2026-12-18 (headlines and summaries only)"
+  ],
+  "flags": []
+}

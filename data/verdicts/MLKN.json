@@ -1,0 +1,194 @@
+{
+  "ticker": "MLKN",
+  "date": "2026-12-18",
+  "sector": "Industrials",
+  "name": "MILLERKNOLL",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "medium",
+  "final_growth": 0.01,
+  "bear_growth": -0.04,
+  "bull_growth": 0.05,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 13.0,
+  "market_implied_growth": -0.07134107251173377,
+  "cohort_pct": 96.5,
+  "priced": {
+    "ok": true,
+    "method": "fcff",
+    "analyst_growth": 0.01,
+    "market_implied_growth": -0.07134107251173377,
+    "growth_delta": 0.08134107251173377,
+    "fair_value": 14.272734977471421,
+    "price": 13.0,
+    "gap": 0.09790269057472467,
+    "fair_value_band": {
+      "low": 10.458685027899659,
+      "point": 14.272734977471421,
+      "high": 19.36356920811725
+    },
+    "fcff_base_used": 150000000,
+    "base_overridden": true,
+    "scenarios": {
+      "ok": true,
+      "wacc_point": 0.08969957122422174,
+      "wacc_steps": [
+        -0.02,
+        -0.01,
+        0.0,
+        0.01,
+        0.02
+      ],
+      "fcff_base_used": 150000000,
+      "price": 13.0,
+      "grid": [
+        {
+          "case": "bear",
+          "growth": -0.04,
+          "cells": [
+            {
+              "wacc": 0.06969957122422174,
+              "fair_value": 17.739554469948743,
+              "gap": 0.36458111307298013
+            },
+            {
+              "wacc": 0.07969957122422175,
+              "fair_value": 12.18704384586416,
+              "gap": -0.06253508877967995
+            },
+            {
+              "wacc": 0.08969957122422174,
+              "fair_value": 8.223381430352404,
+              "gap": -0.36743219766519963
+            },
+            {
+              "wacc": 0.09969957122422174,
+              "fair_value": 5.250682478917582,
+              "gap": -0.5961013477755706
+            },
+            {
+              "wacc": 0.10969957122422175,
+              "fair_value": 2.9376698231436675,
+              "gap": -0.7740253982197178
+            }
+          ],
+          "fair_value_at_point_wacc": 8.223381430352404,
+          "gap_at_point_wacc": -0.36743219766519963
+        },
+        {
+          "case": "base",
+          "growth": 0.01,
+          "cells": [
+            {
+              "wacc": 0.06969957122422174,
+              "fair_value": 26.501832348224163,
+              "gap": 1.0386024883249356
+            },
+            {
+              "wacc": 0.07969957122422175,
+              "fair_value": 19.36356920811725,
+              "gap": 0.48950532370132693
+            },
+            {
+              "wacc": 0.08969957122422174,
+              "fair_value": 14.272734977471421,
+              "gap": 0.09790269057472467
+            },
+            {
+              "wacc": 0.09969957122422174,
+              "fair_value": 10.458685027899659,
+              "gap": -0.1954857670846416
+            },
+            {
+              "wacc": 0.10969957122422175,
+              "fair_value": 7.494428831198794,
+              "gap": -0.42350547452316967
+            }
+          ],
+          "fair_value_at_point_wacc": 14.272734977471421,
+          "gap_at_point_wacc": 0.09790269057472467
+        },
+        {
+          "case": "bull",
+          "growth": 0.05,
+          "cells": [
+            {
+              "wacc": 0.06969957122422174,
+              "fair_value": 34.80602336393848,
+              "gap": 1.6773864126106521
+            },
+            {
+              "wacc": 0.07969957122422175,
+              "fair_value": 26.153390237878927,
+              "gap": 1.01179924906761
+            },
+            {
+              "wacc": 0.08969957122422174,
+              "fair_value": 19.9865364512379,
+              "gap": 0.5374258808644539
+            },
+            {
+              "wacc": 0.09969957122422174,
+              "fair_value": 15.369659923000514,
+              "gap": 0.182281532538501
+            },
+            {
+              "wacc": 0.10969957122422175,
+              "fair_value": 11.784269724582353,
+              "gap": -0.09351771349366511
+            }
+          ],
+          "fair_value_at_point_wacc": 19.9865364512379,
+          "gap_at_point_wacc": 0.5374258808644539
+        }
+      ],
+      "summary": {
+        "bear": -0.36743219766519963,
+        "base": 0.09790269057472467,
+        "bull": 0.5374258808644539
+      },
+      "downside": -0.7740253982197178,
+      "upside": 1.6773864126106521
+    },
+    "fundamentals_source": "store",
+    "flags": []
+  },
+  "parse_notes": [],
+  "devils_advocate": {
+    "strongest_counter": "That I have cut the base too far and am anchoring on a cyclical trough. The engine's $206.6M is the three-year mean; I cut it to $150M on the fiscal 2026 actual and the fiscal 2027 first half. But H1 fiscal 2027 operating cash flow is $108.9M against $74.0M a year earlier \u2014 UP 47% \u2014 and if the full year lands near $229M of CFO against $130M of guided capex, cfo-capex is ~$99M and the base with the after-tax interest add-back is ~$151M, which is what I used; push working capital to neutral and the guidance-derived figure is nearer $175M, at which the market requires MINUS 3.5% and the stock is cheap rather than fair. The second counter is the tape itself: a 28% fall in five days on a guidance cut of about 15% at the adjusted-EPS line is a larger price reaction than the news, and orders are growing.",
+    "what_would_prove_it": "Fiscal 2027 full-year operating cash flow against the $125-135M capex guide. Above roughly $230M of CFO \u2014 i.e. cfo-capex near $100M before the interest add-back \u2014 the $150M base is right or conservative and the name is fair to cheap. Below $200M of CFO it is generous. Separately, Q3 and Q4 order growth: two more quarters of positive contract orders while shipments fall would mean the backlog is building and the shipment decline is timing.",
+    "already_visible": "Partly, and it cuts for the bull. H1 CFO of $108.9M against $74.0M is already a 47% improvement, and orders are already positive in both contract segments. What is NOT visible is any sign the gross-margin erosion stops: adjusted gross margin fell 80bp this quarter and the Q3 guide of 37.5-38.5% is below the 38.1% just reported, so the cost transformation is running to stand still. Also visible and against the company: the full-year adjusted EPS guide of $1.65-1.85 against H1 actual of $0.96 implies H2 of $0.69-0.89, i.e. management guided the second half DOWN off the first \u2014 the DORM tell.",
+    "unresolved": "The maintenance-versus-growth split inside the $125-135M capex guide. The company says it is 'primarily related to investments in the Company's facilities (including manufacturing, showrooms, and retail stores) and equipment' and gives no split, so I cannot separate the 7-9 new retail stores from sustaining spend. Total capex of $122.3M sits BELOW depreciation and amortisation of $148.3M, which by the standing rule means no material growth-capex add-back is available and all of it should be treated as sustaining \u2014 that is the treatment I used, and it is the conservative one. I also could not reconcile the credit facility's 2.84x net-leverage definition to the extract's $1,120M of net debt against $346.6M of EBITDA (2.84x implies ~$984M), so the covenant EBITDA add-backs are unquantified."
+  },
+  "what_changed": "Fiscal Q2 2027 (quarter ended 2026-11-28) reported 2026-12-16, three days inside the price window, and is the whole reason this name took an opportunistic slot. Net sales $940.1M, down 1.6% reported and 1.2% organic; gross margin 38.1% against 39.0%; adjusted operating margin EXPANDED to 6.2% from 5.9% on a 4.8% cut in adjusted operating expenses; diluted EPS $0.30 against $0.35, adjusted $0.43 flat. Full-year fiscal 2027 guidance cut at both ends on sales and adjusted EPS, with Q3 guided to $0.28-0.34. Offsetting that: ORDERS GREW \u2014 $976.5M, up 0.4% reported and 0.9% organic, with North America Contract orders +0.9% and International Contract +4.6% organic; Global Retail orders were the weak spot at -1.9%. Management named approximately $20 million of annualised cost savings already reflected in the second-half outlook, and liquidity is $549.7M with near-term maturities of only $14.0M (FY27), $25.8M (FY28) and $69.6M (FY29). H1 operating cash flow was $108.9M against $74.0M a year earlier.",
+  "consensus_case": "At $13.00 \u2014 the exact 52-week low after a 28% five-day fall \u2014 the market is paying roughly 5.8x EV/EBITDA and 0.52x EV/sales for a business whose fiscal 2027 guidance was just cut twice over (net sales to $3.76-3.86bn from $3.88-4.03bn, adjusted EPS to $1.65-1.85 from $1.85-2.15), whose gross margin is being eaten by steel and inflation (down 80bp adjusted), and whose net debt sits at 2.84x credit-facility EBITDA, above management's own target. On a corrected cash-flow base the market requires roughly zero five-year FCFF growth, which is a coherent price for an office-furniture and design-retail cyclical with secular hybrid-work exposure, not an obvious error.",
+  "base_case_rationale": "MillerKnoll is a low-growth, cost-driven cyclical and the five-year FCFF question is whether the office-contract cycle normalises before hybrid working permanently resets demand. Orders are the leading indicator and they are flat-to-slightly-positive in both contract segments, which argues the revenue decline is a cycle rather than a collapse; against that, Global Retail orders are falling, the company is still opening 7-9 new stores into a soft consumer, and gross margin is losing 80bp a year to input costs with only price realisation offsetting. The $20M of annualised savings is real and in the guide. I take roughly 1% through-cycle FCFF growth: modest real decline in contract volumes offset by cost transformation and price, with no credit for a work-from-office reversal I cannot date. Where I differ from the naive baseline is total: the +9.3% five-year revenue CAGR it uses is measured from fiscal 2021's ~$2,465M to fiscal 2026's $3,841.7M and is ENTIRELY the July 2021 Knoll acquisition \u2014 bought revenue, the EFOR/PATK artifact \u2014 and that single input produces the whole +234% gap and the 96th-percentile cohort rank.",
+  "key_risks": [
+    "Three consecutive guidance reductions on this name (fiscal 2027 trimmed 2026-09-22, cut 2026-12-16) and a Q3 guide below the quarter just reported \u2014 the cuts have not stopped",
+    "Net debt at 2.84x credit-facility EBITDA, above management's stated target, against a 59% debt weight in the WACC: a 5% volume decline is a covenant conversation, not a margin conversation",
+    "Adjusted gross margin fell 80bp on inflationary input cost with only price realisation offsetting; steel costs are rising into a falling-volume environment",
+    "Global Retail orders -1.9% while the company opens 7-9 new stores in the second half, so new-store expense lands into a weakening consumer",
+    "Basic weighted-average shares ROSE 1.6% year over year (69,784,916 against 68,706,216), so roughly $35M a year of stock compensation is NOT being paid for and the reported cash flow treats it as free",
+    "Hybrid working is a secular, not cyclical, headwind to office contract furniture and no order figure yet distinguishes the two"
+  ],
+  "watch_for": [
+    "Fiscal 2027 full-year operating cash flow against $125-135M of capex: CFO above ~$230M validates the $150M base, below ~$200M means it is too generous",
+    "Q3 and Q4 fiscal 2027 order growth by segment \u2014 a second and third consecutive quarter of positive contract orders while shipments fall means backlog is building",
+    "Whether the $20M of annualised cost savings shows up as adjusted operating margin above 6.5% in H2, or is absorbed by input cost",
+    "Net debt-to-adjusted-EBITDA against the 2.84x reported: a move through 3.25x on falling EBITDA puts the $0.1875 quarterly dividend at risk",
+    "Any fourth guidance cut with the Q3 release \u2014 that would end the cycle thesis and make the secular reading the right one"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/66382/000006638226000180/mlkn-20261216.htm (8-K 2026-12-16, items 2.02/9.01)",
+    "EX-99.1 to that 8-K \u2014 Q2 fiscal 2027 press release with the Q3 and full-year outlook (read in full via adhoc-fetch: data/adhoc/MLKN/2026-12-16-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/66382/000006638226000092/mlkn-20260530.htm (fiscal 2026 10-K \u2014 cash flow statement, segment D&A and capex, capex guidance)",
+    "https://www.sec.gov/Archives/edgar/data/66382/000006638226000156/mlkn-20260829.htm (10-Q for Q1 fiscal 2027)",
+    "EX-99.1 to the 8-K of 2026-09-22 \u2014 Q1 fiscal 2027 release (data/adhoc/MLKN/2026-09-22-EX-99.1.txt)",
+    "Company news feed in the brief: 23 items held, newest 2026-12-17, covering the guidance cut and earnings call"
+  ],
+  "flags": [
+    "volume_3.6x_its_60d_average",
+    "possible_trough_cycle_base_newest_fcf_0.28x_oldest_growth_applied_to_a_trough_understates_value"
+  ]
+}

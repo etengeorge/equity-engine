@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>CARG — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Communication / CARG</p><h1>CARG <span style='color:var(--faint);font-weight:400'>CARGURUS CLASS A</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>low</b></div><div>Price at verdict<b>$32.00</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-18</b></div></div><div class='prose'><h1>CARG — CARGURUS CLASS A</h1><p><em>Communication · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-18 — NO_EDGE (conviction: low)</h2><ul><li><strong>Verdict:</strong> no_edge · price $32.00</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $32.00 — down 16.2% over twelve months — CarGurus is priced as a marketplace whose traffic moat is in question. The strongest argument for the price is dated and specific: on 2026-09-22 and 2026-09-23 CARG, Cars.com, EverQuote, Expedia and Booking all fell on the adoption of Meta&#x27;s autonomous AI assistant, on concern over &#x27;structural disruption to digital marketplaces&#x27;. CarGurus monetises being the most-visited automotive shopping site; if discovery moves to AI assistants, the asset is intermediated away. The CEO&#x27;s own framing concedes the channel shift — &#x27;we are meeting shoppers in the AI tools they already use as we work toward becoming the expert guide for car shopping in an AI-led world&#x27;. A business facing that question should not be capitalised at a 2% perpetuity, and a market requiring roughly zero five-year growth from a company currently growing 12% is pricing the terminal value, not the next year.</p><p><strong>What changed.</strong> Q3 2026 (reported 2026-11-05) was strong on every near-term measure. Revenue grew 12% year over year to $258.4 million, at the high end of guidance; GAAP net income from continuing operations $52.8 million, up 2%; non-GAAP Adjusted EBITDA from continuing operations $89.7 million, near the high end; operating cash flow $80.8 million in the quarter and non-GAAP free cash flow $73.9 million. The board authorised a NEW $250 million share repurchase programme — roughly 8% of market capitalisation — on top of a buyback that has already cut basic weighted-average shares 9.0% year over year. Management reported its best quarter of net U.S. dealer additions this year and launched StockVantage; the earnings-call coverage reports dealers cutting discounting about 10% per unit using VINMAX and PriceVantage. Q4 revenue is guided to $258.5-263.5 million, roughly flat sequentially. Nine-month operating cash flow was $245.3 million against $212.2 million, with working capital roughly neutral and $20.2 million of impairments among the add-backs. A 2026-09-03 8-K under items 5.02/7.01/9.01 reports an officer or director change.</p><p><strong>Base case.</strong> CarGurus&#x27; marketplace is growing revenue about 12% with a 35% Adjusted EBITDA margin, net cash of $164.9 million and a buyback retiring 9% of the shares a year. On the corrected inputs — the cover-page share count rather than the engine&#x27;s, and capex including capitalised website development — the owner-earnings base is roughly $235 million after charging the cash cost of holding the share count flat, against an enterprise value of about $2,695 million. On that footing the market requires about MINUS 1.4% five-year FCFF growth. I take +4%: high single-digit near-term growth in marketplace revenue and dealer count, haircut hard for the probability that AI-assistant discovery erodes the traffic funnel in years three to five. I differ from the naive +10.5% revenue CAGR baseline because it is measured across the CarOffer wholesale business that has since been wound down — the prior-year comparative in this very 10-Q is a net LOSS per share, and the current statements are presented on a continuing-operations basis.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: This is the pass where the red team overturned my answer, and the mechanism is the discount rate. I had the name at CHEAP: on the corrected share count the fair value at my +4% base case is $39.84 against $32.00, a +24.5% gap, and the gap survives the mechanical noise test — across a plus-or-minus 15% band on the base ($200M to $270M) the market&#x27;s requirement runs +2.3% to -4.6%, so my +4% case stays above the top of the band and the sign does not flip. What kills it is beta 0.856 at R-SQUARED 0.144, just below the threshold at which this engine&#x27;s own evidence says to treat a positive gap as the failed-beta bias until proven otherwise. CarGurus is 100% equity-funded, so the cost of equity IS the WACC, and the correction is not cosmetic: at beta 1.0 the fair value is $36.26, at beta 1.1 it is $34.14, at beta 1.2 it is $32.26 against a $32.00 price, and at beta 1.3 it is $30.59. A consumer-facing auto marketplace is not a 0.86-beta security. The gap closes almost exactly on an input the schema cannot reach.</li><li>What would prove it: Revenue per dealer and marketplace revenue growth in fiscal 2027, which is where disintermediation would show up first — dealer count can hold while pricing power goes. Also the pace of the $250 million buyback against free cash flow: continued 9% annual share shrink is the one lever that makes a 0%-growth business work for an owner.</li><li>Already visible today: No, and that is the honest statement. Nothing in the numbers shows disintermediation: revenue grew 12%, Adjusted EBITDA was near the high end of guidance, net U.S. dealer additions were the best of the year, and the September share-price falls were a sector-wide sentiment event triggered by a competitor&#x27;s product launch rather than by anything CarGurus reported. What IS visible and cuts against the bull is the Q4 guide of $258.5-263.5 million against $258.4 million in Q3 — essentially flat sequentially, decelerating from 12%.</li><li>Left unresolved: Whether AI-assistant discovery displaces the automotive shopping funnel over five years. I cannot answer that from any free source, and it is precisely the question <code>forward_dcf</code> suppresses by capitalising year five at a fixed 2% perpetuity — on this enterprise value the terminal value is roughly 70% of the total. I also could not reconcile the engine&#x27;s <code>capex_series</code> of [$6.4M, $75.2M, $24.6M] to the filings: the nine-month 2026 cash flow statement shows only $1,949 thousand of property and equipment plus $18,596 thousand of capitalised website development, so I cannot explain the $75.2 million middle year and the series may be mixing an acquisition or a CarOffer settlement into capital expenditure.</li></ul><p><strong>Key risks.</strong> AI-assistant disintermediation of the car-shopping discovery funnel — a terminal-value question the fixed 2% perpetual growth cannot express, on an enterprise value where the terminal is ~70% of the total; Beta of 0.856 at R-squared 0.144 on a 100%-equity-funded consumer marketplace decides the sign of the answer, and the schema has no cost-of-equity field; Q4 revenue guided roughly flat sequentially against 12% year-over-year growth in Q3 — the deceleration is already in the guide; $20.2 million of impairments sit inside nine-month operating cash flow add-backs, and the CarOffer wholesale wind-down makes the prior-year comparatives non-comparable; The engine&#x27;s share count of 100,410,297 has no source and no as-of date against a cover page of 89,395,984 — every per-share figure on the brief is 12.3% understated, and on a name retiring 9% of its stock a year the error widens every quarter; Dealer spending is exposed to vehicle affordability and dealer margin, both of which management named as continuing pressures <strong>Watch for.</strong> Marketplace revenue per dealer in fiscal 2027 — the first place disintermediation would appear, ahead of dealer count; Pace of the $250 million repurchase against free cash flow: sustained 9% annual share shrink is what makes a low-growth marketplace work; Any quantified disclosure of traffic sourced from AI assistants versus organic search; Fiscal 2027 revenue guidance: mid-single digits or below would confirm the market&#x27;s roughly-zero requirement is right; Whether the engine&#x27;s share count is repaired — if it is not, this name will keep ranking on a market capitalisation 12% too high</p><p><strong>Data quality.</strong> Two flags raised and I resolved both, then a third defect decided the verdict. (1) <code>possible_peak_cycle_base_newest_fcf_2.9x_oldest_growth_applied_to_a_peak_overstates_value</code> READS BACKWARDS: the series of cfo-capex is [$100.0M, $180.3M, $288.9M] oldest to newest, STRICTLY MONOTONIC, which by the ITRI rule is a recovery and not a peak, and nine-month 2026 operating cash flow of $245.3 million against $212.2 million shows the newest level holding. A ratio test cannot separate a peak from a recovery; monotonicity can. (2) <code>stock_comp_is_31%_of_fcff</code> was settled by the BOX test on BASIC weighted-average shares and PASSES DECISIVELY in the company&#x27;s favour: 89,104,650 against 98,170,081 for the quarter and 91,078,917 against 100,033,516 for nine months — a 9.0% reduction against roughly $52.8 million a year of stock compensation, so after about $53 million of dilution offset the remaining repurchases genuinely shrank the count, and treating the compensation as free is defensible on the PRGS precedent. (3) UNFLAGGED AND DECISIVE FOR THE INPUTS: <code>shares_source</code> and <code>shares_asof</code> are BOTH NULL — the SAH hard gate — and the value used, 100,410,297, is roughly the prior-year weighted average against a 2026-10-29 cover page reading 75,632,371 Class A plus 13,763,613 Class B = 89,395,984. Market capitalisation is therefore $3,212.6 million against a true $2,860.2 million and enterprise value $3,047.7 million against about $2,695.3 million, 11.6% overstated. Unlike almost every share-count defect on file the direction here is a FALSE SELL: an overstated count overstates enterprise value, overstates the required growth and makes the name look dearer than it is, so the recorded +16.6% gap UNDERSTATES the cheapness. (4) <code>capex_series</code> of [$6.4M, $75.2M, $24.6M] against <code>dep_amort_series</code> of [$28.3M, $25.4M, $48.5M] gives a newest-year ratio of 4.4x, just inside the 5x missing-capex threshold, and I could not reconcile the $75.2 million middle year to any filing; the nine-month 2026 statement shows $1,949 thousand of property and equipment plus $18,596 thousand of capitalised website development, so the extractor is at best partially capturing the development line. Checks that pass: <code>total_debt</code> of zero is CORRECT (CarGurus has no drawn facility and <code>interest_expense</code> is $29 thousand), so the enterprise value reconciles cleanly to market capitalisation less cash, and the QTWO caution applies — do not add debt the TENB lesson leads you to expect. NO NUMBER IS RECORDED. Two uncorrectable errors run in opposite directions — the share count makes the printed fair value about 12% too LOW, the sub-threshold beta makes it too HIGH — and their net sign is accidental, which is the VAC condition; at the engine&#x27;s beta and share count the print is $35.47 (+10.9%) and at a defensible beta 1.2 on the true count it is $32.26 (+0.8%).</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1494259/000119312526449875/carg-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1494259/000119312526449875/carg-20260930.htm</a> (10-Q, quarter ended 2026-09-30 — read in full via adhoc-fetch: cover-page Class A and Class B share counts, cash flow statement including capitalised website development, basic and diluted weighted-average shares for both continuing and prior-period presentations)</li><li>EX-99.1 to the 8-K of 2026-11-05 — Q3 2026 press release with the Q4 guide and the $250 million repurchase authorisation (data/adhoc/CARG/2026-11-05-EX-99.1.txt)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1494259/000119312526338067/carg-20260630.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1494259/000119312526338067/carg-20260630.htm</a> (10-Q, quarter ended 2026-06-30)</li><li>EX-99.1 to the 8-K of 2026-09-03 (data/adhoc/CARG/2026-09-03-EX-99.1.txt — officer or director change)</li><li><a href="https://www.sec.gov/Archives/edgar/data/1494259/000119312526059435/carg-20260630.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1494259/000119312526059435/carg-20260630.htm</a> (10-K for fiscal 2025, referenced for the cash-flow window)</li><li>Company news feed in the brief: 15 items held, newest 2026-11-06 — including the 2026-09-22 and 2026-09-23 StockStory reports of the AI-disintermediation selloff across CARS, EverQuote, Expedia, Booking and CARG, and the Q3 earnings-call coverage</li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Communication/CARG.md'>research/Communication/CARG.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

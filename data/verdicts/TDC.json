@@ -1,0 +1,194 @@
+{
+  "ticker": "TDC",
+  "date": "2026-12-18",
+  "sector": "Information Technology",
+  "name": "TERADATA",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "low",
+  "final_growth": -0.02,
+  "bear_growth": -0.08,
+  "bull_growth": 0.03,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 31.149999618530273,
+  "market_implied_growth": -0.1228105312597288,
+  "cohort_pct": 81.5,
+  "priced": {
+    "ok": true,
+    "method": "fcff",
+    "analyst_growth": -0.02,
+    "market_implied_growth": -0.1228105312597288,
+    "growth_delta": 0.10281053125972879,
+    "fair_value": 28.37907747102713,
+    "price": 31.149999618530273,
+    "gap": -0.08895416312797633,
+    "fair_value_band": {
+      "low": 25.605283349783708,
+      "point": 28.37907747102713,
+      "high": 32.02526988433298
+    },
+    "fcff_base_used": 185000000,
+    "base_overridden": true,
+    "scenarios": {
+      "ok": true,
+      "wacc_point": 0.09337141306909125,
+      "wacc_steps": [
+        -0.02,
+        -0.01,
+        0.0,
+        0.01,
+        0.02
+      ],
+      "fcff_base_used": 185000000,
+      "price": 31.149999618530273,
+      "grid": [
+        {
+          "case": "bear",
+          "growth": -0.08,
+          "cells": [
+            {
+              "wacc": 0.07337141306909124,
+              "fair_value": 29.145424511656877,
+              "gap": -0.06435233166683352
+            },
+            {
+              "wacc": 0.08337141306909125,
+              "fair_value": 25.478453138739077,
+              "gap": -0.1820721203610337
+            },
+            {
+              "wacc": 0.09337141306909125,
+              "fair_value": 22.805456466516983,
+              "gap": -0.2678826084816178
+            },
+            {
+              "wacc": 0.10337141306909124,
+              "fair_value": 20.7689926114204,
+              "gap": -0.3332586559947981
+            },
+            {
+              "wacc": 0.11337141306909125,
+              "fair_value": 19.164735348121823,
+              "gap": -0.3847596923654133
+            }
+          ],
+          "fair_value_at_point_wacc": 22.805456466516983,
+          "gap_at_point_wacc": -0.2678826084816178
+        },
+        {
+          "case": "base",
+          "growth": -0.02,
+          "cells": [
+            {
+              "wacc": 0.07337141306909124,
+              "fair_value": 37.034060809669015,
+              "gap": 0.18889442257451838
+            },
+            {
+              "wacc": 0.08337141306909125,
+              "fair_value": 32.02526988433298,
+              "gap": 0.02809856425430035
+            },
+            {
+              "wacc": 0.09337141306909125,
+              "fair_value": 28.37907747102713,
+              "gap": -0.08895416312797633
+            },
+            {
+              "wacc": 0.10337141306909124,
+              "fair_value": 25.605283349783708,
+              "gap": -0.17800052445099124
+            },
+            {
+              "wacc": 0.11337141306909125,
+              "fair_value": 23.4236818471704,
+              "gap": -0.24803588654825215
+            }
+          ],
+          "fair_value_at_point_wacc": 28.37907747102713,
+          "gap_at_point_wacc": -0.08895416312797633
+        },
+        {
+          "case": "bull",
+          "growth": 0.03,
+          "cells": [
+            {
+              "wacc": 0.07337141306909124,
+              "fair_value": 45.15823711825389,
+              "gap": 0.44970265397340503
+            },
+            {
+              "wacc": 0.08337141306909125,
+              "fair_value": 38.752272808114206,
+              "gap": 0.2440537169400654
+            },
+            {
+              "wacc": 0.09337141306909125,
+              "fair_value": 34.09328174854057,
+              "gap": 0.0944873889584068
+            },
+            {
+              "wacc": 0.10337141306909124,
+              "fair_value": 30.552607987114417,
+              "gap": -0.01917790172493239
+            },
+            {
+              "wacc": 0.11337141306909125,
+              "fair_value": 27.77091132890241,
+              "gap": -0.10847795605165067
+            }
+          ],
+          "fair_value_at_point_wacc": 34.09328174854057,
+          "gap_at_point_wacc": 0.0944873889584068
+        }
+      ],
+      "summary": {
+        "bear": -0.2678826084816178,
+        "base": -0.08895416312797633,
+        "bull": 0.0944873889584068
+      },
+      "downside": -0.3847596923654133,
+      "upside": 0.44970265397340503
+    },
+    "fundamentals_source": "store",
+    "flags": []
+  },
+  "parse_notes": [],
+  "devils_advocate": {
+    "strongest_counter": "That I have taken the base down twice for the same thing and the name really is cheap. If stock compensation is treated as free \u2014 defensible, since the share count IS falling 1.8% a year rather than rising \u2014 the base ex the phantom interest add-back is about $307 million, at which the market implies MINUS 10.8% five-year growth. For a business actually declining 2% a year with net cash and a buyback, minus 11% is a severe assumption, and the stock at 8.1x EV/EBITDA on $2.4 billion of enterprise value against $295 million of EBITDA is not demanding. The second counter is the discount rate running the other way than usual: beta is 0.794 at R-squared 0.10, below the threshold at which this engine distrusts a beta, and here correcting it makes the name RICHER, not cheaper \u2014 at beta 1.1 the cost of equity is about 11.0% and the market's requirement on my $185 million base rises from +0.2% to about +5.0%, against a company whose revenue is shrinking.",
+    "what_would_prove_it": "Total ARR, not cloud ARR. Cloud ARR growth is reported and is not the question; the question is whether total ARR has stopped falling. Also fiscal 2027 free cash flow guidance ex any settlement proceeds, against the roughly $280-300 million underlying run rate, and the basic weighted-average share count against gross repurchase dollars.",
+    "already_visible": "Partly. The underlying cash generation is already visible and it is holding: nine-month 2026 free cash flow ex the SAP settlement is about $254 million against $134 million a year earlier, so the underlying business is generating more cash, not less, which cuts for the bull. What is NOT visible in anything I read is total ARR or the on-premises renewal rate \u2014 the two numbers that decide whether the decline is 2% or 8% \u2014 and the 90-day news store is empty for this name, so I have no external read on the quarter at all.",
+    "unresolved": "Total ARR and the cloud-versus-on-premises revenue split, which I could not obtain from the 10-Q or the Q3 press release as fetched. Without them my minus 2% base case rests on a five-year reported revenue CAGR rather than on the current trajectory, and the gap between a 2% and a 6% annual decline spans the whole answer. I also note that the $432 million of cash deducted from enterprise value includes roughly $326 million of net SAP settlement proceeds \u2014 that is genuinely shareholders' money and correctly deducted, but it means a quarter of the net cash in the valuation is a one-off legal recovery rather than operating accumulation."
+  },
+  "what_changed": "Three things, none of them in the three-year cash-flow window. (1) On 2026-06-24 Teradata repaid the outstanding $450 million term loan IN FULL and terminated the related interest-rate swap, entering a new five-year $400 million UNSECURED revolving credit facility with Bank of America; at 2026-09-30 there were no borrowings outstanding and the balance sheet reads 'Current portion of long-term debt $\u2014' and 'Long-term debt \u2014' against $25 million and $431 million at 2025-12-31. (2) The repayment was funded from the SAP legal settlement: nine-month 2026 operating cash flow was $598 million against $145 million, including $480 million received from the SAP Settlement Agreement less $121 million of related expenses and $33 million of cash taxes. Strip that and underlying nine-month free cash flow is roughly $254 million against $134 million a year earlier. (3) Nine-month repurchases of approximately 4.5 million shares at an average $29.55. An 8-K of 2026-08-17 under items 1.01/9.01 and one of 2026-08-03 under items 5.02/9.01 are in the file. No company-specific news is in the 90-day store, which lowers my confidence that nothing else happened rather than confirming it.",
+  "consensus_case": "At $31.15 Teradata is priced as a melting but cash-generative legacy: a 1980s-architecture enterprise data warehouse whose on-premises base is being migrated to cloud competitors, with five-year revenue growth of MINUS 2.0%. The market's case is that the migration ends badly \u2014 that cloud ARR growth never outruns the on-premises decline, and that the cost reductions holding free cash flow together are finite. Against that the company has repaid all of its debt, holds $432 million of net cash, has $377 million of buyback authority remaining, and retires 1.8% of its shares a year. On the engine's base the market implies minus 12.3% FCFF growth for five years, which reads as deeply pessimistic \u2014 but roughly $150 million of that base is not earning power.",
+  "base_case_rationale": "Teradata's five-year FCFF question is whether margin expansion can offset a revenue line falling about 2% a year. It has so far: free cash flow of roughly $280-300 million on revenue of about $1.66 billion is a high-twenties cash margin achieved through cost reduction, and the cloud ARR mix shift raises gross margin as it goes. But the cost lever is finite and the revenue decline is structural, so I take MINUS 2% five-year FCFF growth \u2014 roughly tracking revenue, with mix and cost offsetting each other. The base matters more than the growth. The engine's $329.5 million contains two things that are not owner earnings: about $22.5 million of after-tax interest add-back on a term loan repaid in June 2026, and the whole of $119 million of stock compensation treated as free. The BOX test puts the honest charge near the full amount \u2014 basic weighted-average shares fell only 1.8% (92.6 million against 94.2 million in the quarter, 93.2 against 94.9 for nine months) while roughly 4.5 million shares were repurchased in nine months at $29.55, implying about 4.3 million shares a year issued and a cash cost of holding the count flat of roughly $129 million, slightly MORE than the charge, which is the MGNI condition. That lands the base at about $178-190 million, and I use $185 million.",
+  "key_risks": [
+    "Structural revenue decline: five-year revenue CAGR of minus 2.0% in a market where the growth is going to Snowflake, Databricks and the hyperscalers",
+    "Roughly $119 million a year of stock compensation against a share count falling only 1.8%, and gross repurchases of about $129 million a year needed merely to hold it flat \u2014 slightly more than the charge",
+    "The cost-reduction lever that has held free cash flow together while revenue falls is finite, and I could not find total ARR to judge how much runway remains",
+    "Beta 0.794 at R-squared 0.10 is below this engine's own reliability threshold, and correcting it to a defensible 1.1 takes the market's requirement from +0.2% to about +5.0% \u2014 i.e. the correction makes the name richer",
+    "About $326 million of the $432 million of net cash deducted from enterprise value is net SAP settlement proceeds, a one-off legal recovery rather than operating accumulation",
+    "No company-specific news in the 90-day store, so the quarter is read from filings alone"
+  ],
+  "watch_for": [
+    "TOTAL ARR, not cloud ARR \u2014 whether the aggregate has stopped falling is the whole thesis",
+    "Fiscal 2027 free cash flow guidance ex settlement proceeds against the roughly $280-300 million underlying run rate",
+    "Basic weighted-average share count against gross repurchase dollars: a shrink above 4% a year would make the stock-compensation charge defensibly free",
+    "Any drawdown on the new $400 million revolver, which would signal the net-cash position is being spent on something other than buybacks",
+    "Whether `interest_expense` falls to near zero in the next extract \u2014 the current $30 million is on debt repaid in June 2026"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/816761/000162828026071377/tdc-20260930.htm (10-Q, quarter ended 2026-09-30 \u2014 read in full via adhoc-fetch: debt note confirming full term-loan repayment and nil revolver borrowings, the free-cash-flow reconciliation table, the SAP settlement cash and tax detail, repurchase disclosure and basic and diluted weighted-average shares)",
+    "EX-99.1 to the 8-K of 2026-11-05 \u2014 Q3 2026 press release (data/adhoc/TDC/2026-11-05-EX-99.1.txt)",
+    "https://www.sec.gov/Archives/edgar/data/816761/000114036126026267/ef20076708_8k.htm (8-K 2026-06-24, items 1.01/1.02/2.03/9.01 \u2014 the new Bank of America credit agreement replacing the prior term loan)",
+    "https://www.sec.gov/Archives/edgar/data/816761/000162828026053103/tdc-20260630.htm (10-Q, quarter ended 2026-06-30)",
+    "EX-99.1 to the 8-K of 2026-08-04 \u2014 Q2 2026 press release (data/adhoc/TDC/2026-08-04-EX-99.1.txt)",
+    "Company news: NO company-specific items in the 90-day store for this name \u2014 recorded as a fact about coverage, not about the company"
+  ],
+  "flags": [
+    "interest_expense_implies_no_debt_found_on_reported_debt_debt_likely_understated",
+    "stock_comp_is_39%_of_fcff_reported_cash_flow_treats_it_as_free"
+  ]
+}
