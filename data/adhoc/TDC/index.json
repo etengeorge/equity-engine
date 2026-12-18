@@ -1,0 +1,136 @@
+{
+  "fetched_utc": "2026-12-18T11:26:48+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "TDC",
+    "cik": 816761,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026071377/tdc-20260930.htm",
+        "file": "2026-11-06-10-Q-tdc-20260930.htm.txt",
+        "chars": 107136,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026071034/tdc-20261105.htm",
+        "file": "2026-11-05-8-K-tdc-20261105.htm.txt",
+        "chars": 7874,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-17",
+        "items": "1.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000081676126000032/tdc-20260812.htm",
+        "file": "2026-08-17-8-K-tdc-20260812.htm.txt",
+        "chars": 3767,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026053103/tdc-20260630.htm",
+        "file": "2026-08-05-10-Q-tdc-20260630.htm.txt",
+        "chars": 106614,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026052549/tdc-20260804.htm",
+        "file": "2026-08-04-8-K-tdc-20260804.htm.txt",
+        "chars": 7863,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-03",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000081676126000028/tdc-20260730.htm",
+        "file": "2026-08-03-8-K-tdc-20260730.htm.txt",
+        "chars": 4912,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-24",
+        "items": "1.01,1.02,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000114036126026267/ef20076708_8k.htm",
+        "file": "2026-06-24-8-K-ef20076708_8k.htm.txt",
+        "chars": 7138,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-19",
+        "items": "5.02,5.07,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000081676126000020/tdc-20260514.htm",
+        "file": "2026-05-19-8-K-tdc-20260514.htm.txt",
+        "chars": 5804,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026071034/tdc09302026exhibit991.htm",
+        "file": "2026-11-05-EX-99.1.txt",
+        "chars": 25627,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000162828026052549/tdc06302026exhibit991.htm",
+        "file": "2026-08-04-EX-99.1.txt",
+        "chars": 24396,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-03",
+        "items": [
+          "5.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/816761/000081676126000028/tdc08012026exhibit991.htm",
+        "file": "2026-08-03-EX-99.1.txt",
+        "chars": 3302,
+        "truncated": false
+      }
+    ]
+  }
+}

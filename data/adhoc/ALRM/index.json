@@ -1,0 +1,118 @@
+{
+  "fetched_utc": "2026-12-18T11:26:36+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "ALRM",
+    "cik": 1459200,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000019/alrm-20260930.htm",
+        "file": "2026-11-05-10-Q-alrm-20260930.htm.txt",
+        "chars": 369088,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000018/alrm-20261105.htm",
+        "file": "2026-11-05-8-K-alrm-20261105.htm.txt",
+        "chars": 3664,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000015/alrm-20260630.htm",
+        "file": "2026-08-06-10-Q-alrm-20260630.htm.txt",
+        "chars": 369425,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-06",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000014/alrm-20260806.htm",
+        "file": "2026-08-06-8-K-alrm-20260806.htm.txt",
+        "chars": 3652,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-08",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000110465926071412/tm2617184d1_8k.htm",
+        "file": "2026-06-08-8-K-tm2617184d1_8k.htm.txt",
+        "chars": 5076,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-07",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000009/alrm-20260331.htm",
+        "file": "2026-05-07-10-Q-alrm-20260331.htm.txt",
+        "chars": 340354,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000008/alrm-20260507.htm",
+        "file": "2026-05-07-8-K-alrm-20260507.htm.txt",
+        "chars": 3640,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-03-18",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000110465926031065/tm268849d1_8k.htm",
+        "file": "2026-03-18-8-K-tm268849d1_8k.htm.txt",
+        "chars": 3025,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1 PRESS RELEASE DATED NOVEMBER 5, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000018/ex991earningsreleaseseptem.htm",
+        "file": "2026-11-05-EX-99.1.txt",
+        "chars": 36063,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-06",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1 PRESS RELEASE DATED AUGUST 6, 2026",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1459200/000145920026000014/ex991earningsreleasejune30.htm",
+        "file": "2026-08-06-EX-99.1.txt",
+        "chars": 35719,
+        "truncated": false
+      }
+    ]
+  }
+}

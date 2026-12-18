@@ -1,10 +1,19 @@
 {
-  "fetched_utc": "2026-12-11T11:39:42+00:00",
+  "fetched_utc": "2026-12-18T11:27:13+00:00",
   "requested": "filings",
   "filings": {
     "ticker": "JILL",
     "cik": 1687932,
     "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-17",
+        "items": "1.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526500288/d158684d8k.htm",
+        "file": "2026-12-17-8-K-d158684d8k.htm.txt",
+        "chars": 5298,
+        "truncated": false
+      },
       {
         "form": "10-Q",
         "filed": "2026-12-09",
@@ -66,15 +75,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526265857/jill-20260502.htm",
         "file": "2026-06-10-10-Q-jill-20260502.htm.txt",
         "chars": 118064,
-        "truncated": false
-      },
-      {
-        "form": "8-K",
-        "filed": "2026-06-10",
-        "items": "2.02,9.01",
-        "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526264860/jill-20260610.htm",
-        "file": "2026-06-10-8-K-jill-20260610.htm.txt",
-        "chars": 3610,
         "truncated": false
       },
       {

@@ -1,0 +1,140 @@
+{
+  "fetched_utc": "2026-12-18T11:26:39+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "CARG",
+    "cik": 1494259,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526449875/carg-20260930.htm",
+        "file": "2026-11-05-10-Q-carg-20260930.htm.txt",
+        "chars": 168890,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526449825/carg-20261105.htm",
+        "file": "2026-11-05-8-K-carg-20261105.htm.txt",
+        "chars": 3580,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-03",
+        "items": "5.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526381142/d43018d8k.htm",
+        "file": "2026-09-03-8-K-d43018d8k.htm.txt",
+        "chars": 12308,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526338067/carg-20260630.htm",
+        "file": "2026-08-06-10-Q-carg-20260630.htm.txt",
+        "chars": 159458,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-06",
+        "items": "1.01,2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526338014/carg-20260806.htm",
+        "file": "2026-08-06-8-K-carg-20260806.htm.txt",
+        "chars": 5808,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-04",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526257361/carg-20260603.htm",
+        "file": "2026-06-04-8-K-carg-20260603.htm.txt",
+        "chars": 4294,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-07",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526211983/carg-20260331.htm",
+        "file": "2026-05-07-10-Q-carg-20260331.htm.txt",
+        "chars": 136822,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-07",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526211932/carg-20260507.htm",
+        "file": "2026-05-07-8-K-carg-20260507.htm.txt",
+        "chars": 3556,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526449825/carg-ex99_1.htm",
+        "file": "2026-11-05-EX-99.1.txt",
+        "chars": 40481,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-03",
+        "items": [
+          "5.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526381142/d43018dex991.htm",
+        "file": "2026-09-03-EX-99.1.txt",
+        "chars": 4710,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-06",
+        "items": [
+          "1.01",
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1494259/000119312526338014/carg-ex99_1.htm",
+        "file": "2026-08-06-EX-99.1.txt",
+        "chars": 39581,
+        "truncated": false
+      }
+    ]
+  }
+}

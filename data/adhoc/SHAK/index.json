@@ -1,0 +1,162 @@
+{
+  "fetched_utc": "2026-12-18T11:26:43+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "SHAK",
+    "cik": 1620533,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000041/shak-20260930.htm",
+        "file": "2026-11-05-10-Q-shak-20260930.htm.txt",
+        "chars": 141071,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-05",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000040/shak-20261105.htm",
+        "file": "2026-11-05-8-K-shak-20261105.htm.txt",
+        "chars": 4185,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000034/shak-20260701.htm",
+        "file": "2026-08-05-10-Q-shak-20260701.htm.txt",
+        "chars": 138253,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-05",
+        "items": "2.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000033/shak-20260805.htm",
+        "file": "2026-08-05-8-K-shak-20260805.htm.txt",
+        "chars": 4158,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-12",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000110465926073466/tm2617735d1_8k.htm",
+        "file": "2026-06-12-8-K-tm2617735d1_8k.htm.txt",
+        "chars": 6447,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-11",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000110465926072950/tm2617505d1_8k.htm",
+        "file": "2026-06-11-8-K-tm2617505d1_8k.htm.txt",
+        "chars": 4604,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-02",
+        "items": "7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000110465926069246/tm2616608d1_8k.htm",
+        "file": "2026-06-02-8-K-tm2616608d1_8k.htm.txt",
+        "chars": 3356,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-07",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000026/shak-20260401.htm",
+        "file": "2026-05-07-10-Q-shak-20260401.htm.txt",
+        "chars": 120739,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000040/shak-20261105_exhibit991.htm",
+        "file": "2026-11-05-EX-99.1.txt",
+        "chars": 27468,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000040/a3q26shareholderletter.htm",
+        "file": "2026-11-05-EX-99.2.txt",
+        "chars": 55763,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000033/shak-20260805_exhibit991.htm",
+        "file": "2026-08-05-EX-99.1.txt",
+        "chars": 27240,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000033/a2q26shareholderletter.htm",
+        "file": "2026-08-05-EX-99.2.txt",
+        "chars": 55637,
+        "truncated": false
+      }
+    ]
+  }
+}
