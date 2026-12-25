@@ -1,0 +1,158 @@
+{
+  "fetched_utc": "2026-12-25T11:26:55+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "FLO",
+    "cik": 1128928,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-23",
+        "items": "1.01,2.03,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526508543/d179234d8k.htm",
+        "file": "2026-12-23-8-K-d179234d8k.htm.txt",
+        "chars": 12999,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-25",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526476917/d156673d8k.htm",
+        "file": "2026-11-25-8-K-d156673d8k.htm.txt",
+        "chars": 7976,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-20",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526469399/d168459d8k.htm",
+        "file": "2026-11-20-8-K-d168459d8k.htm.txt",
+        "chars": 3224,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-12",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526458445/flo-20261112.htm",
+        "file": "2026-11-12-8-K-flo-20261112.htm.txt",
+        "chars": 3045,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-11-12",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526458381/flo-20261010.htm",
+        "file": "2026-11-12-10-Q-flo-20261010.htm.txt",
+        "chars": 213890,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-04",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526446367/d191836d8k.htm",
+        "file": "2026-11-04-8-K-d191836d8k.htm.txt",
+        "chars": 4371,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-28",
+        "items": "5.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526374329/d110266d8k.htm",
+        "file": "2026-08-28-8-K-d110266d8k.htm.txt",
+        "chars": 4446,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-20",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526359192/flo-20260718.htm",
+        "file": "2026-08-20-10-Q-flo-20260718.htm.txt",
+        "chars": 192667,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-23",
+        "items": [
+          "1.01",
+          "2.03",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "new debt obligation",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526508543/d179234dex991.htm",
+        "file": "2026-12-23-EX-99.1.txt",
+        "chars": 10138,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-20",
+        "items": [
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526469399/d168459dex991.htm",
+        "file": "2026-11-20-EX-99.1.txt",
+        "chars": 8649,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-12",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526458445/flo-ex99_1.htm",
+        "file": "2026-11-12-EX-99.1.txt",
+        "chars": 35138,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-04",
+        "items": [
+          "5.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "officer or director change",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1128928/000119312526446367/d191836dex991.htm",
+        "file": "2026-11-04-EX-99.1.txt",
+        "chars": 9577,
+        "truncated": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "fetched_utc": "2026-12-25T11:26:45+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "VECO",
+    "cik": 103145,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-08",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926135592/tm2631507d1_8k.htm",
+        "file": "2026-12-08-8-K-tm2631507d1_8k.htm.txt",
+        "chars": 14720,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-11-04",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122721/veco-20260930x10q.htm",
+        "file": "2026-11-04-10-Q-veco-20260930x10q.htm.txt",
+        "chars": 155823,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122689/veco-20261104x8k.htm",
+        "file": "2026-11-04-8-K-veco-20261104x8k.htm.txt",
+        "chars": 4134,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-02",
+        "items": "7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926120936/tm2628709d1_8k.htm",
+        "file": "2026-11-02-8-K-tm2628709d1_8k.htm.txt",
+        "chars": 12900,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926091158/veco-20260630x10q.htm",
+        "file": "2026-08-05-10-Q-veco-20260630x10q.htm.txt",
+        "chars": 151600,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-08-05",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926091118/veco-20260805x8k.htm",
+        "file": "2026-08-05-8-K-veco-20260805x8k.htm.txt",
+        "chars": 4130,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-07",
+        "items": "5.07",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926057170/tm2613936d1_8k.htm",
+        "file": "2026-05-07-8-K-tm2613936d1_8k.htm.txt",
+        "chars": 4157,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-05-05",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926055672/veco-20260331x10q.htm",
+        "file": "2026-05-05-10-Q-veco-20260331x10q.htm.txt",
+        "chars": 129435,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122689/veco-ex99d1.htm",
+        "file": "2026-11-04-EX-99.1.txt",
+        "chars": 29603,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926122689/veco-ex99d2.htm",
+        "file": "2026-11-04-EX-99.2.txt",
+        "chars": 19462,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-02",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "Reg FD disclosure",
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EXHIBIT 99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926120936/tm2628709d1_ex99-1.htm",
+        "file": "2026-11-02-EX-99.1.txt",
+        "chars": 11755,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926091118/veco-20260805xex99d1.htm",
+        "file": "2026-08-05-EX-99.1.txt",
+        "chars": 29645,
+        "truncated": false
+      },
+      {
+        "filed": "2026-08-05",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/103145/000110465926091118/veco-20260805xex99d2.htm",
+        "file": "2026-08-05-EX-99.2.txt",
+        "chars": 19391,
+        "truncated": false
+      }
+    ]
+  }
+}

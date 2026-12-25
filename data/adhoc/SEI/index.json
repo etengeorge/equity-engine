@@ -1,0 +1,184 @@
+{
+  "fetched_utc": "2026-12-25T11:26:41+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "SEI",
+    "cik": 1697500,
+    "documents": [
+      {
+        "form": "10-Q",
+        "filed": "2026-11-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm",
+        "file": "2026-11-06-10-Q-sei-20260930.htm.txt",
+        "chars": 265304,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-04",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-20261104.htm",
+        "file": "2026-11-04-8-K-sei-20261104.htm.txt",
+        "chars": 4274,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-29",
+        "items": "8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526437755/d157948d8k.htm",
+        "file": "2026-10-29-8-K-d157948d8k.htm.txt",
+        "chars": 3121,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-01",
+        "items": "1.01,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526410682/d567251d8k.htm",
+        "file": "2026-10-01-8-K-d567251d8k.htm.txt",
+        "chars": 10571,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-23",
+        "items": "1.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526399432/d61421d8k.htm",
+        "file": "2026-09-23-8-K-d61421d8k.htm.txt",
+        "chars": 5319,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-22",
+        "items": "7.01,8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097d8k.htm",
+        "file": "2026-09-22-8-K-d182097d8k.htm.txt",
+        "chars": 5078,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-08",
+        "items": "1.01,2.01,3.02,7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526385257/d441137d8k.htm",
+        "file": "2026-09-08-8-K-d441137d8k.htm.txt",
+        "chars": 10466,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-08-06",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026054349/sei-20260630.htm",
+        "file": "2026-08-06-10-Q-sei-20260630.htm.txt",
+        "chars": 199735,
+        "truncated": false
+      },
+      {
+        "filed": "2026-11-04",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026070286/sei-ex99x9302026.htm",
+        "file": "2026-11-04-EX-99.1.txt",
+        "chars": 29075,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-23",
+        "items": [
+          "1.01",
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526399432/d61421dex991.htm",
+        "file": "2026-09-23-EX-99.1.txt",
+        "chars": 4841,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-22",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "Reg FD disclosure",
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex991.htm",
+        "file": "2026-09-22-EX-99.1.txt",
+        "chars": 30491,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-22",
+        "items": [
+          "7.01",
+          "8.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "Reg FD disclosure",
+          "other material event",
+          "9.01"
+        ],
+        "exhibit": "EX-99.2",
+        "description": "EX-99.2",
+        "kind": "presentation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526397255/d182097dex992.htm",
+        "file": "2026-09-22-EX-99.2.txt",
+        "chars": 4513,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-08",
+        "items": [
+          "1.01",
+          "2.01",
+          "3.02",
+          "7.01",
+          "9.01"
+        ],
+        "item_labels": [
+          "entry into a material agreement",
+          "completion of an acquisition or disposition",
+          "unregistered sale of equity",
+          "Reg FD disclosure",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/1697500/000119312526385257/d441137dex991.htm",
+        "file": "2026-09-08-EX-99.1.txt",
+        "chars": 5988,
+        "truncated": false
+      }
+    ]
+  }
+}

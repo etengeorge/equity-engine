@@ -1,0 +1,118 @@
+{
+  "fetched_utc": "2026-12-25T11:26:59+00:00",
+  "requested": "filings",
+  "filings": {
+    "ticker": "KBH",
+    "cik": 795266,
+    "documents": [
+      {
+        "form": "8-K",
+        "filed": "2026-12-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/kbh-20261222.htm",
+        "file": "2026-12-22-8-K-kbh-20261222.htm.txt",
+        "chars": 3922,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-11-16",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000080/kbh-20261116.htm",
+        "file": "2026-11-16-8-K-kbh-20261116.htm.txt",
+        "chars": 3239,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-10-14",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000076/kbh-20261008.htm",
+        "file": "2026-10-14-8-K-kbh-20261008.htm.txt",
+        "chars": 5403,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-10-08",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000071/kbh-20260831.htm",
+        "file": "2026-10-08-10-Q-kbh-20260831.htm.txt",
+        "chars": 218318,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-09-22",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000068/kbh-20260922.htm",
+        "file": "2026-09-22-8-K-kbh-20260922.htm.txt",
+        "chars": 3914,
+        "truncated": false
+      },
+      {
+        "form": "10-Q",
+        "filed": "2026-07-09",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000063/kbh-20260531.htm",
+        "file": "2026-07-09-10-Q-kbh-20260531.htm.txt",
+        "chars": 220718,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-06-23",
+        "items": "2.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000060/kbh-20260623.htm",
+        "file": "2026-06-23-8-K-kbh-20260623.htm.txt",
+        "chars": 3875,
+        "truncated": false
+      },
+      {
+        "form": "8-K",
+        "filed": "2026-05-01",
+        "items": "5.02",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000051/kbh-20260429.htm",
+        "file": "2026-05-01-8-K-kbh-20260429.htm.txt",
+        "chars": 3013,
+        "truncated": false
+      },
+      {
+        "filed": "2026-12-22",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+        "file": "2026-12-22-EX-99.1.txt",
+        "chars": 21251,
+        "truncated": false
+      },
+      {
+        "filed": "2026-09-22",
+        "items": [
+          "2.02",
+          "9.01"
+        ],
+        "item_labels": [
+          "results of operations",
+          "9.01"
+        ],
+        "exhibit": "EX-99.1",
+        "description": "EX-99.1",
+        "kind": "press release",
+        "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000068/exh991kbh-earningsrelease0.htm",
+        "file": "2026-09-22-EX-99.1.txt",
+        "chars": 21849,
+        "truncated": false
+      }
+    ]
+  }
+}
