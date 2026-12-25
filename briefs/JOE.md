@@ -1,92 +1,86 @@
-# RSI — RUSH STREET INTERACTIVE CLASS A
-*Consumer Discretionary · brief generated 2026-12-25 · selected as **rotation***
+# JOE — ST JOE
+*Real Estate · brief generated 2026-12-25 · selected as **rotation***
 
 ## Why this name is on today's list
-- rotation position 405/1956
+- rotation position 412/1956
 
 ## Market
 | | |
 |---|---|
-| price | $12.96 |
-| market cap | $2.7B |
-| 5d / 21d / 63d / 252d | -2.0% / +15.2% / -34.8% / -32.7% |
-| 60d avg daily $ volume | $50.6M |
-| beta (vs IWM) | 0.6 (R²=0.042) |
-| 5d volume vs 60d average | 0.8x |
+| price | $63.41 |
+| market cap | $3.6B |
+| 5d / 21d / 63d / 252d | +3.6% / -3.6% / -2.7% / +7.9% |
+| 60d avg daily $ volume | $14.3M |
+| beta (vs IWM) | 0.68 (R²=0.212) |
+| 5d volume vs 60d average | 0.9x |
 | balance sheet as of | 2026-09-30 (10-Q) |
-| WACC weights | equity 100% / debt 0% |
+| WACC weights | equity 91% / debt 9% |
 
 ## What the market's price already assumes
-Normalized FCFF base **$89.6M** (mean of CFO−capex over 3y, plus after-tax interest)
-  annual FCF, newest first: ['$164.2M', '$105.5M', '$-7.2M']
-Enterprise value **$2.4B** · FCFF yield **+3.7%**
+**No defensible free numeric model for this name** (status: not_modelled).
 
-**Reverse DCF — the 5y FCFF growth the current price requires:**
+Research it qualitatively. Do NOT invent a fair value to fill the gap — 'no model' is a legitimate and expected outcome, and saying so is the correct answer when the cash flows won't support a valuation.
 
-| WACC | implied 5y FCFF growth |
-|---|---|
-| 8.3% − 1pt | +10.1% |
-| **8.3% (point)** | **+14.5%** |
-| 8.3% + 1pt | +18.4% |
+## What the sector cohort pays for this
+*A discounted cash flow cannot value negative cash flow, but 'unmodellable' and 'worthless' are different claims. Below is what this name is worth at the multiples its own sector actually trades at. Read the RANGE — a comparables valuation is a statement about the cohort, not about this company.*
 
+| multiple | its own | cohort p25 / median / p75 | value at p25 / median / p75 |
+|---|---|---|---|
+| ev_ebitda (n=76) | 19.8x | 10.5x / 16.4x / 23.9x | $31.54 / $51.70 / $77.34 |
+| ev_sales (n=90) | 7.5x | 3.4x / 7.1x / 11.2x | $26.27 / $60.18 / $96.97 |
+| ev_gross_profit (n=37) | 17.4x | 7.2x / 9.4x / 15.2x | $23.77 / $32.38 / $54.92 |
+| p_tbv (n=81) | 4.7x | 1.0x / 1.5x / 1.9x | $13.62 / $20.71 / $25.57 |
 
-> **Stock compensation is 35% of this FCFF base.** Reported operating cash flow adds it back, so the number above treats it as free. Expensing it gives FCFF of **$59.1M** and an implied growth of **+25.2%** instead of +14.5%. Decide which treatment you are underwriting and say so explicitly.
+Blended midpoint **$41.24** vs price $63.41 — gap **-35.0%**.
 
-Naive baseline for comparison: **+25.0%** (5y revenue CAGR +32.4% (clamped to +25.0%)).
-Gap under that baseline: **+46.2%** (fair value $18.95 vs price $12.96).
+> This number is NOT in the cohort rank or the selection score, on purpose: those are built from DCF gaps and mixing the two would compare different things. It is here for you to judge, not to defer to.
 
-> The baseline is the company's own revenue history mechanically applied to FCFF. It is NOT a thesis and carries no judgment — it exists only to rank candidates. Your job below is to replace it.
-
-Cohort: **64th percentile** of 120 Consumer Discretionary names priced the same way — a HIGH percentile means cheap relative to peers (gap vs cohort median: +41.0%).
+Cohort: **not ranked** — too few comparable Real Estate names to define a distribution honestly, so judge the absolute gap with extra caution.
 Cohort rank is the honest comparator — absolute gaps shift with the ERP (5.5%) and terminal growth (2.0%) constants, which are choices, not facts.
 
 ## Data-quality flags
 Attack these before you trust any number above.
-- `share_count_2187d_stale_market_cap_unreliable`
-- `interest_expense_implies_no_debt_found_on_reported_debt_debt_likely_understated`
-- `negative_fcf_year_in_window`
-- `lumpy_fcff_spread_2.0x_of_mean`
-- `stock_comp_is_35%_of_fcff_reported_cash_flow_treats_it_as_free`
+- `sector_has_no_defensible_free_model`
 
 ## Recent filings
-- 2026-10-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000053/rsi-20260930.htm
-- 2026-10-28 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000050/rsi-20261028.htm
-- 2026-07-30 **10-Q** — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000048/rsi-20260630.htm
-- 2026-07-29 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000045/rsi-20260729.htm
-- 2026-06-03 **8-K** — items 5.07,9.01 — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000042/rsi-20260603.htm
-- 2026-05-07 **8-K** — items 8.01,9.01 — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000036/rsi-20260505.htm
-- 2026-04-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000023/rsi-20260331.htm
-- 2026-04-28 **8-K** — items 2.02,9.01 — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000020/rsi-20260428.htm
-- 2026-04-24 **DEF 14A** — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000016/rsi-20260424.htm
-- 2026-02-18 **10-K** — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000009/rsi-20251231.htm
+- 2026-10-28 **10-Q** — https://www.sec.gov/Archives/edgar/data/745308/000110465926119631/joe-20260930x10q.htm
+- 2026-10-28 **8-K** — items 2.02,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/745308/000110465926119626/joe-20261028x8k.htm
+- 2026-07-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/745308/000110465926088152/joe-20260630x10q.htm
+- 2026-07-29 **8-K** — items 2.02,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/745308/000110465926088142/joe-20260729x8k.htm
+- 2026-05-14 **8-K** — items 5.07 — https://www.sec.gov/Archives/edgar/data/745308/000110465926061171/joe-20260512x8k.htm
+- 2026-05-12 **8-K** — items 7.01,9.01 — https://www.sec.gov/Archives/edgar/data/745308/000110465926058957/joe-20260512x8k.htm
+- 2026-05-04 **8-K** — items 8.01 — https://www.sec.gov/Archives/edgar/data/745308/000110465926054983/joe-20260504x8k.htm
+- 2026-04-29 **10-Q** — https://www.sec.gov/Archives/edgar/data/745308/000110465926051523/joe-20260331x10q.htm
+- 2026-04-29 **8-K** — items 2.02,8.01,9.01 — https://www.sec.gov/Archives/edgar/data/745308/000110465926051504/joe-20260429x8k.htm
+- 2026-03-31 **DEF 14A** — https://www.sec.gov/Archives/edgar/data/745308/000114036126012328/ny20060130x1_def14a.htm
 
 ## Earnings materials (8-K exhibits)
 *The press release and presentation as filed. EX-99.2 is usually the deck.*
 
-- **2026-10-28** · EX-99.1 · press release — EX-99.1 *(item: results of operations, 9.01)* — https://www.sec.gov/Archives/edgar/data/1793659/000179365926000050/rsi-20260930exhibit991.htm
+- **2026-10-28** · EX-99.1 · press release — EX-99.1 *(item: results of operations, other material event, 9.01)* — https://www.sec.gov/Archives/edgar/data/745308/000110465926119626/joe-ex99d1.htm
 
 ## News on this company — last 90 days
 *No company-specific news in the store for this window.* That is a fact about coverage, not about the company: a name only earns a per-company news pull when it moves, trades abnormal volume, files an 8-K, or is picked. Absence here means the wire was quiet AND the tape was quiet — treat it as a reason to lower confidence in 'nothing happened', not as confirmation of it.
 
-## What is happening in Consumer Discretionary
-*From the sector ETF feed (XLY), which covers every name in this sector whether or not it got its own pull.*
+## What is happening in Real Estate
+*From the sector ETF feed (XLRE), which covers every name in this sector whether or not it got its own pull.*
 
-- **2026-12-24** · Sector Update: Consumer Stocks Higher in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html
-- **2026-12-23** · Sector Update: Consumer Stocks Advance Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html
-- **2026-12-23** · Sector Update: Consumer Stocks Advance in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html
-- **2026-12-23** · How Is Ralph Lauren's Stock Performance Compared to Other Consumer Cyclical Stocks — *Barchart* — https://www.barchart.com/story/news/9411257/how-is-ralph-lauren-s-stock-performance-compared-to-other-consumer-cyclical-stocks
-- **2026-12-22** · Sector Update: Consumer Stocks Rise Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html
-- **2026-12-22** · Sector Update: Consumer Stocks Advance in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-185137535.html
-- **2026-12-22** · Sector Update: Consumer Stocks Edge Higher Pre-Bell Tuesday — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-edge-higher-142033995.html
-- **2026-12-22** · Should You Invest in the State Street Consumer Discretionary Select Sector SPDR ETF (XLY)? — *Zacks* — https://finance.yahoo.com/markets/stocks/articles/invest-state-street-consumer-discretionary-102002952.html
-- **2026-12-21** · Sector Update: Consumer Stocks Mixed Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210106059.html
-- **2026-12-21** · Sector Update: Consumer Stocks Mixed in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-190505027.html
+- **2026-12-24** · Sector Update: Financial Stocks Rise in Afternoon Trading — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-174238033.html
+- **2026-12-23** · Sector Update: Financial Stocks Advance Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210350847.html
+- **2026-12-23** · Sector Update: Financial Stocks Higher Wednesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-wednesday-185451042.html
+- **2026-12-22** · Sector Update: Financial Stocks Higher Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-210146378.html
+- **2026-12-22** · Sector Update: Financial Stocks Rise Tuesday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-tuesday-190139766.html
+- **2026-12-22** · XLRE Yields About 3.3%; Treasuries Pay About 5% — *Trefis* — https://www.trefis.com/stock/xlre/articles/637336/1-million-in-xlre-pays-32-800-a-year-a-10-year-treasury-49-800/2026-12-22
+- **2026-12-22** · Essex Property Trust Stock: Is ESS Underperforming the Real Estate Sector? — *Barchart* — https://www.barchart.com/story/news/9388896/essex-property-trust-stock-is-ess-underperforming-the-real-estate-sector
+- **2026-12-21** · Sector Update: Financial Stocks Higher Late Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205517221.html
+- **2026-12-21** · A Services Economy Didn't Spare The S&P 500 — *Trefis* — https://www.trefis.com/stock/spy/articles/636902/services-held-in-5-of-6-recessions-your-s-p-500-fund-fell-up-to-54/2026-12-21
+- **2026-12-21** · Sector Update: Financial Stocks Advance Monday Afternoon — *MT Newswires* — https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-monday-185658400.html
 
 ## Market and macro context
-- **2026-12-25** · 4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street — *Motley Fool* — https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/
-- **2026-12-25** · S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns — *BeInCrypto* — https://beincrypto.com/sp-500-march-low-retest-rally/?utm_source=yahoo&utm_medium=syndication
-- **2026-12-25** · 5 Stocks Jim Cramer Has Warned Are Too Expensive — *Insider Monkey* — https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html
-- **2026-12-25** · Dutch Bros’ 250-Shop Expansion Plan Comes With a Risk Jim Cramer Has Flagged — *Insider Monkey* — https://finance.yahoo.com/markets/stocks/articles/dutch-bros-250-shop-expansion-034713856.html
+- **2026-12-25** · Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027? — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/
+- **2026-12-25** · Prediction: This Stock Could Double by the End of 2027 — *24/7 Wall St.* — https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/
+- **2026-12-25** · Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37? — *TIKR* — https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347
+- **2026-12-25** · Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm. — *Motley Fool* — https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/
 
 *Rules, releases and agency actions:*
 - **2026-12-28** · Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities — *Federal Register (Proposed Rule)* — https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional
@@ -99,19 +93,19 @@ Attack these before you trust any number above.
 ## What we concluded before
 *No prior research — this is the first pass on this name.*
 
-## Prior verdicts elsewhere in Consumer Discretionary
-- AEO: no_edge · price $15.02 · fair value $12.40 · gap -17.5%
-- ANF: no_edge · price $143.08 · fair value $154.73 · gap +8.1%
-- ASO: no_edge · price $54.25 · fair value $54.95 · gap +1.3%
-- BBW: cheap · price $29.85 · fair value $41.83 · gap +40.1%
-- CRI: no_edge · price $32.39 · fair value $41.92 · gap +29.4%
-- CVSA: no_edge · price $126.28 · fair value $127.55 · gap +1.0%
-- DAN: no_model · price $28.23
-- DORM: no_edge · price $121.67 · fair value $104.23 · gap -14.3%
-- GHC: no_edge · price $1.1K · fair value $1.0K · gap -10.2%
-- GIII: no_edge · price $31.67
-- GPI: no_model · price $257.29
-- GTX: no_edge · price $25.63 · fair value $25.11 · gap -2.0%
+## Prior verdicts elsewhere in Real Estate
+- AKR: no_model · price $19.87
+- COMP: no_model · price $10.56
+- CTRE: no_model · price $39.03
+- CURB: no_model · price $29.33
+- CWK: no_model · price $12.10
+- EPRT: no_model · price $29.97
+- LXP: no_model · price $61.01
+- NHI: no_model · price $65.67
+- RHP: no_model · price $129.33
+- SKT: no_model · price $35.80
+- SLG: no_model · price $52.08
+- UE: no_model · price $19.80
 
 ---
 

@@ -514,17 +514,5 @@
    "TENB"
   ],
   "source": "yfinance"
- },
- {
-  "id": "dfb8ac6e-2748-3410-801a-0df2b8e6bc14",
-  "ts": "2026-08-26T13:00:00+00:00",
-  "title": "SentinelOne and Tenable Find Cyber Attackers Routinely Target Edge-Device Vendor Ecosystems Rather Than Individual Vulnerabilities",
-  "summary": "MOUNTAIN VIEW, Calif. & COLUMBIA, Md., August 26, 2026--SentinelOne and Tenable released joint research that suggests a growing disconnect between vulnerability discovery, disclosure and actual exploitation",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-tenable-cyber-attackers-routinely-130000484.html",
-  "tickers": [
-   "TENB"
-  ],
-  "source": "yfinance"
  }
 ]

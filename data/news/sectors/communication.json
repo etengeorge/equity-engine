@@ -852,33 +852,5 @@
   "source": "yfinance",
   "sector": "Communication",
   "via": "XLC"
- },
- {
-  "id": "ca7e6029-88f2-3a18-b97d-cd1c8fc2ba50",
-  "ts": "2026-08-26T13:17:45+00:00",
-  "title": "News Corporation Stock: Analyst Estimates & Ratings",
-  "summary": "Despite News Corporation's underperformance relative to the broader market over the past year, Wall Street analysts maintain a moderately optimistic outlook about the stock\u2019s prospects.",
-  "publisher": "Barchart",
-  "url": "https://www.barchart.com/story/news/4103252/news-corporation-stock-analyst-estimates-ratings",
-  "tickers": [
-   "XLC"
-  ],
-  "source": "yfinance",
-  "sector": "Communication",
-  "via": "XLC"
- },
- {
-  "id": "896e090a-c5a3-3248-801c-36918f6ba9f3",
-  "ts": "2026-08-26T13:05:00+00:00",
-  "title": "Stock Market News for Aug 26, 2026",
-  "summary": "U.S. stocks ended higher on Tuesday as tech stocks rebounded following a sell-off earlier in the session, while a drop in bond yields brought some relief to investors.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-aug-26-130500595.html",
-  "tickers": [
-   "XLC"
-  ],
-  "source": "yfinance",
-  "sector": "Communication",
-  "via": "XLC"
  }
 ]

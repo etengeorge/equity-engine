@@ -454,17 +454,5 @@
    "UEC"
   ],
   "source": "yfinance"
- },
- {
-  "id": "66f0c75e-bd34-3793-afd1-28188b363f51",
-  "ts": "2026-08-26T13:06:00+00:00",
-  "title": "NuScale Power Deploys AI to Accelerate Next-Generation Nuclear SMRs",
-  "summary": "SMR is pairing nuclear expertise with purpose-built AI to speed information retrieval and support advanced reactor deployment.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/technology/ai/articles/nuscale-power-deploys-ai-accelerate-130600353.html",
-  "tickers": [
-   "UEC"
-  ],
-  "source": "yfinance"
  }
 ]

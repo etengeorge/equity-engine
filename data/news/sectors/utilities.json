@@ -1,5 +1,19 @@
 [
  {
+  "id": "d303c95a-1d08-3772-aa53-e1edd292b2e6",
+  "ts": "2026-12-25T12:10:13+00:00",
+  "title": "Why NextEra Energy Could Make Sense To Own Through 3 ETFs",
+  "summary": "If you buy NextEra Energy directly, you carry its company specific issues on your own. Simply Wall St points out that its debt is not well covered by operating cash flow, and that its dividend is not well covered by free cash flows. Owning a fund that holds NextEra Energy alongside many other businesses can dilute how much those pressures, and its upside, move your portfolio at any one time. Fresh news makes that balance worth thinking about again. Ares has agreed to buy XPLR Infrastructure...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/energy/articles/why-nextera-energy-could-sense-121013550.html",
+  "tickers": [
+   "XLU"
+  ],
+  "source": "yfinance",
+  "sector": "Utilities",
+  "via": "XLU"
+ },
+ {
   "id": "084d7c0b-1128-30af-b69a-6241bf2d7b6b",
   "ts": "2026-12-23T13:59:35+00:00",
   "title": "Evergy Stock: Is EVRG Outperforming the Utility Sector?",
@@ -1252,20 +1266,6 @@
   "summary": "NextEra Energy has outpaced the utilities sector, yet analysts remain moderately optimistic about the stock\u2019s outlook.",
   "publisher": "Barchart",
   "url": "https://www.barchart.com/story/news/4355805/nextera-energy-stock-is-nee-outperforming-the-utilities-sector",
-  "tickers": [
-   "XLU"
-  ],
-  "source": "yfinance",
-  "sector": "Utilities",
-  "via": "XLU"
- },
- {
-  "id": "415a9014-9964-3e6a-a2a5-8aaf98c04155",
-  "ts": "2026-08-26T12:11:00+00:00",
-  "title": "Utility Stocks Hit Record Lows vs. S&P 500: Why It\u2019s Time to Buy",
-  "summary": "Utility stocks have been hit by rising Treasury yields and data-center backlash, but valuations are low and earnings growth remains strong.",
-  "publisher": "Barrons.com",
-  "url": "https://www.barrons.com/articles/utility-stocks-record-low-sp500-buying-opportunity-8237dd33?siteid=yhoof2&yptr=yahoo",
   "tickers": [
    "XLU"
   ],
