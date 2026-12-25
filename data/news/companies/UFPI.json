@@ -142,17 +142,5 @@
    "UFPI"
   ],
   "source": "yfinance"
- },
- {
-  "id": "5b959152-b699-3c70-93de-fc8247fa5818",
-  "ts": "2026-08-26T09:15:13+00:00",
-  "title": "3 Industrials Stocks with Questionable Fundamentals",
-  "summary": "Even if they go mostly unnoticed, industrial businesses are the backbone of our country. But they are at the whim of volatile macroeconomic factors that influence capital spending (like interest rates), and the market seems convinced that demand will slow. Due to this bearish outlook, the industry has tumbled by 2.5% over the past six months. This performance is a far cry from the S&P 500\u2019s 10.8% ascent.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/3-industrials-stocks-questionable-fundamentals-091513608.html",
-  "tickers": [
-   "UFPI"
-  ],
-  "source": "yfinance"
  }
 ]

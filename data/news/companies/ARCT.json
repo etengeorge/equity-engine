@@ -1,5 +1,41 @@
 [
  {
+  "id": "ab0956a7-a0a1-3499-a3c8-a7ac70eb8a51",
+  "ts": "2026-12-15T19:15:00+00:00",
+  "title": "Cathie Wood Sold $5.26M in Nvidia Stock. Here\u2019s What She Bought on the Same Day",
+  "summary": "On Monday, Cathie Wood\u2019s ARK Invest sold 42,518 shares of Nvidia (NVDA) through its flagship ARK Innovation ETF (ARKK), worth about $5.26 million based on Monday\u2019s closing price of $123.62. Instead, ARK made notable purchases in biotech on the same day, buying shares of CRISPR Therapeutics (CRSP) and Arcturus Therapeutics (ARCT). The latest sale extends ARK\u2019s December selling streak in Nvidia, following earlier disposals of 15,338 shares on December 9, 37,209 shares on December 8, and 10,605 sha",
+  "publisher": "TipRanks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sold-5-26m-191500417.html",
+  "tickers": [
+   "ARCT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "91d407c2-3e29-384c-b18c-4293b71f3544",
+  "ts": "2026-12-15T03:25:04+00:00",
+  "title": "Cathie Wood\u2019s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
+  "summary": "ARK Investment Management sold 42,518 Nvidia shares worth $5.3 million, while buying 333,808 shares in Crispr Therapeutics AG worth $13.2 million on Monday.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4",
+  "tickers": [
+   "ARCT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "e4e9a70e-b283-369d-8814-8ae2b2b21e3d",
+  "ts": "2026-11-25T14:15:00+00:00",
+  "title": "Arcturus Therapeutics to Present at Citi\u2019s 2026 Global Healthcare Conference",
+  "summary": "SAN DIEGO, November 25, 2026--Arcturus Therapeutics Holdings Inc. (the \"Company,\" \"Arcturus,\" Nasdaq: ARCT), a messenger RNA medicines company focused on the development of liver and respiratory therapeutics, today announced that the Company will present at the following investor conference in Miami, Florida:",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/healthcare/articles/arcturus-therapeutics-present-citi-2026-141500389.html",
+  "tickers": [
+   "ARCT"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "a9e8e5ad-c4d0-349c-9ffa-0c5cf36245a1",
   "ts": "2026-11-16T13:30:00+00:00",
   "title": "Arcturus Therapeutics Announces $50 Million Investment by Meiji Seika Pharma as Part of Expanded Collaboration",
@@ -174,30 +210,6 @@
   "summary": "Is it a good or bad thing when a stock experiences a golden cross technical event?",
   "publisher": "Zacks",
   "url": "https://finance.yahoo.com/markets/stocks/articles/arcturus-therapeutics-arct-just-flashed-135501775.html",
-  "tickers": [
-   "ARCT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "78bd6fae-6bd9-3d30-b1da-aa7ddc0c9632",
-  "ts": "2026-08-21T18:54:00+00:00",
-  "title": "Can mRNA Cure Cancer? Inside the Pipeline Risks for Biotech\u2019s Biggest Players",
-  "summary": "The success of Moderna and Merck\u2019s intismeran autogene doesn\u2019t guarantee smooth sailing for other mRNA vaccine developers",
-  "publisher": "Barrons.com",
-  "url": "https://www.barrons.com/articles/moderna-cancer-vaccine-success-mrna-stocks-winners-losers-a607446d?siteid=yhoof2&yptr=yahoo",
-  "tickers": [
-   "ARCT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "4689d447-76b3-3d4e-82e4-2e031bdc25ad",
-  "ts": "2026-08-20T20:07:32+00:00",
-  "title": "Moderna And Merck's Cancer Vaccine: Are Investors Putting The Cart Before The Horse?",
-  "summary": "Moderna and Merck scored a big win for their cancer vaccine on Wednesday. But analysts say it's too early to call it a home run.",
-  "publisher": "Investor's Business Daily",
-  "url": "https://www.investors.com/news/technology/moderna-merck-cancer-vaccine/?src=A00220&yptr=yahoo",
   "tickers": [
    "ARCT"
   ],

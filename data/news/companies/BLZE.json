@@ -1,5 +1,17 @@
 [
  {
+  "id": "1e338322-f521-3064-943b-35eb4a1fc0ab",
+  "ts": "2026-12-21T21:00:00+00:00",
+  "title": "Backblaze Named a Major Player in the IDC MarketScape for North America Public Cloud Object Storage",
+  "summary": "SAN FRANCISCO, December 21, 2026--Backblaze, Inc. (Nasdaq: BLZE), the capacity tier for AI, today announced it has been named a Major Player in the IDC MarketScape: North America Public Cloud Object Storage 2026\u20132027 Vendor Assessment (doc # US51811024, November 2026). The assessment evaluated public cloud object storage providers on durability and resilience architecture, performance, security and access control, life-cycle and tiering, data services, and the commercial structures through which",
+  "publisher": "Business Wire",
+  "url": "https://finance.yahoo.com/technology/articles/backblaze-named-major-player-idc-210000075.html",
+  "tickers": [
+   "BLZE"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "96df69bf-870d-334e-9c6f-f773a282f87a",
   "ts": "2026-12-15T21:02:27+00:00",
   "title": "Innodata stands out in small-cap software screen despite sector pressure",
@@ -282,42 +294,6 @@
   "summary": "SAN FRANCISCO & CAMPBELL, Calif., September 09, 2026--Backblaze, Inc. (Nasdaq: BLZE), the high-performance capacity storage layer for AI, and WEKA, the AI data and memory infrastructure company, today announced a collaboration designed to simplify how AI teams manage data across the AI lifecycle. As AI teams generate enormous volumes of data across ingestion, training, checkpointing, inference, and downstream workflows, the solution gives customers a validated way to keep performance-sensitive w",
   "publisher": "Business Wire",
   "url": "https://finance.yahoo.com/technology/ai/articles/backblaze-weka-simplify-data-management-130000594.html",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "df6b4d29-310d-3dd3-a405-693c3d1cb4f1",
-  "ts": "2026-08-20T04:43:26+00:00",
-  "title": "AppLovin vs. CoreWeave: What Recent Revenue Trends Tell Investors",
-  "summary": "CoreWeave has pulled ahead in absolute revenue, but AppLovin's profitability tells a starkly different story.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/coverage/charts/2026/08/20/applovin-vs-coreweave-what-recent-revenue-trends-tell-investors/",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b12b4887-3764-3df9-b701-692d81823851",
-  "ts": "2026-08-20T02:17:00+00:00",
-  "title": "Backblaze Announces Pricing of Upsized $175 Million Convertible Senior Notes Offering",
-  "summary": "SAN FRANCISCO, August 20, 2026--Backblaze, Inc. (Nasdaq: BLZE), the storage platform powering AI and data-intensive workloads, today announced the pricing of $175 million aggregate principal amount of 0.00% Convertible Senior Notes due 2031 (the \"Notes\") in a private offering (the \"Offering\") to qualified institutional buyers pursuant to Rule 144A under the Securities Act of 1933, as amended (the \"Securities Act\"). The size of the offering was increased from the previously announced offering of",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/backblaze-announces-pricing-upsized-175-021700817.html",
-  "tickers": [
-   "BLZE"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "5d388b2a-4348-32e4-a05f-f8057b8f6cf6",
-  "ts": "2026-08-19T19:46:39+00:00",
-  "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-  "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
-  "publisher": "MT Newswires",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-194639070.html",
   "tickers": [
    "BLZE"
   ],

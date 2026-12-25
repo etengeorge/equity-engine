@@ -1,5 +1,29 @@
 [
  {
+  "id": "2535a18d-aece-3431-935f-5949e940e94f",
+  "ts": "2026-12-23T14:42:06+00:00",
+  "title": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls",
+  "summary": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls",
+  "publisher": "The Fly",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-upgraded-ultragenyx-downgraded-wall-133157671.html",
+  "tickers": [
+   "BLND"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "600ce01c-f4f9-3216-a2ed-dd8dc2c60994",
+  "ts": "2026-12-22T12:10:18+00:00",
+  "title": "Blend Labs (BLND) Stock Fair Value Moves Lower After Mixed Analyst Target Changes",
+  "summary": "The fair value estimate for Blend Labs has shifted from about US$2.19 to about US$1.86, which points to a more cautious stance on where some models now place the stock. This adjustment lines up with recent analyst commentary that mixes ongoing interest in Blend Labs as a vertical software and AI opportunity with concerns about mortgage exposure, mixed Q3 results, and softer Q4 guidance. As you read on, you will see how these changing targets and opinions fit together and how to follow the...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/blend-labs-blnd-stock-fair-121018100.html",
+  "tickers": [
+   "BLND"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "9f680dc3-ba49-3818-ac5c-a8c074f8c4b9",
   "ts": "2026-12-09T21:05:00+00:00",
   "title": "Blend Receives Continued Listing Standard Notice from NYSE",
@@ -138,18 +162,6 @@
   "summary": "SAN FRANCISCO, August 27, 2026--Blend Labs, Inc. (NYSE: BLND), a leading digital origination platform for banks, credit unions, and mortgage lenders, today announced the winners of its Best in Banking Awards, presented onstage at Forum 2026, Blend\u2019s annual customer conference.",
   "publisher": "Business Wire",
   "url": "https://finance.yahoo.com/small-business/articles/blend-honors-seven-customers-best-200000530.html",
-  "tickers": [
-   "BLND"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "cf735401-591f-3ef2-8e41-bc60419b4405",
-  "ts": "2026-08-20T12:00:00+00:00",
-  "title": "Early Production Results for Blend\u2019s Autopilot Show What Agentic AI Means For Lending",
-  "summary": "SAN FRANCISCO, August 20, 2026--Blend (NYSE: BLND) today shared early production results for Autopilot, its agentic system for lending, showing a marked increase in pull-through rates and a reduction in loan-cycle times. Since March 2026, Autopilot's pre-underwriting agent has processed more than 50,000 live production loans across lenders on Blend's Home Lending platform.",
-  "publisher": "Business Wire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/early-production-results-blend-autopilot-120000005.html",
   "tickers": [
    "BLND"
   ],

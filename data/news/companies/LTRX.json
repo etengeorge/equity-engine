@@ -346,17 +346,5 @@
    "LTRX"
   ],
   "source": "yfinance"
- },
- {
-  "id": "d5e1f12a-92a0-35e5-a9c7-fe64c7df72ca",
-  "ts": "2026-08-26T07:48:56+00:00",
-  "title": "Nvidia Earnings Give Investors a Barometer for State of AI Trade",
-  "summary": "Wall Street is eagerly anticipating Nvidia Corp.'s earnings on Wednesday afternoon, not so much for what the numbers will say about the chip giant, but for what they mean to artificial intelligence investors and the market itself.",
-  "publisher": "Bloomberg",
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-earnings-give-investors-a-barometer-for-state-of-ai-trade-074856874.html",
-  "tickers": [
-   "LTRX"
-  ],
-  "source": "yfinance"
  }
 ]

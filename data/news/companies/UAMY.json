@@ -1,5 +1,89 @@
 [
  {
+  "id": "f4033198-cd0a-3dbb-b9c0-1d132d2f1d69",
+  "ts": "2026-12-24T14:10:49+00:00",
+  "title": "\u2018A Truce Only Buys Time,\u2019 Says Critical Metals CEO Tony Sage. CRML Just Retreated 7% and MP Fell 5% After Washington Extended Its Trade Pause With Beijing",
+  "summary": "Washington just bought six more months of calm with Beijing, yet one rare-earth CEO says the real fight hasn't ended. With a going-concern warning looming and a presidential veto deadline days away, what does Tony Sage see that the market doesn't?",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/24/a-truce-only-buys-time-says-critical-metals-ceo-tony-sage-crml-just-retreated-7-and-mp-fell-5-after-washington-extended-its-trade-pause-with-beijing/",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "93d7fe80-9d8e-30b1-b45e-b8652507b410",
+  "ts": "2026-12-24T11:08:04+00:00",
+  "title": "United States Antimony's Q3: 3 Things to Know",
+  "summary": "United States Antimony expects Radersburg mill upgrades to yield military-spec material and says it has no North American competition.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/earnings/takeaways/2026/12/24/united-states-antimony-3-key-takeaways-for-long-term-investors/",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "d5689a76-d625-377b-98aa-9b6015cd4107",
+  "ts": "2026-12-24T02:25:58+00:00",
+  "title": "Why United States Antimony Stock Wilted on Wedensday",
+  "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
+  "publisher": "Motley Fool",
+  "url": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "21556987-f2e5-3cfa-bcbc-5e077816eb82",
+  "ts": "2026-12-24T02:20:54+00:00",
+  "title": "MP, USAR, CRML, UAMY Stocks Tumble Overnight: Critical Metals CEO Says China Truce Won\u2019t Fix Supply Chains \u2013 Retail Calls It \u2018An Empty Box\u2019",
+  "summary": "The trade truce has raised concerns over rare-earth supply chains and delaying efforts to reduce Beijing\u2019s dominance.",
+  "publisher": "Stocktwits",
+  "url": "https://stocktwits.com/news-articles/markets/equity/mp-usar-crml-uamy-stocks-tumble-overnight-critical-metals-ceo-china-truce-supply-chains/cNdkgBaRa7e",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "5e5066b6-87bd-3c00-9183-6e4d3d2d76cc",
+  "ts": "2026-12-23T16:27:09+00:00",
+  "title": "United States Antimony Stock Is Up 60% in 4 Sessions. China Could Decide What Happens Next",
+  "summary": "A stock with no news, shrinking sales, and a steady cash burn just surged on a threat Beijing never spelled out. One January deadline will show whether the rally reflects real leverage or just crowded bets.",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/23/united-states-antimony-stock-is-up-60-in-4-sessions-china-could-decide-what-happens-next/",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "b3b92c5e-7ff6-32eb-a62b-77cf0d88bc7a",
+  "ts": "2026-12-22T15:04:16+00:00",
+  "title": "MP Materials Is Up 7% as Traders Bet China Could Retaliate With Rare Earths. What Will It Take to Get MP Stock Back to $50?",
+  "summary": "A 331-0 House vote on chip controls has traders eyeing Beijing's next move, and one U.S. miner sits in the crosshairs. Its rally hinges on whether China reaches for rare earths, and the road back to last year's close looks steeper than the headline pop suggests.",
+  "publisher": "24/7 Wall St.",
+  "url": "https://247wallst.com/investing/2026/12/22/mp-materials-is-up-7-as-traders-bet-china-could-retaliate-with-rare-earths-what-will-it-take-to-get-mp-stock-back-to-50/",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "ab1d79dc-d6b0-348f-a3e9-b5cb08d9830c",
+  "ts": "2026-12-16T13:00:00+00:00",
+  "title": "United States Antimony Announces Historic Milestone Event",
+  "summary": "USAC is the first Company in 49 years within the State of Alaska to mine antimony and is presently beginning trucking approximately 999 tons of antimony trisulphide ore (23% Sb). The Nolan Creek Alaska underground mine is 275 miles north of Fairbanks, Alaska.",
+  "publisher": "ACCESS Newswire",
+  "url": "https://finance.yahoo.com/markets/commodities/articles/united-states-antimony-announces-historic-130000924.html",
+  "tickers": [
+   "UAMY"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "8abddc51-7b65-3af9-90b8-b1d4feac47ca",
   "ts": "2026-12-08T17:03:32+00:00",
   "title": "MP Materials Is Down 4% Today and 14% in Three Days as Rare Earth Stocks Keep Sliding. Here\u2019s What It Means for a 65-Year-Old With $100,000 in MP Materials",
@@ -414,78 +498,6 @@
   "summary": "Gary Evans, Chairman + CEO, U.S. Antimony joins Kristen Scholer on NYSE Live to discuss Phenomenal Growth\u2019 Over Next Two Years",
   "publisher": "NYSE",
   "url": "https://finance.yahoo.com/video/u-antimony-ceo-gary-evans-175824674.html",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "1e791d3c-93cd-39ba-b39e-5a7356fb73be",
-  "ts": "2026-08-25T14:59:57+00:00",
-  "title": "Critical Metals Spikes 19%, MP Materials and United States Antimony Lag: Is the European Lithium Merger Driving the Move?",
-  "summary": "Critical Metals is surging nearly 20% while its rare earth peers sit flat or slide lower, and no company announcement explains the gap. One unverified catalyst keeps surfacing in trader circles, and it has nothing to do with the ground under Greenland.",
-  "publisher": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/08/25/critical-metals-spikes-19-mp-materials-and-united-states-antimony-lag-is-the-european-lithium-merger-driving-the-move/",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "66fc5761-81d5-3b0b-980b-8052dbf92bd1",
-  "ts": "2026-08-24T16:37:51+00:00",
-  "title": "USA Rare Earth Falls 5% Despite $1.55B Government-Backed Funding, United States Antimony Drops 9%",
-  "summary": "A $1.55 billion government-backed deal that should signal strength is somehow sending USA Rare Earth shares lower, and the sharpest selloff belongs to a company with no news at all.",
-  "publisher": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/08/24/usa-rare-earth-falls-5-despite-1-55b-government-backed-funding-united-states-antimony-drops-9/",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "74fff115-5e7e-377f-a40d-2d1d108ab447",
-  "ts": "2026-08-21T14:26:09+00:00",
-  "title": "USA Rare Earth Rises 8%, Critical Metals Jumps 10%, MP Materials Climbs 5% as the Resource Sector Catches a Bid",
-  "summary": "Critical minerals stocks are surging while the broader market barely twitches, and the forces driving the move have less to do with company news than with a shift happening deep inside the bond market and the dollar.",
-  "publisher": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/08/21/usa-rare-earth-rises-8-critical-metals-jumps-10-mp-materials-climbs-5-as-the-resource-sector-catches-a-bid/",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "39a707ff-433f-3d3a-bac1-03a66814625d",
-  "ts": "2026-08-20T11:13:21+00:00",
-  "title": "United States Antimony (UAMY) Starts Smelter Commissioning And Unveils $100 Million Repurchase Program",
-  "summary": "United States Antimony (NYSE:UAMY) has begun commissioning its newly built Thompson Falls antimony smelter, with the aim of expanding production capacity. The company also announced a US$100 million share repurchase program, indicating management confidence in its fundamentals. Both moves may influence United States Antimony's operating profile and the value of its stock for existing and potential shareholders. These developments at United States Antimony highlight how some resource...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/united-states-antimony-uamy-starts-111321213.html",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "550a8feb-7f9c-3393-883a-bdf8141c0b2c",
-  "ts": "2026-08-19T17:56:51+00:00",
-  "title": "United States Antimony Jumps 8% on $100M Buyback, USA Rare Earth Slips, MP Materials Holds Flat",
-  "summary": "A $100 million buyback authorization from United States Antimony landed just days after a badly missed quarter and a guidance cut that nearly halved the full-year outlook, raising a pointed question about whether management is signaling confidence or buying time.",
-  "publisher": "24/7 Wall St.",
-  "url": "https://247wallst.com/investing/2026/08/19/united-states-antimony-jumps-8-on-100m-buyback-usa-rare-earth-slips-mp-materials-holds-flat/",
-  "tickers": [
-   "UAMY"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "6af609bb-4cfc-317b-bd54-e5cb88396df7",
-  "ts": "2026-08-19T17:21:44+00:00",
-  "title": "Why United States Antimony Stock Is Rocketing Higher Today",
-  "summary": "Management's confidence that this mining stock will move higher isn't going unnoticed today.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/investing/2026/08/19/why-united-states-antimony-stock-is-rocketing-high/",
   "tickers": [
    "UAMY"
   ],

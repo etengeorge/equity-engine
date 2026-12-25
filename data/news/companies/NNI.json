@@ -34,29 +34,5 @@
    "NNI"
   ],
   "source": "yfinance"
- },
- {
-  "id": "6509d977-45af-3cb1-a563-d73606c33bbc",
-  "ts": "2026-08-19T20:15:00+00:00",
-  "title": "Nelnet Campus Commerce and PayPal launch Digital Wallet Payments for Higher Education Tuition",
-  "summary": "Nelnet Campus Commerce, a division of Nelnet, Inc. (NYSE: NNI), announced a new integration with PayPal, marking the first time institutions on the Nelnet Campus Commerce platform can offer PayPal and Venmo as tuition payment options to students and families.",
-  "publisher": "PR Newswire",
-  "url": "https://finance.yahoo.com/small-business/articles/nelnet-campus-commerce-paypal-launch-201500268.html",
-  "tickers": [
-   "NNI"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "c2213482-b5c4-3c0c-98cf-b7ff5d45b897",
-  "ts": "2026-08-19T19:10:09+00:00",
-  "title": "PayPal (PYPL) Brings Tuition Payments To U.S. Campuses Through New Integrations",
-  "summary": "PayPal Holdings (NasdaqGS: PYPL) and Venmo can now be used for U.S. university tuition payments through new integrations with Illumia, Nelnet, and TouchNet. The expansion brings PayPal and Venmo into higher value, recurring tuition and fee payments for students and families. The move increases PayPal\u2019s presence on college campuses and supports tuition transactions with its existing security protections. For readers watching how payment firms push further into large, recurring bill...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/paypal-pypl-brings-tuition-payments-191009087.html",
-  "tickers": [
-   "NNI"
-  ],
-  "source": "yfinance"
  }
 ]

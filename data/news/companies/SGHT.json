@@ -166,29 +166,5 @@
    "SGHT"
   ],
   "source": "yfinance"
- },
- {
-  "id": "503a7d9c-f59f-3f38-8994-adaa06331182",
-  "ts": "2026-08-19T19:50:17+00:00",
-  "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
-  "summary": "Healthcare stocks were higher late Wednesday afternoon, with the NYSE Healthcare Index rising 3.1% a",
-  "publisher": "MT Newswires",
-  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-195017114.html",
-  "tickers": [
-   "SGHT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "0eeef6d1-9b07-3834-a443-19d99e0d8d52",
-  "ts": "2026-08-19T17:26:24+00:00",
-  "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
-  "summary": "Healthcare stocks were higher Wednesday afternoon, with the NYSE Healthcare Index rising 2.2% and th",
-  "publisher": "MT Newswires",
-  "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-172624354.html",
-  "tickers": [
-   "SGHT"
-  ],
-  "source": "yfinance"
  }
 ]

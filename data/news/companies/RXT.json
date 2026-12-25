@@ -226,29 +226,5 @@
    "RXT"
   ],
   "source": "yfinance"
- },
- {
-  "id": "2b0b3643-020e-35c5-9c95-3ebecc86edcb",
-  "ts": "2026-08-25T17:09:16+00:00",
-  "title": "Broadcom (AVGO) Debuts VMware Cloud Foundation 9.1 In Managed Multitenant Cloud",
-  "summary": "Rackspace Technology has launched Rackspace Cloud, a fully managed multitenant platform built on Broadcom (NasdaqGS:AVGO) VMware Cloud Foundation 9.1. The platform targets regulated industries that need modern cloud features such as Kubernetes and AI workloads while keeping governance and compliance controls. This is among the first commercial uses of VMware Cloud Foundation 9.1 in a fully managed multitenant setup, highlighting early commercial traction after Broadcom's VMware...",
-  "publisher": "Simply Wall St.",
-  "url": "https://finance.yahoo.com/technology/articles/broadcom-avgo-debuts-vmware-cloud-170916891.html",
-  "tickers": [
-   "RXT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "d5099680-8dc5-3911-8a5f-62b0f3c7e7c1",
-  "ts": "2026-08-25T12:15:00+00:00",
-  "title": "Rackspace Technology Launches Rackspace Cloud, Among the First Fully Managed Multitenant Cloud Platforms Built on VMware Cloud Foundation\u00a09.1",
-  "summary": "New platform gives enterprises elastic VMware capacity ready for virtual machines, Kubernetes, and production AI workloads, with the governance and control regulated industries requireSAN ANTONIO, Aug. 25, 2026 (GLOBE NEWSWIRE) -- Rackspace Technology\u00ae (NASDAQ: RXT), a global enterprise AI infrastructure and solutions provider, today announced the launch of Rackspace Cloud, a fully managed, multitenant cloud platform powered by Broadcom's VMware Cloud Foundation 9.1 (VCF 9.1), initially availabl",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/technology/articles/rackspace-technology-launches-rackspace-cloud-121500785.html",
-  "tickers": [
-   "RXT"
-  ],
-  "source": "yfinance"
  }
 ]

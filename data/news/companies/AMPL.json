@@ -70,41 +70,5 @@
    "AMPL"
   ],
   "source": "yfinance"
- },
- {
-  "id": "ef0dac00-6ead-3ac0-b32e-68291a3a1a36",
-  "ts": "2026-08-25T01:17:00+00:00",
-  "title": "Bank of America raises price targets on 10 software stocks",
-  "summary": "The software stock selloff may have just reached a turning point.",
-  "publisher": "TheStreet",
-  "url": "https://www.thestreet.com/investing/bank-of-america-raises-price-targets-10-software-stocks",
-  "tickers": [
-   "AMPL"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "4ed220b3-59a3-3566-bccd-6f19e8fb1301",
-  "ts": "2026-08-21T15:47:47+00:00",
-  "title": "2 Software Stocks Worth Your Attention and 1 That Underwhelm",
-  "summary": "Software is eating the world, and virtually no business is left untouched by it. The undeniable tailwinds fueling the industry have also led to strong returns for SaaS stocks lately as they\u2019ve gained 51.5% over the past six months, outpacing the S&P 500\u2019s 12.7% rise.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/2-software-stocks-worth-attention-154747633.html",
-  "tickers": [
-   "AMPL"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "f42be18b-a628-30c6-a1e9-c37a233e8a1d",
-  "ts": "2026-08-19T19:30:00+00:00",
-  "title": "Amplitude Therapeutics and Lilly Enter Strategic Collaboration to Develop Trans-Amplifying RNA Vaccines for Infectious Diseases",
-  "summary": "Amplitude Therapeutics, a biotechnology company developing trans-amplifying RNA (taRNA) medicines and vaccines, today announced a strategic research collaboration and licensing agreement with Eli Lilly and Company (\"Lilly\") to discover and develop taRNA vaccine candidates for infectious diseases. The collaboration will initially focus on undisclosed infectious disease vaccine programs with high unmet need, with Lilly retaining the option to add up to two additional infectious disease targets.",
-  "publisher": "PR Newswire",
-  "url": "https://finance.yahoo.com/healthcare/articles/amplitude-therapeutics-lilly-enter-strategic-193000813.html",
-  "tickers": [
-   "AMPL"
-  ],
-  "source": "yfinance"
  }
 ]

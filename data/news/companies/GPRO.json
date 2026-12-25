@@ -1,5 +1,41 @@
 [
  {
+  "id": "19473963-839a-3eb0-b93d-6b98715083f1",
+  "ts": "2026-12-24T15:30:18+00:00",
+  "title": "BC-Most Active Stocks",
+  "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Fibrobiologics Inc.",
+  "publisher": "Associated Press",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html",
+  "tickers": [
+   "GPRO"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "7e965287-96d9-3f61-a7a7-f89e566f8319",
+  "ts": "2026-12-24T01:58:43+00:00",
+  "title": "Bay Area-based camera company sees huge stock surges after influencer buys major stake",
+  "summary": "Investors piled in, sending GoPro shares soaring 56.1% to 73 cents.",
+  "publisher": "NY Post",
+  "url": "https://nypost.com/2026/12/23/business/youtuber-buys-1-stake-in-struggling-gopro-sends-shares-soaring/",
+  "tickers": [
+   "GPRO"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "551adb01-cd28-3562-9180-08b574b51b33",
+  "ts": "2026-12-23T15:30:18+00:00",
+  "title": "BC-Most Active Stocks",
+  "summary": "NEW YORK (AP) \u2014 prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change Alpha Modus Holdings Inc.",
+  "publisher": "Associated Press",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018579.html",
+  "tickers": [
+   "GPRO"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "420e6f3b-e778-38f3-83db-481e4e8b71ad",
   "ts": "2026-11-16T21:40:25+00:00",
   "title": "GoPro: Q3 Earnings Snapshot",
@@ -462,42 +498,6 @@
   "summary": "Today, GoPro, Inc. (NASDAQ: GPRO) announced that a third camera in the MISSION 1 Series, MISSION 1 PRO ILS, is available for pre-order at GoPro.com. The camera will be available at retailers in September. Arriving the same day is the new MISSION Monitor app, a free professional video monitoring solution for iPhone and iPad.",
   "publisher": "PR Newswire",
   "url": "https://finance.yahoo.com/technology/articles/gopro-launches-mission-1-pro-130000488.html",
-  "tickers": [
-   "GPRO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "a94bb00b-776e-338e-9dd1-f50e00bbcfab",
-  "ts": "2026-08-25T12:50:00+00:00",
-  "title": "Palantir highlighted as Zacks Bull and GoPro Bear of the Day",
-  "summary": "Palantir highlighted as Zacks Bull and GoPro Bear of the Day",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-highlighted-zacks-bull-gopro-125000763.html",
-  "tickers": [
-   "GPRO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "c50a8744-b498-325b-b2fb-1bbc2739eeca",
-  "ts": "2026-08-25T08:30:00+00:00",
-  "title": "Bear of the Day: GoPro (GPRO)",
-  "summary": "GoPro, the pioneering action camera brand, continues to struggle as the core business slows and the stock craters.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/bear-day-gopro-gpro-083000098.html",
-  "tickers": [
-   "GPRO"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "8dd00086-0d1e-3e0d-a153-4c79007c4424",
-  "ts": "2026-08-24T13:15:03+00:00",
-  "title": "Why GoPro (GPRO) International Revenue Trends Deserve Your Attention",
-  "summary": "Examine GoPro's (GPRO) international revenue patterns and their implications on Wall Street's forecasts and the prospective trajectory of the stock.",
-  "publisher": "Zacks",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/why-gopro-gpro-international-revenue-131503220.html",
   "tickers": [
    "GPRO"
   ],

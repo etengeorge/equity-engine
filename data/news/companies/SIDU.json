@@ -1,5 +1,41 @@
 [
  {
+  "id": "06d7c372-16a6-3996-8b64-2060b04ca66c",
+  "ts": "2026-12-24T14:13:00+00:00",
+  "title": "Momentus Stock Down Nearly 76% in a Year: Should You Buy the Dip?",
+  "summary": "MNTS faces widening operating losses, shareholder dilution and booking uncertainties, but upcoming missions and technological advances offer some support.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/momentus-stock-down-nearly-76-141300348.html",
+  "tickers": [
+   "SIDU"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "25f70195-a402-39f6-abbb-844322f94376",
+  "ts": "2026-12-18T13:31:00+00:00",
+  "title": "Sidus Space's LizzieSat-4 Completes Testing, Joins LizzieSat-5 Awaiting Launch on SpaceX Bandwagon-6",
+  "summary": "Sidus Space, Inc. (NASDAQ: SIDU) (\"Sidus\" or the \"Company\"), a vertically integrated space and defense technology company, today announced that LizzieSat-4 has successfully completed environmental testing and is awaiting launch alongside LizzieSat-5 on the SpaceX Bandwagon-6 rideshare mission, targeted for no earlier than April 2027. Launch timing will depend on final spacecraft integration and launch vehicle and rideshare mission readiness.",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/technology/articles/sidus-spaces-lizziesat-4-completes-133100918.html",
+  "tickers": [
+   "SIDU"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "f418d5e9-6427-3739-84c3-29381f78ddbf",
+  "ts": "2026-12-16T13:31:00+00:00",
+  "title": "\"How is the GNC doing?\" Sidus Space's LizzieSat-3 Now Answers Operator Questions from Orbit",
+  "summary": "Sidus Space, Inc. (NASDAQ: SIDU) (\"Sidus\" or the \"Company\"), a vertically integrated space and defense technology company, today announced that LizzieSat-3 (LS3) now answers operator questions in orbit, following the deployment of a natural-language reasoning layer for SpacePilot, the autonomous guidance, navigation, and control (GNC) software developed by CUS-GNC, Inc. and licensed by Sidus. Operators send free-text queries over the spacecraft's standard command uplink, and LS3 forms its answer",
+  "publisher": "PR Newswire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/gnc-doing-sidus-spaces-lizziesat-133100047.html",
+  "tickers": [
+   "SIDU"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "c1002761-160b-3c4c-9ef9-9ef648a0c71a",
   "ts": "2026-11-30T13:30:00+00:00",
   "title": "Sidus Space Receives Nasdaq Notice Regarding Late Filing of Form 10-Q",

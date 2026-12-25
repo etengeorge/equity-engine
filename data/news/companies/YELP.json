@@ -310,53 +310,5 @@
    "YELP"
   ],
   "source": "yfinance"
- },
- {
-  "id": "10cef14b-c9ac-372c-871f-4679bc176777",
-  "ts": "2026-08-25T20:22:44+00:00",
-  "title": "Reddit (RDDT) Stock Is Up, What You Need To Know",
-  "summary": "Shares of online community and discussion platform Reddit (NYSE:RDDT) jumped 4.9% in the afternoon session after The Information reported that Meta Platforms is preparing to launch a consumer AI agent named Hatch that is trained to access and browse the social discussion platform.",
-  "publisher": "StockStory",
-  "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-stock-know-202244215.html",
-  "tickers": [
-   "YELP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "b097233b-8156-3ec7-9381-7e6590445fde",
-  "ts": "2026-08-25T19:58:38+00:00",
-  "title": "Meta's Next AI Bet Could Arrive Sooner Than Expected",
-  "summary": "A consumer AI agent may launch within weeks.",
-  "publisher": "GuruFocus.com",
-  "url": "https://finance.yahoo.com/technology/ai/articles/metas-next-ai-bet-could-195838334.html",
-  "tickers": [
-   "YELP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "2bfac0e1-5b60-3176-b787-f8ddefc4600b",
-  "ts": "2026-08-25T11:33:50+00:00",
-  "title": "Meta\u2019s Hatch Agent Platform and Watermelon Model Signal a Consumer AI Monetization Push",
-  "summary": "Meta is aggressively testing the boundaries of its messaging ecosystem, moving beyond simple chat interfaces to integrate third-party agentic AI directly into WhatsApp. This shift, currently in limited trials, serves as a precursor to a more ambitious, internal project codenamed \u201cHatch.\u201d If realized, Hatch would transform Meta from a social media giant into a primary [\u2026]",
-  "publisher": "Forkast News",
-  "url": "https://finance.yahoo.com/technology/ai/articles/meta-hatch-agent-platform-watermelon-113350203.html",
-  "tickers": [
-   "YELP"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "a214ab66-12f3-3893-bc26-a74b20927b8d",
-  "ts": "2026-08-25T00:20:01+00:00",
-  "title": "Yelp's CEO Sells More Than 20,000 Shares Amid a 24% Decline in Stock Price",
-  "summary": "The online platform connecting consumers with local businesses reported a notable insider sale after a 24% drop in share price over the trailing 12 months.",
-  "publisher": "Motley Fool",
-  "url": "https://www.fool.com/coverage/filings/2026/08/24/yelp-s-ceo-sells-more-than-20-000-shares-amid-a-24-decline-in-stock-price/",
-  "tickers": [
-   "YELP"
-  ],
-  "source": "yfinance"
  }
 ]

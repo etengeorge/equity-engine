@@ -1,5 +1,65 @@
 [
  {
+  "id": "c7d32fad-146c-3bb7-8320-a66ff1fa0df7",
+  "ts": "2026-12-23T16:19:17+00:00",
+  "title": "Duos Technologies stock jumps on $127M Axe Compute deal",
+  "summary": "Investing.com -- Duos Technologies Group Inc (NASDAQ:DUOT) stock rose 16% on Wednesday after the company announced a five-year service agreement with Axe Compute Inc (NASDAQ:AGPU) valued at approximately $127 million.",
+  "publisher": "Investing.com",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/duos-technologies-stock-jumps-127m-161917591.html",
+  "tickers": [
+   "DUOT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "142431fd-3385-3581-9686-ab8bfbfe667b",
+  "ts": "2026-12-23T12:30:00+00:00",
+  "title": "Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power",
+  "summary": "Axe Compute to Pay Duos $65 Million Within 10 Business Days of Signing Project Funded by Customer with No New Equity or Debt Required Replaces Terms of the 10 MW Columbus Expansion Announced July 16, 2026 JACKSONVILLE, Fla., Dec. 23, 2026 (GLOBE NEWSWIRE) -- Duos Technologies Group, Inc. (\u201cDuos\u201d or the \u201cCompany\u201d) (Nasdaq: DUOT), a provider of modular compute center colocation and infrastructure solutions, today announced that its subsidiary, Duos Edge AI, Inc., has signed a five-year service ord",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/technology/ai/articles/duos-technologies-signs-five-127-123000123.html",
+  "tickers": [
+   "DUOT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "8e08617b-a309-35cc-8349-2a21d538352d",
+  "ts": "2026-12-22T12:30:00+00:00",
+  "title": "Duos Technologies Closed $50 Million Non-Dilutive Bridge Financing to Accelerate 20 MW Data Center Campus",
+  "summary": "Bridge Financing Supports Continued Site Development for Previously Announced 10-Year, 20 MW Colocation Agreement Company in Advanced Discussions on a Larger, Long-Term Project Financing Facility JACKSONVILLE, Fla., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Duos Technologies Group, Inc. (\u201cDuos\u201d or the \u201cCompany\u201d) (Nasdaq: DUOT), a provider of adaptive, modular architecture compute center colocation and infrastructure solutions, today announced that it has closed a $50 million senior secured promissory br",
+  "publisher": "GlobeNewswire",
+  "url": "https://finance.yahoo.com/technology/articles/duos-technologies-closed-50-million-123000205.html",
+  "tickers": [
+   "DUOT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "f8f57a5a-bd33-37a2-9364-270dc7b27a3c",
+  "ts": "2026-12-21T09:15:00+00:00",
+  "title": "New Strong Sell Stocks for December 21st",
+  "summary": "ABR, XRAY and DUOT have been added to the Zacks Rank #5 (Strong Sell) List on December 21, 2026.",
+  "publisher": "Zacks",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/strong-sell-stocks-december-21st-091500180.html",
+  "tickers": [
+   "DUOT"
+  ],
+  "source": "yfinance"
+ },
+ {
+  "id": "7b703a1e-7657-3cdf-b3b8-eb567b847681",
+  "ts": "2026-12-20T00:11:02+00:00",
+  "title": "Duos Technologies Group (DUOT) Stock Fair Value Moves Lower After Mixed Data Center Views",
+  "summary": "The updated fair value estimate for Duos Technologies Group moved from US$14.83 to US$12.63, a reduction of roughly 15% in the latest model. Analysts link this change to a mix of enthusiasm around Duos Technologies Group\u2019s data center leasing approach and caution related to execution timing, sector wide pressure on AI focused data center stocks, and higher expectations tied to larger, long term contracts. As you read on, you will see how these shifting assumptions and new contract updates...",
+  "publisher": "Simply Wall St.",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/duos-technologies-group-duot-stock-001102377.html",
+  "tickers": [
+   "DUOT"
+  ],
+  "source": "yfinance"
+ },
+ {
   "id": "3cc99855-0b81-369d-b83e-2f46617bd12c",
   "ts": "2026-11-24T13:30:00+00:00",
   "title": "Duos Technologies Group to Ring the Nasdaq Stock Market Opening Bell Friday, November 27, 2026",
@@ -258,18 +318,6 @@
   "summary": "Duos Technologies Group, Inc. (\u201cDuos\u201d or the \u201cCompany\u201d) (Nasdaq: DUOT), a leading provider of adaptive, modular, and scalable Edge Data Center (\u201cEDC\u201d) solutions, announced the appointment of Christopher \u201cChris\u201d DeAlmeida as Chief Financial Officer (\u201cCFO\u201d), effective Monday, August 24, 2026. Mr. DeAlmeida succeeds retiring CFO Adrian Goldfarb. As CFO, Mr. DeAlmeida will oversee capital allocation, financial planning, and investment strategy as Duos continues the rapid rollout of its Edge AI platform to meet strong customer demand.",
   "publisher": "Stocktwits",
   "url": "https://stocktwits.com/news-articles/business/others/duos-technologies-group-appoints-christopher-de-almeida-as-chief-financial-officer/cZYN6w0RJYM",
-  "tickers": [
-   "DUOT"
-  ],
-  "source": "yfinance"
- },
- {
-  "id": "74eb183c-27d8-348c-afb4-83f3bc7795e4",
-  "ts": "2026-08-20T12:30:00+00:00",
-  "title": "Duos Technologies Group Appoints Dipan Patel as Chief Operating Officer",
-  "summary": "Leadership Appointment Strengthens Operations as Duos Scales Its Modular Edge Data Center, Colocation & Infrastructure Solutions BusinessJACKSONVILLE, Fla., Aug. 20, 2026 (GLOBE NEWSWIRE) -- Duos Technologies Group, Inc. (\u201cDuos\u201d or the \u201cCompany\u201d) (Nasdaq: DUOT), a leading provider of adaptive, modular, and scalable Edge Data Center (\u201cEDC\u201d) solutions, announced the appointment of Dipan Patel as Chief Operating Officer (\u201cCOO\u201d), reporting to CEO Doug Recker, effective immediately. Mr. Patel joins t",
-  "publisher": "GlobeNewswire",
-  "url": "https://finance.yahoo.com/technology/ai/articles/duos-technologies-group-appoints-dipan-123000780.html",
   "tickers": [
    "DUOT"
   ],
