@@ -1,0 +1,190 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>RSI — Equity Engine research</title><style>
+:root{
+  --bg:#fbfbfa; --panel:#fff; --panel-2:#f7f6f4; --ink:#1a1a19; --dim:#6b6b66;
+  --faint:#93938c; --line:#e7e6e2; --line-2:#d8d7d2;
+  --pos:#0d7a4d; --pos-bg:#e6f4ec; --neg:#b3261e; --neg-bg:#fbeae9;
+  --warn:#8a6100; --warn-bg:#fbf1de; --accent:#2f5fd0; --accent-bg:#eaf0fd;
+  --chip:#f1f0ed;
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#131312; --panel:#1b1b19; --panel-2:#212120; --ink:#eeeeec; --dim:#a0a099;
+  --faint:#77776f; --line:#2c2c29; --line-2:#3a3a36;
+  --pos:#54c891; --pos-bg:#12301f; --neg:#f2867c; --neg-bg:#331817;
+  --warn:#dcaa4b; --warn-bg:#2f2612; --accent:#84a9f9; --accent-bg:#161f33;
+  --chip:#252523;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* --- nav ------------------------------------------------------------------ */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.topbar .inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;
+gap:22px;height:52px}
+.brand{font-weight:680;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--faint);font-weight:400}
+.tabs{display:flex;gap:2px;margin-left:auto}
+.tabs a{padding:6px 13px;border-radius:7px;font-size:13.5px;color:var(--dim);font-weight:500}
+.tabs a:hover{background:var(--chip);text-decoration:none;color:var(--ink)}
+.tabs a.on{background:var(--ink);color:var(--bg)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+h1{font-size:26px;margin:0 0 5px;letter-spacing:-.025em;font-weight:660}
+h2{font-size:15px;margin:42px 0 4px;letter-spacing:.01em;font-weight:640;
+text-transform:uppercase;color:var(--dim)}
+h2 .n{color:var(--faint);font-weight:400;text-transform:none;letter-spacing:0}
+.sub{color:var(--dim);font-size:13px;margin:0 0 12px;max-width:76ch}
+.crumb{font-size:12.5px;color:var(--faint);margin:0 0 10px}
+.crumb a{color:var(--dim)}
+
+.banner{background:var(--accent-bg);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);
+padding:11px 14px;border-radius:9px;margin:16px 0 6px;font-size:13.5px}
+
+/* --- hero stats ----------------------------------------------------------- */
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:20px 0 8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat .k{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.stat .v{font-size:38px;font-weight:660;letter-spacing:-.03em;margin:4px 0 0;
+font-variant-numeric:tabular-nums;line-height:1.1}
+.stat .s{color:var(--faint);font-size:12.5px;margin-top:4px}
+
+/* --- badges --------------------------------------------------------------- */
+.badge{display:inline-block;border-radius:20px;padding:2px 10px;font-size:11.5px;
+font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.b-cheap{background:var(--pos-bg);color:var(--pos)}
+.b-rich{background:var(--neg-bg);color:var(--neg)}
+.b-fair,.b-no_edge,.b-no_model{background:var(--chip);color:var(--dim)}
+.conv{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line-2);
+border-radius:20px;padding:1px 8px;white-space:nowrap}
+.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);
+border-radius:20px;padding:1px 9px;font-size:11.5px;color:var(--dim);margin:0 3px 3px 0}
+.chip.warn{color:var(--warn);background:var(--warn-bg);border-color:transparent}
+
+/* --- opportunity cards ---------------------------------------------------- */
+.calls{display:grid;gap:10px;margin-top:12px}
+.call{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.call>summary{cursor:pointer;list-style:none;padding:14px 16px;display:flex;
+align-items:center;gap:12px;flex-wrap:wrap}
+.call>summary::-webkit-details-marker{display:none}
+.call>summary:hover{background:var(--panel-2)}
+.call .tk{font-weight:680;font-size:15.5px;letter-spacing:-.01em}
+.call .nm{color:var(--dim);font-size:13px;flex:1 1 180px;min-width:0;
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.call .gap{font-size:19px;font-weight:660;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.call .caret{color:var(--faint);font-size:12px;transition:transform .15s}
+.call[open] .caret{transform:rotate(90deg)}
+.call .body{padding:2px 16px 16px;border-top:1px solid var(--line);margin-top:0}
+.call .body h4{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);
+margin:14px 0 3px;font-weight:600}
+.call .body p{margin:0;font-size:13.5px;color:var(--ink)}
+.call .nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--dim);
+margin-top:12px;font-variant-numeric:tabular-nums}
+.call .nums b{color:var(--ink);font-weight:600;margin-left:6px}
+.call .nums>div{white-space:nowrap}
+.empty{background:var(--panel);border:1px dashed var(--line-2);border-radius:12px;
+padding:22px;color:var(--dim);font-size:13.5px;text-align:center}
+
+/* --- tables --------------------------------------------------------------- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--panel-2);font-weight:600;font-size:11px;color:var(--dim);
+text-transform:uppercase;letter-spacing:.06em;position:sticky;top:0;cursor:pointer;user-select:none}
+th:hover{color:var(--ink)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel-2)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}.dim{color:var(--dim)}
+.tick{font-weight:650}
+.why{color:var(--dim);font-size:12.5px;white-space:normal;max-width:420px}
+
+/* --- research index ------------------------------------------------------- */
+.sector{margin-top:26px}
+.sector h3{font-size:14.5px;margin:0 0 2px;font-weight:640;letter-spacing:-.01em}
+.sector .path{font-size:12px;color:var(--faint);margin:0 0 9px;font-family:ui-monospace,
+SFMono-Regular,Menlo,monospace}
+.co{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:8px}
+.co a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:11px 13px;color:inherit}
+.co a:hover{border-color:var(--line-2);background:var(--panel-2);text-decoration:none}
+.co .r1{display:flex;align-items:center;gap:8px}
+.co .t{font-weight:660;font-size:14px}
+.co .n2{color:var(--faint);font-size:11.5px;margin-top:3px;overflow:hidden;
+text-overflow:ellipsis;white-space:nowrap}
+
+/* --- rendered research log ------------------------------------------------ */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+padding:8px 30px 30px;margin-top:14px;max-width:none}
+.prose h1{font-size:17px;margin:18px 0 2px;font-weight:640;color:var(--dim)}
+.prose h2{font-size:18px;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line);
+text-transform:none;letter-spacing:-.02em;color:var(--ink);font-weight:660}
+.prose h2:first-of-type{border-top:none;padding-top:0}
+.prose h3{font-size:14px;margin:20px 0 4px}
+.prose p{margin:9px 0;max-width:82ch}
+.prose ul{margin:8px 0;padding-left:20px;max-width:82ch}
+.prose li{margin:4px 0}
+.prose blockquote{margin:12px 0;padding:9px 14px;border-left:3px solid var(--line-2);
+background:var(--panel-2);border-radius:0 8px 8px 0;color:var(--dim);max-width:82ch}
+.prose blockquote p{margin:4px 0}
+.prose hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+.prose code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12.5px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.prose a{word-break:break-word}
+.factstrip{display:flex;gap:20px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);
+border-radius:12px;padding:13px 16px;margin-top:12px;font-size:12.5px;color:var(--dim);
+font-variant-numeric:tabular-nums}
+.factstrip b{display:block;color:var(--ink);font-size:15px;font-weight:640;margin-top:2px}
+
+details.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+padding:0;margin-top:8px}
+details.note>summary{cursor:pointer;padding:11px 14px;font-size:13.5px;font-weight:550;
+list-style:none}
+details.note>summary::-webkit-details-marker{display:none}
+details.note>summary:hover{background:var(--panel-2)}
+details.note .inner{padding:0 14px 13px;font-size:13px;color:var(--dim);max-width:82ch}
+details.note[open]>summary{border-bottom:1px solid var(--line)}
+details.note .inner{padding-top:11px}
+
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+color:var(--faint);font-size:12.5px}
+code{background:var(--chip);padding:1.5px 5px;border-radius:4px;font-size:12px;
+font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media(max-width:640px){
+  .wrap{padding:18px 14px 70px}
+  .stat .v{font-size:30px}
+  .prose{padding:6px 16px 20px}
+  /* the brand suffix is the first thing to go: losing it keeps both tabs on screen,
+     which matters more than the subtitle at this width */
+  .topbar .inner{gap:8px;padding:0 14px}
+  .brand{font-size:14px}
+  .brand span{display:none}
+  .tabs a{padding:6px 11px;font-size:13px}
+  h1{font-size:23px}
+  .call>summary{padding:12px 13px;gap:8px}
+  .call .nm{flex-basis:100%;order:5}
+}
+</style></head><body><div class='topbar'><div class='inner'><div class='brand'>Equity Engine <span>· Russell 2000</span></div><div class='tabs'><a class='' href='/index.html'>Dashboard</a><a class='on' href='/research/index.html'>Research</a></div></div></div><div class='wrap'><p class='crumb'><a href='/research/index.html'>Research</a> / Consumer Discretionary / RSI</p><h1>RSI <span style='color:var(--faint);font-weight:400'>RUSH STREET INTERACTIVE CLASS A</span></h1><div class='factstrip'><div>Verdict<b><span class='badge b-no_edge'>no_edge</span></b></div><div>Conviction<b>medium</b></div><div>Price at verdict<b>$12.96</b></div><div>Analyst gap<b>not repriced</b></div><div>Dated<b>2026-12-25</b></div></div><div class='prose'><h1>RSI — RUSH STREET INTERACTIVE CLASS A</h1><p><em>Consumer Discretionary · Russell 2000</em></p><p>Append-only research log. Newest entries at the bottom.</p><h2>2026-12-25 — NO_EDGE (conviction: medium)</h2><ul><li><strong>Verdict:</strong> no_edge · price $12.96</li><li><strong>Not repriced:</strong> not a repriceable fcff name or no growth supplied</li></ul><p><strong>The case for the price.</strong> At $12.96 across the full 230.6M Class A and Class V shares, Rush Street carries a market capitalisation near $2.99B and, net of $387.6M of cash and investments and no debt, an enterprise value near $2.60B. Against fiscal 2026 guidance of $1.56-1.60B of revenue and $245-265M of adjusted EBITDA, that is about 10x EBITDA - and at the discount rate an online casino operator actually deserves, the price requires roughly +8% to +12% FCFF growth. The market is paying a fair multiple for very fast growth that it expects to decelerate: Q3 revenue +39% to $385.9M and adjusted EBITDA +73% to $62.2M, but guidance is explicitly conditioned on &#x27;market maturation and competitive dynamics&#x27; and on continuing to operate &#x27;under similar tax structures, including the temporary emergency 16% tax decree in Colombia&#x27;. Latin American regulatory and tax exposure in a business with no debt and $382M of cash is exactly the profile that earns a high cost of equity rather than a low one.</p><p><strong>What changed.</strong> Q3 2026 (filed 2026-10-29) was a strong quarter and full-year guidance was reiterated, not raised: revenue $385.9M +39%, adjusted EBITDA $62.2M +73%, full-year revenue $1.56-1.60B (+38-41%) and adjusted EBITDA $245-265M (+59-72%). Nine-month operating cash flow was $143.3M against $95.9M, but the composition is unusually noisy: the increase is attributed to $29.3M of higher net income and $28.5M of higher non-cash expense, within which deferred income taxes contributed $136.9M and was offset by a $113.0M decrease in the change in the tax receivable agreement liability. Guidance includes only jurisdictions live today. No company news item in the ninety-day feed changes the picture.</p><p><strong>Base case.</strong> Rush Street is growing revenue 38-41% and adjusted EBITDA 59-72% in 2026, with essentially no capital intensity ($1.5M of capital expenditure on $1.1B-plus of revenue). But a five-year FCFF growth rate has to price deceleration, not extrapolate the current rate: iGaming cohorts mature, promotional intensity rises as competitors enter the same states, Colombia&#x27;s 16% emergency tax decree shows how quickly a jurisdiction&#x27;s economics can be rewritten, and the company&#x27;s own guidance language flags maturation and competition. I take +10% as the five-year FCFF path - a sharp step down from today&#x27;s growth but still well ahead of the market. That is below the naive +25% baseline, which is the capped revenue-history figure and not a forecast.</p><p><strong>Devil&#x27;s advocate.</strong></p><ul><li>Strongest counter: The engine says +46% gap at the 64th percentile and only +14.5% implied growth for a company compounding at 40%. Argued at its strongest: no debt, $382M of cash and investments, capital expenditure of $1.5M, EBITDA guided up 59-72%, and a three-year FCFF mean of $89.6M that is absurdly stale for a business whose latest full-year operating cash flow alone was $165M and whose nine-month 2026 figure is already $143.3M. On any current-run-rate base the price looks undemanding.</li><li>What would prove it: The right discount rate and the right share count - because on a fast-growing, unlevered equity the gap is almost entirely a function of those two inputs rather than of the cash-flow base.</li><li>Already visible today: Yes, and together they close the gap. The beta of 0.599 carries an R-squared of 0.042, barely above the 0.04 gate, and this file has measured that failed regressions systematically attenuate beta toward zero and manufacture cheapness; a defensible beta for an online casino operator with Colombian and Latin American exposure is 1.3-1.6, which moves the cost of equity from 8.3% to about 12.7% on a capital structure that is 100% equity. Separately the share count is 204,792,517, taken from a 10-K dated 2020-12-29 and 2,187 days stale, against 114,931,862 Class A plus 115,672,013 Class V - 230,603,875 - on the 2026-10-28 cover page, 11.2% more. Correcting both: the price requires +7.7% to +12.2% growth against my +10%, and the fair value lands at $12.05-$14.03 against $12.96. The apparent discount was the discount rate and the share count, not the business.</li><li>Left unresolved: How much of the nine-month operating cash flow is sustainable given $136.9M of deferred income taxes offset by a $113.0M tax receivable agreement movement - I could not cleanly separate cash taxes from TRA accounting, which is why I anchored the base on guided adjusted EBITDA instead. I also could not source a 2027 revenue guide.</li></ul><p><strong>Key risks.</strong> Colombia&#x27;s &#x27;temporary emergency 16% tax decree&#x27; is an explicit guidance assumption; making it permanent would reset margin; US state online casino tax rates are a live legislative risk in every core market; Promotional intensity as competitors enter maturing states; guidance itself flags &#x27;market maturation and competitive dynamics&#x27;; Up-C structure: 115.7M Class V shares exchangeable into Class A, carried as $167.1M of non-controlling interest; Stock compensation is 35% of the engine&#x27;s FCFF base and ~$30M a year against guided EBITDA of $245-265M <strong>Watch for.</strong> Colombia&#x27;s tax decree becoming permanent or lapsing; Fiscal 2027 revenue and adjusted EBITDA guidance - the first read on the deceleration rate; Any new state or country legalisation, which guidance excludes; Repair of the share count: 204,792,517 against an actual 230,603,875</p><p><strong>Data quality.</strong> NO FAIR VALUE IS RECORDED AND final_growth IS DELIBERATELY NULL, because the two inputs that decide this name are both outside the schema and both inflate a published number. (1) <code>shares</code> is 204,792,517 from <code>us-gaap:CommonStockSharesOutstanding</code> in a 10-K dated 2020-12-29 - the de-SPAC date - and 2,187 days stale; the flag fires. The 2026-09-30 10-Q cover states 114,931,862 Class A and 115,672,013 Class V outstanding as of 2026-10-28, i.e. 230,603,875, so market capitalisation is $2,988.6M rather than $2,654.1M. Note the frozen figure is neither the Class A count (115.3M) nor the total, so it is not simply an un-dimensioned read - it is the 2020 merger-date count, the de-SPAC condition already on file. The engine also adds $167.1M of non-controlling interest to enterprise value, which is the right treatment ONLY if the share count is Class A alone; with a stale blended count it is partly double-counted. Correct construction for an Up-C is total A+V shares and no separate NCI add, giving an enterprise value of ~$2,601M against the engine&#x27;s $2,434M. (2) Beta 0.599 at R-squared 0.042 is a failed regression on a high-beta business, worth about 440bp of WACC - the single largest error here and not correctable in this schema. I have recorded my $183M base (guided adjusted EBITDA $255M less capital expenditure, stock compensation and estimated cash taxes) in fcff_base_override as an audit trail; it will not be used while final_growth is null. RESOLVED: the <code>interest_expense_implies_no_debt</code> flag is a FALSE POSITIVE - Rush Street genuinely has no debt and the $2.8M is lease and other interest, so nothing should be added to enterprise value here. Also note <code>revenue_ltm</code> of $1,134.4M is fiscal 2025, a full year stale against guidance of $1.56-1.60B, so every multiple in the brief is computed on a year-old top line.</p><p><em>Horizon: 24 months — re-evaluate no earlier than that unless something on the watch list fires.</em></p><p><strong>Sources.</strong></p><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1793659/000179365926000053/rsi-20260930.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1793659/000179365926000053/rsi-20260930.htm</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1793659/000179365926000050/rsi-20261028.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/1793659/000179365926000050/rsi-20261028.htm</a></li></ul><p><strong>Ingestion notes.</strong> no usable final_growth</p></div><p class='sub' style='margin-top:14px'>Source of truth: <a href='https://github.com/etengeorge/equity-engine/blob/main/research/Consumer%20Discretionary/RSI.md'>research/Consumer Discretionary/RSI.md</a> — append-only, newest at the bottom. This page is generated from it.</p><footer>Built from free sources only: SEC EDGAR XBRL company facts and end-of-day prices. No paid data, no paywalled sources, and no order-placement path anywhere in this system.<br>Universe frozen from the iShares Russell 2000 holdings file; index membership drifts between reconstitutions.</footer></div><script>
+document.querySelectorAll('table').forEach(function(t){
+  t.querySelectorAll('th').forEach(function(th,i){
+    th.addEventListener('click',function(){
+      var tb=t.tBodies[0],rows=[].slice.call(tb.rows),asc=th.dataset.asc!=='1';
+      t.querySelectorAll('th').forEach(function(x){x.dataset.asc=''});
+      th.dataset.asc=asc?'1':'0';
+      rows.sort(function(a,b){
+        var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v;
+        var nx=parseFloat(x),ny=parseFloat(y);
+        if(!isNaN(nx)&&!isNaN(ny))return asc?nx-ny:ny-nx;
+        x=(x||a.cells[i].textContent).trim();y=(y||b.cells[i].textContent).trim();
+        return asc?x.localeCompare(y):y.localeCompare(x);
+      });
+      rows.forEach(function(r){tb.appendChild(r)});
+    });
+  });
+});
+</script></body></html>

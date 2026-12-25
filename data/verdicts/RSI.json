@@ -1,0 +1,57 @@
+{
+  "ticker": "RSI",
+  "date": "2026-12-25",
+  "sector": "Consumer Discretionary",
+  "name": "RUSH STREET INTERACTIVE CLASS A",
+  "method": "fcff",
+  "verdict": "no_edge",
+  "conviction": "medium",
+  "final_growth": null,
+  "bear_growth": 0.0,
+  "bull_growth": 0.18,
+  "rotce_override": null,
+  "horizon_months": 24,
+  "price_at_verdict": 12.960000038146973,
+  "market_implied_growth": 0.14459361981985108,
+  "cohort_pct": 64.2,
+  "priced": {
+    "ok": false,
+    "reason": "not a repriceable fcff name or no growth supplied"
+  },
+  "parse_notes": [
+    "no usable final_growth"
+  ],
+  "devils_advocate": {
+    "strongest_counter": "The engine says +46% gap at the 64th percentile and only +14.5% implied growth for a company compounding at 40%. Argued at its strongest: no debt, $382M of cash and investments, capital expenditure of $1.5M, EBITDA guided up 59-72%, and a three-year FCFF mean of $89.6M that is absurdly stale for a business whose latest full-year operating cash flow alone was $165M and whose nine-month 2026 figure is already $143.3M. On any current-run-rate base the price looks undemanding.",
+    "what_would_prove_it": "The right discount rate and the right share count - because on a fast-growing, unlevered equity the gap is almost entirely a function of those two inputs rather than of the cash-flow base.",
+    "already_visible": "Yes, and together they close the gap. The beta of 0.599 carries an R-squared of 0.042, barely above the 0.04 gate, and this file has measured that failed regressions systematically attenuate beta toward zero and manufacture cheapness; a defensible beta for an online casino operator with Colombian and Latin American exposure is 1.3-1.6, which moves the cost of equity from 8.3% to about 12.7% on a capital structure that is 100% equity. Separately the share count is 204,792,517, taken from a 10-K dated 2020-12-29 and 2,187 days stale, against 114,931,862 Class A plus 115,672,013 Class V - 230,603,875 - on the 2026-10-28 cover page, 11.2% more. Correcting both: the price requires +7.7% to +12.2% growth against my +10%, and the fair value lands at $12.05-$14.03 against $12.96. The apparent discount was the discount rate and the share count, not the business.",
+    "unresolved": "How much of the nine-month operating cash flow is sustainable given $136.9M of deferred income taxes offset by a $113.0M tax receivable agreement movement - I could not cleanly separate cash taxes from TRA accounting, which is why I anchored the base on guided adjusted EBITDA instead. I also could not source a 2027 revenue guide."
+  },
+  "what_changed": "Q3 2026 (filed 2026-10-29) was a strong quarter and full-year guidance was reiterated, not raised: revenue $385.9M +39%, adjusted EBITDA $62.2M +73%, full-year revenue $1.56-1.60B (+38-41%) and adjusted EBITDA $245-265M (+59-72%). Nine-month operating cash flow was $143.3M against $95.9M, but the composition is unusually noisy: the increase is attributed to $29.3M of higher net income and $28.5M of higher non-cash expense, within which deferred income taxes contributed $136.9M and was offset by a $113.0M decrease in the change in the tax receivable agreement liability. Guidance includes only jurisdictions live today. No company news item in the ninety-day feed changes the picture.",
+  "consensus_case": "At $12.96 across the full 230.6M Class A and Class V shares, Rush Street carries a market capitalisation near $2.99B and, net of $387.6M of cash and investments and no debt, an enterprise value near $2.60B. Against fiscal 2026 guidance of $1.56-1.60B of revenue and $245-265M of adjusted EBITDA, that is about 10x EBITDA - and at the discount rate an online casino operator actually deserves, the price requires roughly +8% to +12% FCFF growth. The market is paying a fair multiple for very fast growth that it expects to decelerate: Q3 revenue +39% to $385.9M and adjusted EBITDA +73% to $62.2M, but guidance is explicitly conditioned on 'market maturation and competitive dynamics' and on continuing to operate 'under similar tax structures, including the temporary emergency 16% tax decree in Colombia'. Latin American regulatory and tax exposure in a business with no debt and $382M of cash is exactly the profile that earns a high cost of equity rather than a low one.",
+  "base_case_rationale": "Rush Street is growing revenue 38-41% and adjusted EBITDA 59-72% in 2026, with essentially no capital intensity ($1.5M of capital expenditure on $1.1B-plus of revenue). But a five-year FCFF growth rate has to price deceleration, not extrapolate the current rate: iGaming cohorts mature, promotional intensity rises as competitors enter the same states, Colombia's 16% emergency tax decree shows how quickly a jurisdiction's economics can be rewritten, and the company's own guidance language flags maturation and competition. I take +10% as the five-year FCFF path - a sharp step down from today's growth but still well ahead of the market. That is below the naive +25% baseline, which is the capped revenue-history figure and not a forecast.",
+  "key_risks": [
+    "Colombia's 'temporary emergency 16% tax decree' is an explicit guidance assumption; making it permanent would reset margin",
+    "US state online casino tax rates are a live legislative risk in every core market",
+    "Promotional intensity as competitors enter maturing states; guidance itself flags 'market maturation and competitive dynamics'",
+    "Up-C structure: 115.7M Class V shares exchangeable into Class A, carried as $167.1M of non-controlling interest",
+    "Stock compensation is 35% of the engine's FCFF base and ~$30M a year against guided EBITDA of $245-265M"
+  ],
+  "watch_for": [
+    "Colombia's tax decree becoming permanent or lapsing",
+    "Fiscal 2027 revenue and adjusted EBITDA guidance - the first read on the deceleration rate",
+    "Any new state or country legalisation, which guidance excludes",
+    "Repair of the share count: 204,792,517 against an actual 230,603,875"
+  ],
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1793659/000179365926000053/rsi-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1793659/000179365926000050/rsi-20261028.htm"
+  ],
+  "flags": [
+    "share_count_2187d_stale_market_cap_unreliable",
+    "interest_expense_implies_no_debt_found_on_reported_debt_debt_likely_understated",
+    "negative_fcf_year_in_window",
+    "lumpy_fcff_spread_2.0x_of_mean",
+    "stock_comp_is_35%_of_fcff_reported_cash_flow_treats_it_as_free"
+  ]
+}

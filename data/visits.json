@@ -14,6 +14,11 @@
     "last_visit": "2026-09-25",
     "verdict": "no_edge"
   },
+  "ACHC": {
+    "conviction": "low",
+    "last_visit": "2026-12-25",
+    "verdict": "no_edge"
+  },
   "ACHR": {
     "conviction": "high",
     "last_visit": "2026-09-24",
@@ -31,7 +36,7 @@
   },
   "AEO": {
     "conviction": "medium",
-    "last_visit": "2026-09-14",
+    "last_visit": "2026-12-25",
     "verdict": "no_edge"
   },
   "AGYS": {
@@ -505,8 +510,8 @@
     "verdict": "no_edge"
   },
   "FLO": {
-    "conviction": "low",
-    "last_visit": "2026-11-13",
+    "conviction": "medium",
+    "last_visit": "2026-12-25",
     "verdict": "no_edge"
   },
   "FLR": {
@@ -566,7 +571,7 @@
   },
   "GTN": {
     "conviction": "low",
-    "last_visit": "2026-12-04",
+    "last_visit": "2026-12-25",
     "verdict": "no_edge"
   },
   "GTX": {
@@ -741,7 +746,7 @@
   },
   "KBH": {
     "conviction": "medium",
-    "last_visit": "2026-09-23",
+    "last_visit": "2026-12-25",
     "verdict": "no_edge"
   },
   "KYMR": {
@@ -850,9 +855,9 @@
     "verdict": "no_model"
   },
   "MITT": {
-    "conviction": "low",
-    "last_visit": "2026-11-20",
-    "verdict": "no_edge"
+    "conviction": "medium",
+    "last_visit": "2026-12-25",
+    "verdict": "no_model"
   },
   "MLKN": {
     "conviction": "medium",
@@ -965,9 +970,9 @@
     "verdict": "no_edge"
   },
   "PATK": {
-    "conviction": "high",
-    "last_visit": "2026-09-15",
-    "verdict": "no_model"
+    "conviction": "medium",
+    "last_visit": "2026-12-25",
+    "verdict": "cheap"
   },
   "PCRX": {
     "conviction": "high",
@@ -1089,6 +1094,11 @@
     "last_visit": "2026-12-18",
     "verdict": "no_edge"
   },
+  "RSI": {
+    "conviction": "medium",
+    "last_visit": "2026-12-25",
+    "verdict": "no_edge"
+  },
   "RWT": {
     "conviction": "medium",
     "last_visit": "2026-09-11",
@@ -1113,6 +1123,11 @@
     "conviction": "low",
     "last_visit": "2026-11-20",
     "verdict": "rich"
+  },
+  "SEI": {
+    "conviction": "low",
+    "last_visit": "2026-12-25",
+    "verdict": "no_model"
   },
   "SFBS": {
     "conviction": "medium",
@@ -1323,6 +1338,11 @@
     "conviction": "low",
     "last_visit": "2026-10-16",
     "verdict": "rich"
+  },
+  "VECO": {
+    "conviction": "medium",
+    "last_visit": "2026-12-25",
+    "verdict": "no_model"
   },
   "VEL": {
     "conviction": "low",
